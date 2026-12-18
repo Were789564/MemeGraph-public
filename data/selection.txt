@@ -1,0 +1,105 @@
+# MemeGraph 下載清單（data/selection.txt）。一行一張，順序即 Meme ID；不要的行前面加 # 即可。
+# 方向只是蒐集參考，不是正式標註。
+
+# ==== MVP 20 張（五個方向各 4） ====
+twmd:popular/popular02.png  # 自嘲｜用生命在拍英文報告
+https://tw-meme.com/meme/950d23ce-19b1-498a-a79c-3374cf3b2d89  # 自嘲｜[26秋] 野生的大魔王出現了二期 20
+https://tw-meme.com/meme/9f933510-572f-43c0-9f0b-d0baaa80abff  # 自嘲｜POV: 愛講幹話的你對上善解人意的主管
+https://tw-meme.com/meme/bf3ac5af-9f04-4b2e-8cae-11972bb3fa8d  # 自嘲｜[26夏] 大小姐才不玩格鬥遊戲03 可愛的4人組
+twmd:drama/gif06.gif  # 吐槽｜是在哈囉？
+twmd:celebrities/celebrities05.png  # 吐槽｜你在大聲什麼啦
+https://tw-meme.com/meme/6331081c-4b12-4ef8-8192-4a591cead618  # 吐槽｜[BGD]仲町阿拉蕾的聲優是誰啊
+https://tw-meme.com/meme/f766f0a7-5091-4923-8651-7f40551faebb  # 吐槽｜Re: [26夏] 夢限大 09 薇歐拉為什麼眼神變了
+twmd:popular/popular04.png  # 驚訝｜出事了阿伯
+https://tw-meme.com/meme/001eee2d-80df-4bc9-a020-84d02fbb9ab2  # 困惑｜[閒聊] 這個矽膠娃娃是我想像中的那種嗎
+https://tw-meme.com/meme/616b9583-dde5-42c2-85c0-59ba761ed738  # 傻眼｜[蛋頭] 對男人苦手的魅魔
+twmd:drama/gif01.gif  # 驚訝｜我不敢相信咕嚕
+twmd:popular/popular14.jpg  # 拒絕｜母湯
+https://tw-meme.com/meme/9c63df3f-5985-46a6-9f51-b8498726560e  # 辯解｜[蔚藍]スミカ：這不是我的責任！
+twmd:popular/popular13.png  # 拒絕｜巴嘎 NONO
+https://tw-meme.com/meme/65c3502a-24eb-4a60-9a35-e550065dcac1  # 欲言又止｜Re: [閒聊] 小羊脆上損失文 一堆人都先匯幾十萬？
+https://tw-meme.com/meme/34e7d56c-8c92-4182-93c0-7e412a9f4d00  # 安慰｜[哆啦] 似乎沒後續的青梅竹馬
+twmd:celebrities/celebrities13.jpg  # 鼓勵｜我的字典裡沒有放棄
+https://tw-meme.com/meme/5882ada2-1452-48e0-881f-484e41dfdceb  # 委屈｜好吧…
+https://tw-meme.com/meme/c47b6c08-94c1-4297-acd5-ad43e04bcd5d  # 認同/轉移｜[閒聊] 有人記得吉伊卡哇一開始是兄弟哏圖紅的嗎
+
+# ==== 自嘲／承認失誤／無奈 ====
+https://tw-meme.com/meme/cb78ed23-a686-402b-ace2-8ca5f0fd8ade  # 職場自嘲｜上班還是有風水的說法
+https://tw-meme.com/meme/9804ce51-7ce0-4700-a109-9603fa311861  # 拖延｜明天再繼續
+https://tw-meme.com/meme/3866b571-6092-40bd-b2fd-2c65141cf800  # 投資失利｜[閒聊] 統神巴肥特有什麼投資金句？
+https://tw-meme.com/meme/187c3d08-5cc6-486c-a0ca-394c803dc79f  # 後悔｜[閒聊] 是不是每位投資客都該去看一次韮留美
+https://tw-meme.com/meme/e8b67771-0e98-48d6-a618-3ffa2f1aed02  # 反諷炫耀｜[GKMS] 學偶的產能只拿來做換皮卡池嗎萬代?
+https://tw-meme.com/meme/4676da42-d57b-4983-9ada-4e4262cf19f5  # 完蛋了｜[異環] 1.3劇情敘述(有雷)
+https://tw-meme.com/meme/7168d6a1-fb55-4891-aa8a-0fcaacc10b84  # 疲憊｜[滷蛋] 我可是有女兒的啊
+https://tw-meme.com/meme/1463548c-4a2f-46ee-9b26-9acb8ff4577f  # 被罵｜[蔚藍] 都一天了 金總監怎麼都還不說話
+https://tw-meme.com/meme/142a4325-2120-476f-9df5-f53bc95f7b5b  # emo｜分手快樂
+twmd:popular/popular05.png  # 損失｜啊！我的豆花 30塊
+twmd:celebrities/celebrities03.png  # 怕被罵｜啊我就怕被罵啊
+https://tw-meme.com/meme/59cc55c2-88c3-47cd-b726-efbe7d1d914a  # 上學心態｜今天上學 和 明天上學
+https://tw-meme.com/meme/8bb6189e-a5e4-4440-ade9-15813923a897  # 逞強後崩潰｜[閒聊] 攻殼機動隊2026 06
+
+# ==== 抱怨／吐槽／嘲諷 ====
+twmd:drama/gif03.gif  # 嘲諷｜你在哭喔
+twmd:drama/gif04.gif  # 質疑｜甘安捏
+twmd:popular/popular16.jpg  # 嘲諷｜輸不起
+twmd:celebrities/celebrities02.png  # 吐槽｜自然產生
+twmd:popular/popular07.png  # 責怪｜我的噴火龍勒
+https://tw-meme.com/meme/ba348247-133d-45c0-9685-7a7faf0e861b  # 吐槽炫耀｜[討論] 這就是凡爾賽文學嗎
+https://tw-meme.com/meme/b3fb1b1d-e96c-4ec3-af07-8038432513b3  # 拆穿｜[閒聊] 眼淚能代替鹽來調味嗎？
+https://tw-meme.com/meme/342f49c6-bb14-4a50-b311-210e82a3fc3d  # 雙標｜Re: [閒聊] 男凝的標準是什麼？
+https://tw-meme.com/meme/329f8b9b-de08-4ba8-90a6-c5c62159bc27  # 放閃吐槽｜[鳴潮] 椋羽當時在想啥？
+https://tw-meme.com/meme/c7838e20-b8a9-4e19-8b36-ce42d454ab47  # 嘲笑｜[閒聊] 你有冰淇淋挑選困難症嗎？
+https://tw-meme.com/meme/f1cc81a3-984d-4e9b-bf0f-faaae0ad0e39  # 吐槽群組｜[閒聊] 一名父親對米哈游/騰訊/網易/37娛樂提告
+https://tw-meme.com/meme/c70872f1-2c4c-43de-89b0-ac49bf942923  # 吐槽朋友｜Re: [閒聊] 戒菸很困難嗎？
+https://tw-meme.com/meme/09b69258-4fc1-420c-901c-088a6abc7aee  # 斜眼｜[悲報] 異環塔吉多屬性要被取代了
+https://tw-meme.com/meme/54c31768-2eea-4ab1-b756-8d33f0f47180  # 反駁｜Re: [閒聊] 馬斯克：出1億美金贊助拍真正的奧德賽
+https://tw-meme.com/meme/7ea05862-0f50-459e-ab42-97361eb1e37e  # 離譜要求｜[閒聊] 向阿宅君發出請求
+https://tw-meme.com/meme/394ec7f0-f5c5-48d4-8c09-611f91308388  # 職場八卦｜這種幹話真的超好笑
+https://tw-meme.com/meme/7679667b-83d2-40b5-bd60-47fd817cad3c  # 作業吐槽｜同學有創意是沒錯😓
+https://tw-meme.com/meme/7f137adf-bb8c-4824-8bdd-f85849f31160  # 讀書說教｜[閒聊] 媽媽：你看那個人 你要是不好好讀書的話
+https://tw-meme.com/meme/c6ed07ea-34e1-4387-98cb-fb7a78ecbbab  # 管好你自己｜[閒聊] Epic執行長:Valve應該停止要求在Steam
+
+# ==== 驚訝／困惑／傻眼／害怕 ====
+twmd:celebrities/celebrities10.jpg  # 驚訝｜Oh！My God
+twmd:popular/popular18.jpg  # 不敢看｜假的！哎呀！我眼睛業障重啊！
+twmd:animals/animals03.png  # 驚喜｜穿山甲欸可以養嗎
+https://tw-meme.com/meme/2ab0703d-a2ce-44ec-b037-390398c3aaa0  # 蛤｜[閒聊] 立希是在不爽什麼
+https://tw-meme.com/meme/6103d8ca-2cc5-4609-8ac7-b97aaff67969  # 察覺｜[閒聊] 只要膽子大  女鬼放產假
+https://tw-meme.com/meme/8874d159-3c28-4459-ba29-7f40a2dd4c14  # 震驚｜[閒聊] 四年前的今天，ChatGPT誕生了
+https://tw-meme.com/meme/3e5670a0-5064-4db5-be17-c4c64eced6db  # 費力閱讀｜Re: [終末地] 韓服官方對某手勢公開道歉
+https://tw-meme.com/meme/496094ee-2292-44c9-99c6-1fc61b43720f  # 傻眼｜[閒聊] 12家AI預測決賽 只有豆包預測中贏家
+https://tw-meme.com/meme/e340ef1f-55df-46bf-b7d0-701f87cf293e  # 大事要來｜[閒聊] 別忘記終末地今天有大的要來了
+https://tw-meme.com/meme/6d4597e1-bef6-4c55-bb46-96c9c02385b1  # 驚恐｜[閒聊] 久留美作者:學到一個中文
+https://tw-meme.com/meme/ce13ef05-a407-42aa-9498-2bd870dc7f44  # 太熟練｜[鳴潮] 清宵會覺得阿漂怎麼這麼熟練嗎
+https://tw-meme.com/meme/1d488d69-8b4d-4b57-bd3c-1112ff42745f  # 皺眉｜Re: [閒聊] 老人吃麻糬真的很危險吧
+https://tw-meme.com/meme/d6abc7bd-3b69-4a57-b139-2c59e2040e67  # 自作多情｜[無職] 七星為什麼沒變歐媽媽？
+https://tw-meme.com/meme/a6b8d39b-bd5f-4720-82b8-6efac58f7d95  # 窘境｜[閒聊] 上廁所沒衛生紙該怎麼辦？
+https://tw-meme.com/meme/86b790e9-2fc0-492e-a36f-36b3b0e86b83  # 不忍直視｜[海賊] 看到尼卡果實真的有笑出來嗎
+https://tw-meme.com/meme/b6676d3c-1f87-4b19-b2f3-655b25263e9e  # 壞笑｜[閒聊] 貓咪 邪惡表情選手權
+
+# ==== 辯解／拒絕／不想面對 ====
+twmd:drama/drama02.jpg  # 逃避｜你是忘記了，還是害怕想起來
+twmd:drama/drama01.png  # 回不去｜可是瑞凡，我回不去了
+twmd:popular/popular11.png  # 逞強｜颱風就是要泛舟啊！不然要幹嘛
+twmd:popular/popular01.png  # 硬拗｜不是大拇指就是...一定是大拇指啦！
+twmd:popular/popular09.png  # 不耐煩｜有要買東西嗎？
+twmd:animals/animals05.png  # 耍廢｜歸剛欸
+https://tw-meme.com/meme/951d29be-1c43-44b9-987a-2413b30695de  # 無法接受｜[閒聊] 新漫畫:僕の彼女は決戦兵器
+https://tw-meme.com/meme/576a1715-1452-422b-981d-5b4e681550d0  # 無所謂｜[蔚藍] 對咪變臉（ゴゴゴ
+https://tw-meme.com/meme/ccd74e08-150d-431c-a6b9-eff221e09773  # 澄清｜[MyGO] 陽菜... 到底是什麼梗
+https://tw-meme.com/meme/57656905-799a-43b3-9f59-b999ee3ea69b  # 不玩了｜[FX] 作者：我不玩了
+https://tw-meme.com/meme/45cb6a3d-1262-4c15-a294-3ea14e02e35f  # 生氣｜[蛋頭] 「我會保護你的！」數年後過去...
+https://tw-meme.com/meme/03b9b664-805d-4379-8f79-484c975bba41  # 抗議｜[閒聊] 角色強度要高必須抽專武算壞文明嗎
+https://tw-meme.com/meme/44b4f7f8-5e99-4753-882a-8dc3a2224941  # 勸戒｜[閒聊] 異環  你會去賭刮刮樂嗎？
+
+# ==== 安慰／認同／鼓勵／開心 ====
+twmd:popular/popular17.jpg  # 勸冷靜｜假如你生氣 仰望耶穌
+twmd:popular/popular15.jpg  # 感謝｜感恩seafood 讚嘆seafood
+twmd:popular/popular20.jpg  # 興奮｜我好興奮呀 我好興奮呀
+twmd:celebrities/celebrities11.jpg  # 斷捨離｜燒毀 斷開鎖鍊，斷開魂結
+https://tw-meme.com/meme/1fd5fdfb-1174-4ca9-9f3a-ece330534d19  # 被冷落｜Re: [活俠] 「還有比唐門暗器更動容的結局嗎？」
+https://tw-meme.com/meme/40d1dab8-2b17-4568-ae9d-44c7bcbb0a51  # 激勵｜[閒聊] 到底誰是規定敵人一定要越來越強的
+https://tw-meme.com/meme/9bc8d401-ecd4-4911-9383-210d76843b44  # 加班撐住｜[蔚藍] 局長 一口悶
+https://tw-meme.com/meme/b5f9a41b-c9cb-4d60-b9f9-4fb7a8cc2a82  # 傳授經驗｜Re: [問題] 為什麼金庸最強的都是“失傳的東西”
+https://tw-meme.com/meme/404f5cae-a91e-4425-a7ac-7f8b7aff7449  # 開趴｜開趴!
+https://tw-meme.com/meme/12ecc576-2ea1-40dd-bbe7-a34b4ebf441e  # 療癒｜[閒聊] 貓貓蟲咖波 酷酷的鉛筆盒

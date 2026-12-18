@@ -1,0 +1,782 @@
+{
+  "nodes": {
+    "Meme": 109,
+    "Usage": 124,
+    "Situation": 56,
+    "Intent": 21,
+    "Emotion": 15
+  },
+  "node_total": 325,
+  "edges": {
+    "HAS_USAGE": 124,
+    "IN_SITUATION": 123,
+    "HAS_INTENT": 124,
+    "EXPRESSES_EMOTION": 114,
+    "BROADER": 33
+  },
+  "triple_total": 518,
+  "usage_count_distribution": {
+    "1": 94,
+    "2": 15
+  },
+  "concept_usage": [
+    {
+      "id": "E001",
+      "name": "無奈",
+      "type": "Emotion",
+      "usage_count": 17,
+      "meme_count": 17
+    },
+    {
+      "id": "E003",
+      "name": "難過",
+      "type": "Emotion",
+      "usage_count": 11,
+      "meme_count": 8
+    },
+    {
+      "id": "E005",
+      "name": "錯愕",
+      "type": "Emotion",
+      "usage_count": 16,
+      "meme_count": 14
+    },
+    {
+      "id": "E006",
+      "name": "同情",
+      "type": "Emotion",
+      "usage_count": 10,
+      "meme_count": 8
+    },
+    {
+      "id": "E007",
+      "name": "不滿",
+      "type": "Emotion",
+      "usage_count": 12,
+      "meme_count": 12
+    },
+    {
+      "id": "E011",
+      "name": "得意",
+      "type": "Emotion",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "E012",
+      "name": "開心",
+      "type": "Emotion",
+      "usage_count": 16,
+      "meme_count": 16
+    },
+    {
+      "id": "E014",
+      "name": "懊惱",
+      "type": "Emotion",
+      "usage_count": 6,
+      "meme_count": 6
+    },
+    {
+      "id": "E015",
+      "name": "疲憊",
+      "type": "Emotion",
+      "usage_count": 5,
+      "meme_count": 5
+    },
+    {
+      "id": "E017",
+      "name": "淡定",
+      "type": "Emotion",
+      "usage_count": 6,
+      "meme_count": 5
+    },
+    {
+      "id": "E018",
+      "name": "幸災樂禍",
+      "type": "Emotion",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "E019",
+      "name": "害怕",
+      "type": "Emotion",
+      "usage_count": 7,
+      "meme_count": 7
+    },
+    {
+      "id": "E020",
+      "name": "期待",
+      "type": "Emotion",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "E021",
+      "name": "尷尬",
+      "type": "Emotion",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "E022",
+      "name": "羨慕",
+      "type": "Emotion",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "I001",
+      "name": "自嘲",
+      "type": "Intent",
+      "usage_count": 22,
+      "meme_count": 21
+    },
+    {
+      "id": "I002",
+      "name": "安慰",
+      "type": "Intent",
+      "usage_count": 7,
+      "meme_count": 6
+    },
+    {
+      "id": "I003",
+      "name": "鼓勵",
+      "type": "Intent",
+      "usage_count": 6,
+      "meme_count": 5
+    },
+    {
+      "id": "I004",
+      "name": "感謝",
+      "type": "Intent",
+      "usage_count": 4,
+      "meme_count": 4
+    },
+    {
+      "id": "I005",
+      "name": "道歉",
+      "type": "Intent",
+      "usage_count": 5,
+      "meme_count": 5
+    },
+    {
+      "id": "I006",
+      "name": "辯解",
+      "type": "Intent",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "I007",
+      "name": "拒絕",
+      "type": "Intent",
+      "usage_count": 9,
+      "meme_count": 8
+    },
+    {
+      "id": "I008",
+      "name": "抱怨",
+      "type": "Intent",
+      "usage_count": 19,
+      "meme_count": 18
+    },
+    {
+      "id": "I011",
+      "name": "吐槽",
+      "type": "Intent",
+      "usage_count": 16,
+      "meme_count": 16
+    },
+    {
+      "id": "I013",
+      "name": "回嗆",
+      "type": "Intent",
+      "usage_count": 4,
+      "meme_count": 4
+    },
+    {
+      "id": "I014",
+      "name": "炫耀",
+      "type": "Intent",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "I015",
+      "name": "表達驚訝",
+      "type": "Intent",
+      "usage_count": 9,
+      "meme_count": 9
+    },
+    {
+      "id": "I017",
+      "name": "表明想要",
+      "type": "Intent",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "I018",
+      "name": "祝賀",
+      "type": "Intent",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "I019",
+      "name": "稱讚",
+      "type": "Intent",
+      "usage_count": 4,
+      "meme_count": 4
+    },
+    {
+      "id": "I020",
+      "name": "結束話題",
+      "type": "Intent",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "I021",
+      "name": "表達害怕",
+      "type": "Intent",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "I022",
+      "name": "表達興奮",
+      "type": "Intent",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "I023",
+      "name": "請求",
+      "type": "Intent",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "I024",
+      "name": "質疑",
+      "type": "Intent",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "I025",
+      "name": "贊同",
+      "type": "Intent",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S001",
+      "name": "遭遇挫折",
+      "type": "Situation",
+      "usage_count": 4,
+      "meme_count": 4
+    },
+    {
+      "id": "S002",
+      "name": "表現不佳",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S003",
+      "name": "學業表現不佳",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S004",
+      "name": "考試表現不佳",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 2
+    },
+    {
+      "id": "S005",
+      "name": "工作表現不佳",
+      "type": "Situation",
+      "usage_count": 0,
+      "meme_count": 0
+    },
+    {
+      "id": "S006",
+      "name": "遊戲表現不佳",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S007",
+      "name": "犯錯",
+      "type": "Situation",
+      "usage_count": 5,
+      "meme_count": 5
+    },
+    {
+      "id": "S008",
+      "name": "被突然提問答不出來",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 1
+    },
+    {
+      "id": "S009",
+      "name": "表現良好",
+      "type": "Situation",
+      "usage_count": 4,
+      "meme_count": 4
+    },
+    {
+      "id": "S010",
+      "name": "考試表現良好",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S011",
+      "name": "工作壓力",
+      "type": "Situation",
+      "usage_count": 0,
+      "meme_count": 0
+    },
+    {
+      "id": "S012",
+      "name": "要去上班",
+      "type": "Situation",
+      "usage_count": 6,
+      "meme_count": 6
+    },
+    {
+      "id": "S013",
+      "name": "工作量過大",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S014",
+      "name": "被要求加班",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S015",
+      "name": "職場不公",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 2
+    },
+    {
+      "id": "S016",
+      "name": "身心疲憊",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S017",
+      "name": "辛苦忙碌",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "S018",
+      "name": "想放棄",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "S019",
+      "name": "面臨選擇",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "S020",
+      "name": "收到不想要的提議",
+      "type": "Situation",
+      "usage_count": 6,
+      "meme_count": 6
+    },
+    {
+      "id": "S021",
+      "name": "起爭執",
+      "type": "Situation",
+      "usage_count": 0,
+      "meme_count": 0
+    },
+    {
+      "id": "S022",
+      "name": "被大聲指責",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S023",
+      "name": "遇到離譜言行",
+      "type": "Situation",
+      "usage_count": 13,
+      "meme_count": 12
+    },
+    {
+      "id": "S024",
+      "name": "得到幫助或好處",
+      "type": "Situation",
+      "usage_count": 4,
+      "meme_count": 4
+    },
+    {
+      "id": "S025",
+      "name": "無法回到從前",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 1
+    },
+    {
+      "id": "S027",
+      "name": "被要求或邀約",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S028",
+      "name": "要去上學",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S029",
+      "name": "要放假了",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S030",
+      "name": "金錢問題",
+      "type": "Situation",
+      "usage_count": 0,
+      "meme_count": 0
+    },
+    {
+      "id": "S031",
+      "name": "忍不住花錢",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S032",
+      "name": "花錢卻不值得",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S033",
+      "name": "手頭沒錢",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S034",
+      "name": "投資虧損",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S035",
+      "name": "說完想說的話",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S036",
+      "name": "感情與曖昧",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S037",
+      "name": "感情不順",
+      "type": "Situation",
+      "usage_count": 0,
+      "meme_count": 0
+    },
+    {
+      "id": "S038",
+      "name": "剛分手",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S039",
+      "name": "和對方鬧不愉快",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "S040",
+      "name": "朋友脫單",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S041",
+      "name": "被亂認老婆",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 1
+    },
+    {
+      "id": "S043",
+      "name": "得知意外消息",
+      "type": "Situation",
+      "usage_count": 4,
+      "meme_count": 4
+    },
+    {
+      "id": "S044",
+      "name": "大事即將發生",
+      "type": "Situation",
+      "usage_count": 0,
+      "meme_count": 0
+    },
+    {
+      "id": "S045",
+      "name": "好事即將到來",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "S046",
+      "name": "壞事即將來臨",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S047",
+      "name": "聽到可疑的說法",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S048",
+      "name": "被挑釁或調侃",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "S049",
+      "name": "頂撞長輩",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S050",
+      "name": "被批評",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S051",
+      "name": "遇到惹人生氣的事",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S052",
+      "name": "看到想吃的食物",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S053",
+      "name": "看到可愛的東西",
+      "type": "Situation",
+      "usage_count": 1,
+      "meme_count": 1
+    },
+    {
+      "id": "S054",
+      "name": "聽到認同的想法",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S055",
+      "name": "聽不懂對方在說什麼",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S056",
+      "name": "3C 出狀況",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    },
+    {
+      "id": "S057",
+      "name": "遇到可怕的事",
+      "type": "Situation",
+      "usage_count": 3,
+      "meme_count": 3
+    },
+    {
+      "id": "S058",
+      "name": "面對挑戰",
+      "type": "Situation",
+      "usage_count": 2,
+      "meme_count": 2
+    }
+  ],
+  "shared_concepts": {
+    "Situation": {
+      "shared": 31,
+      "total": 56,
+      "used": 50,
+      "ratio": 0.5535714285714286,
+      "ratio_among_used": 0.62
+    },
+    "Intent": {
+      "shared": 17,
+      "total": 21,
+      "used": 21,
+      "ratio": 0.8095238095238095,
+      "ratio_among_used": 0.8095238095238095
+    },
+    "Emotion": {
+      "shared": 12,
+      "total": 15,
+      "used": 15,
+      "ratio": 0.8,
+      "ratio_among_used": 0.8
+    }
+  },
+  "broader": {
+    "edges": 33,
+    "concepts": 39,
+    "longest_chain_edges": 3
+  },
+  "targets": {
+    "self": 57,
+    "other": 49,
+    "event": 18,
+    "": 0
+  },
+  "tones": {
+    "乾嘲": 2,
+    "低落": 1,
+    "俏皮": 1,
+    "反諷": 15,
+    "可愛": 4,
+    "嚴正": 1,
+    "委屈": 1,
+    "強硬": 1,
+    "懇求": 3,
+    "戲謔": 49,
+    "撒嬌": 6,
+    "溫和": 6,
+    "無力": 1,
+    "直白": 2,
+    "肯定": 2,
+    "自嘲": 1,
+    "親暱": 1,
+    "誇張": 24,
+    "調侃": 3
+  },
+  "curation": {
+    "keep": 109,
+    "drop": 69,
+    "drop_reasons": {
+      "VTuber截圖，需同溫層背景": 1,
+      "一般人新聞畫面，涉及隱私；裸露上身，無字幕的影片截圖，沒看過原梗看不懂": 1,
+      "不適合作為通用反應圖": 3,
+      "動漫/遊戲截圖或插畫，需作品背景": 16,
+      "動漫/遊戲截圖或插畫，需作品背景，以日文為主": 4,
+      "動漫/遊戲截圖或插畫，需作品背景，無字幕的影片截圖，沒看過原梗看不懂": 1,
+      "動漫/遊戲截圖或插畫，需作品背景，英文": 1,
+      "圖中文字意思不明": 1,
+      "多張拼貼合輯": 1,
+      "多格": 2,
+      "多格漫畫或長篇對話，不是單一反應": 2,
+      "多格漫畫或長篇對話，不是單一反應，動漫/遊戲截圖或插畫，需作品背景": 1,
+      "多格漫畫或長篇對話，不是單一反應，漫畫": 1,
+      "字幕與標題梗不符，用法不明": 1,
+      "情境笑話，不是可回覆用的反應圖": 2,
+      "情境笑話，不是可回覆用的反應圖，兩格": 1,
+      "情境過於特定": 2,
+      "未成年人配菸的合成圖，不適合課堂展示": 1,
+      "無字幕、語意不足": 2,
+      "無字幕的影片截圖，沒看過原梗看不懂": 10,
+      "無文字插畫，用法不明": 1,
+      "玩笑可能冒犯他人，不適合課堂展示": 1,
+      "畫面模糊": 2,
+      "畫面模糊、字幕被切斷、知名度低；一般人隱私疑慮": 1,
+      "畫面模糊，無字幕的影片截圖，沒看過原梗看不懂": 1,
+      "知名度低，意思不明": 2,
+      "簡筆畫，意思不明": 1,
+      "簡體長段責罵文字，非單句反應、非台灣常見": 1,
+      "聊天或網頁截圖，不是梗圖": 3,
+      "裸露上身被綑綁畫面，不適合課堂展示": 1,
+      "電影海報，無字幕的影片截圖，沒看過原梗看不懂": 1
+    }
+  },
+  "review": {
+    "decided": 126,
+    "other_or_blank": 0,
+    "decisions": {
+      "accept": {
+        "count": 124,
+        "ratio": 0.9841269841269841
+      },
+      "edit": {
+        "count": 0,
+        "ratio": 0.0
+      },
+      "reject": {
+        "count": 2,
+        "ratio": 0.015873015873015872
+      }
+    }
+  },
+  "extraction_models": {
+    "claude-opus-5-5": 20,
+    "gpt-6.2-sol": 89
+  }
+}

@@ -1,0 +1,99 @@
+{
+ "Q1": {
+  "parsed": {
+   "situation_ids": [
+    "S004"
+   ],
+   "intent_ids": [
+    "I001"
+   ],
+   "emotion_ids": [
+    "E003"
+   ],
+   "target": "self",
+   "tone": null,
+   "intent_status": "explicit",
+   "semantic_query": "需要一張嘲笑自己期中考考砸的自嘲梗圖"
+  },
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "explanations": {
+   "M149": "期中考炸掉，其實不會寫只能亂寫，用反話自嘲剛好。",
+   "M126": "期中考爆掉，明明懂道理卻寫不出來，自嘲能力不足。",
+   "M123": "期中考炸掉，讀了書成績仍爛，拿自己開玩笑自嘲。"
+  },
+  "query": "期中考直接爆掉，想找一張圖嘲笑自己"
+ },
+ "Q2": {
+  "parsed": {
+   "situation_ids": [
+    "S005"
+   ],
+   "intent_ids": [
+    "I001"
+   ],
+   "emotion_ids": [
+    "E001",
+    "E014"
+   ],
+   "target": "self",
+   "tone": "自嘲",
+   "intent_status": "explicit",
+   "semantic_query": "需要一張表達工作報告被老闆退件後，想拿自己開玩笑自嘲的梗圖"
+  },
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "explanations": {
+   "M126": "報告退件，明明知道該怎麼寫卻寫不好，自嘲工作能力不足。",
+   "M137": "報告退件仍拚命工作，自嘲沒回報，只在幫老闆過他想要的生活。",
+   "M112": "報告被退，自嘲沒及時脫身，被主管趁機塞工，大意沒閃。"
+  },
+  "query": "報告被老闆退件，想自嘲一下"
+ },
+ "Q3": {
+  "parsed": {
+   "situation_ids": [
+    "S004"
+   ],
+   "intent_ids": [
+    "I002"
+   ],
+   "emotion_ids": [
+    "E006"
+   ],
+   "target": "other",
+   "tone": null,
+   "intent_status": "explicit",
+   "semantic_query": "需要用來安慰考試考砸的朋友的梗圖"
+  },
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "explanations": {
+   "M167": "朋友考砸難過時，半開玩笑安慰，雖然這樣講沒有用但能表達關心。",
+   "M103": "考試挫折時給朋友安慰，拍肩貓表達「你辛苦了」，溫暖鼓勵。",
+   "M164": "朋友考砸難過甚至哭時，半開玩笑哄他別哭，哭了會變咩噗。"
+  },
+  "query": "朋友考試考砸了，想安慰他"
+ },
+ "Q4": {
+  "parsed": {
+   "situation_ids": [
+    "S023"
+   ],
+   "intent_ids": [
+    "I011"
+   ],
+   "emotion_ids": [
+    "E007"
+   ],
+   "target": "other",
+   "tone": null,
+   "intent_status": "explicit",
+   "semantic_query": "需要吐槽朋友超扯藉口的梗圖"
+  },
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "explanations": {
+   "M041": "朋友藉口離譜，若涉同類事雙重標準，用「那能一樣嗎」吐槽。",
+   "M005": "朋友說出離譜藉口，用「是在哈囉？」反問吐槽其荒謬行為。",
+   "M040": "若朋友藉口是以朋友之名說出，用「你說的這個朋友是不是你」調侃。"
+  },
+  "query": "朋友講了一個超扯的藉口，想吐槽他"
+ }
+}

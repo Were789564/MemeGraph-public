@@ -1,0 +1,12 @@
+id,type,name,aliases,definition,expandable
+S001,Situation,表現不佳,表現不好,表現未達合理預期,true
+S002,Situation,學業表現不佳,,學習或課業表現未達預期,true
+S003,Situation,考試表現不佳,考砸,考試表現未達預期,true
+S004,Situation,受到批評,被批評,自己的言行或表現受到負面評論,true
+S005,Situation,工作表現不佳,,工作表現未達預期,true
+S006,Situation,負面事件,,過度廣泛的根概念,false
+I001,Intent,自嘲,自我調侃|拿自己開玩笑,以自己為對象進行戲謔式評論,true
+I002,Intent,回應批評,,回應對自己或自身表現的批評,true
+I003,Intent,安慰,,對他人表達關心與支持,true
+E001,Emotion,無奈,,對難以改變的處境感到無力,true
+E002,Emotion,不滿,,對某人或某事感到不滿意,true

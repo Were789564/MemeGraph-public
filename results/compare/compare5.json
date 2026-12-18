@@ -1,0 +1,422 @@
+[
+ {
+  "id": "Q1",
+  "query": "期中考直接爆掉，想找一張圖嘲笑自己",
+  "focus": "多跳：考試表現不佳 → 學業表現不佳 → 表現不佳",
+  "llm_model": "nvidia/nemotron-3.5-super-vl:free",
+  "parsed": {
+   "situation": [
+    "考試表現不佳"
+   ],
+   "intent": [
+    "自嘲"
+   ],
+   "emotion": [
+    "難過"
+   ]
+  },
+  "target": "self",
+  "rag": [
+   {
+    "id": "M149",
+    "title": "讚啦！我每一題都會！",
+    "score": 0.9437,
+    "semantic": 0.9437,
+    "graph": 0.0,
+    "usage": "其實不會寫、只能亂寫一通時，用反話自嘲",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M131",
+    "title": "上課被老師指定回答",
+    "score": 0.9384,
+    "semantic": 0.9384,
+    "graph": 0.0,
+    "usage": "上課被老師突然點名回答，腦袋一片空白時自嘲",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M124",
+    "title": "沒事，我很好",
+    "score": 0.938,
+    "semantic": 0.938,
+    "graph": 0.0,
+    "usage": "遭遇挫折時，用這張圖自嘲自己硬撐。",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   }
+  ],
+  "graphrag": [
+   {
+    "id": "M149",
+    "title": "讚啦！我每一題都會！",
+    "score": 0.9757,
+    "semantic": 0.9515,
+    "graph": 1.0,
+    "usage": "其實不會寫、只能亂寫一通時，用反話自嘲",
+    "path": "考試表現不佳",
+    "explanation": "期中考炸掉，其實不會寫只能亂寫，用反話自嘲剛好。",
+    "explanation_source": "llm"
+   },
+   {
+    "id": "M126",
+    "title": "讀書道理我都懂，我就是寫不出來",
+    "score": 0.9104,
+    "semantic": 0.9407,
+    "graph": 0.88,
+    "usage": "知道該怎麼做卻怎麼樣都做不好時，自嘲自己能力不足",
+    "path": "考試表現不佳 → 學業表現不佳 → 表現不佳",
+    "explanation": "期中考爆掉，明明懂道理卻寫不出來，自嘲能力不足。",
+    "explanation_source": "llm"
+   },
+   {
+    "id": "M123",
+    "title": "讀了書，成績還是一樣爛",
+    "score": 0.8891,
+    "semantic": 0.945,
+    "graph": 0.8333,
+    "usage": "努力準備考試，成績還是很差時拿自己開玩笑",
+    "path": "考試表現不佳",
+    "explanation": "期中考炸掉，讀了書成績仍爛，拿自己開玩笑自嘲。",
+    "explanation_source": "llm"
+   }
+  ]
+ },
+ {
+  "id": "Q2",
+  "query": "報告被老闆退件，想自嘲一下",
+  "focus": "多跳：工作表現不佳沒有直接用法，要靠上位概念找圖",
+  "llm_model": "nvidia/nemotron-3.5-super-vl:free",
+  "parsed": {
+   "situation": [
+    "工作表現不佳"
+   ],
+   "intent": [
+    "自嘲"
+   ],
+   "emotion": [
+    "無奈",
+    "懊惱"
+   ]
+  },
+  "target": "self",
+  "rag": [
+   {
+    "id": "M137",
+    "title": "只要我夠努力，老闆一定會過上他想要的生活",
+    "score": 0.9424,
+    "semantic": 0.9424,
+    "graph": 0.0,
+    "usage": "加班或拚命工作卻沒有回報時，自嘲自己是在幫老闆圓夢",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M131",
+    "title": "上課被老師指定回答",
+    "score": 0.9374,
+    "semantic": 0.9374,
+    "graph": 0.0,
+    "usage": "上課被老師突然點名回答，腦袋一片空白時自嘲",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M118",
+    "title": "老闆，不要再玩我了",
+    "score": 0.937,
+    "semantic": 0.937,
+    "graph": 0.0,
+    "usage": "被老闆一直加工作或改需求時，委屈地抱怨",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   }
+  ],
+  "graphrag": [
+   {
+    "id": "M126",
+    "title": "讀書道理我都懂，我就是寫不出來",
+    "score": 0.8524,
+    "semantic": 0.9382,
+    "graph": 0.7667,
+    "usage": "知道該怎麼做卻怎麼樣都做不好時，自嘲自己能力不足",
+    "path": "工作表現不佳 → 表現不佳",
+    "explanation": "報告退件，明明知道該怎麼寫卻寫不好，自嘲工作能力不足。",
+    "explanation_source": "llm"
+   },
+   {
+    "id": "M137",
+    "title": "只要我夠努力，老闆一定會過上他想要的生活",
+    "score": 0.7664,
+    "semantic": 0.9494,
+    "graph": 0.5833,
+    "usage": "加班或拚命工作卻沒有回報時，自嘲自己是在幫老闆圓夢",
+    "path": "自嘲",
+    "explanation": "報告退件仍拚命工作，自嘲沒回報，只在幫老闆過他想要的生活。",
+    "explanation_source": "llm"
+   },
+   {
+    "id": "M112",
+    "title": "我大意了，沒有閃",
+    "score": 0.7641,
+    "semantic": 0.9449,
+    "graph": 0.5833,
+    "usage": "沒及時脫身，被主管或別人趁機塞了額外工作",
+    "path": "自嘲",
+    "explanation": "報告被退，自嘲沒及時脫身，被主管趁機塞工，大意沒閃。",
+    "explanation_source": "llm"
+   }
+  ]
+ },
+ {
+  "id": "Q3",
+  "query": "朋友考試考砸了，想安慰他",
+  "focus": "與 Q1 情境相同、意圖與對象相反",
+  "llm_model": "nvidia/nemotron-3.5-super-vl:free",
+  "parsed": {
+   "situation": [
+    "考試表現不佳"
+   ],
+   "intent": [
+    "安慰"
+   ],
+   "emotion": [
+    "同情"
+   ]
+  },
+  "target": "other",
+  "rag": [
+   {
+    "id": "M167",
+    "title": "不要難過啦～雖然這樣講沒有用",
+    "score": 0.941,
+    "semantic": 0.941,
+    "graph": 0.0,
+    "usage": "朋友考砸或失敗難過時，半開玩笑地安慰他",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M149",
+    "title": "讚啦！我每一題都會！",
+    "score": 0.9328,
+    "semantic": 0.9328,
+    "graph": 0.0,
+    "usage": "考試題目剛好都會寫時，誇張地表達得意",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M123",
+    "title": "讀了書，成績還是一樣爛",
+    "score": 0.9321,
+    "semantic": 0.9321,
+    "graph": 0.0,
+    "usage": "朋友抱怨讀了書還是考不好時，用這張圖調侃他",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   }
+  ],
+  "graphrag": [
+   {
+    "id": "M167",
+    "title": "不要難過啦～雖然這樣講沒有用",
+    "score": 0.8079,
+    "semantic": 0.9491,
+    "graph": 0.6667,
+    "usage": "朋友考砸或失敗難過時，半開玩笑地安慰他",
+    "path": "安慰",
+    "explanation": "朋友考砸難過時，半開玩笑安慰，雖然這樣講沒有用但能表達關心。",
+    "explanation_source": "llm"
+   },
+   {
+    "id": "M103",
+    "title": "你辛苦了（拍肩貓）",
+    "score": 0.804,
+    "semantic": 0.9414,
+    "graph": 0.6667,
+    "usage": "朋友被罵或遇到挫折時，給他一點安慰",
+    "path": "安慰",
+    "explanation": "考試挫折時給朋友安慰，拍肩貓表達「你辛苦了」，溫暖鼓勵。",
+    "explanation_source": "llm"
+   },
+   {
+    "id": "M164",
+    "title": "不哭不哭，越哭越咩噗",
+    "score": 0.8022,
+    "semantic": 0.9378,
+    "graph": 0.6667,
+    "usage": "朋友在哭或難過時，半開玩笑地哄他別哭了，哭了會變醜",
+    "path": "安慰",
+    "explanation": "朋友考砸難過甚至哭時，半開玩笑哄他別哭，哭了會變咩噗。",
+    "explanation_source": "llm"
+   }
+  ]
+ },
+ {
+  "id": "Q4",
+  "query": "朋友講了一個超扯的藉口，想吐槽他",
+  "focus": "意圖與語氣的區分（吐槽 vs. 抱怨／自嘲）",
+  "llm_model": "nvidia/nemotron-3.5-super-vl:free",
+  "parsed": {
+   "situation": [
+    "遇到離譜言行"
+   ],
+   "intent": [
+    "吐槽"
+   ],
+   "emotion": [
+    "不滿"
+   ]
+  },
+  "target": "other",
+  "rag": [
+   {
+    "id": "M040",
+    "title": "你說的這個朋友是不是你",
+    "score": 0.9342,
+    "semantic": 0.9342,
+    "graph": 0.0,
+    "usage": "有人以朋友的名義講難以啟齒的事時，調侃他其實在說自己。",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M123",
+    "title": "讀了書，成績還是一樣爛",
+    "score": 0.932,
+    "semantic": 0.932,
+    "graph": 0.0,
+    "usage": "朋友抱怨讀了書還是考不好時，用這張圖調侃他",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M110",
+    "title": "我又幹嘛了嗎",
+    "score": 0.9311,
+    "semantic": 0.9311,
+    "graph": 0.0,
+    "usage": "被親近的人突然發脾氣又不知道原因時，自嘲一頭霧水。",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   }
+  ],
+  "graphrag": [
+   {
+    "id": "M041",
+    "title": "那能一樣嗎",
+    "score": 0.968,
+    "semantic": 0.936,
+    "graph": 1.0,
+    "usage": "對方對相似的事採兩套標準時，用這張卡吐槽。",
+    "path": "遇到離譜言行",
+    "explanation": "朋友藉口離譜，若涉同類事雙重標準，用「那能一樣嗎」吐槽。",
+    "explanation_source": "llm"
+   },
+   {
+    "id": "M005",
+    "title": "是在哈囉？",
+    "score": 0.9676,
+    "semantic": 0.9351,
+    "graph": 1.0,
+    "usage": "看到對方做出莫名其妙的事時，用反問吐槽。",
+    "path": "遇到離譜言行",
+    "explanation": "朋友說出離譜藉口，用「是在哈囉？」反問吐槽其荒謬行為。",
+    "explanation_source": "llm"
+   },
+   {
+    "id": "M040",
+    "title": "你說的這個朋友是不是你",
+    "score": 0.8878,
+    "semantic": 0.9422,
+    "graph": 0.8333,
+    "usage": "有人以朋友的名義講難以啟齒的事時，調侃他其實在說自己。",
+    "path": "遇到離譜言行",
+    "explanation": "若朋友藉口是以朋友之名說出，用「你說的這個朋友是不是你」調侃。",
+    "explanation_source": "llm"
+   }
+  ]
+ },
+ {
+  "id": "Q5",
+  "query": "「讀了書，成績還是一樣爛」還能用在哪些情境？（從梗圖出發）",
+  "focus": "多跳：梗圖 → 用法 → 概念（→ 上位）→ 其他梗圖",
+  "source_usages": [
+   "努力準備考試，成績還是很差時拿自己開玩笑",
+   "朋友抱怨讀了書還是考不好時，用這張圖調侃他"
+  ],
+  "rag": [
+   {
+    "id": "M149",
+    "title": "讚啦！我每一題都會！",
+    "score": 0.9396,
+    "semantic": 0.9396,
+    "graph": 0.0,
+    "usage": "考試題目剛好都會寫時，誇張地表達得意",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M126",
+    "title": "讀書道理我都懂，我就是寫不出來",
+    "score": 0.9368,
+    "semantic": 0.9368,
+    "graph": 0.0,
+    "usage": "準備考試或寫作業時，明明看懂了卻寫不出答案，向別人訴苦",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   },
+   {
+    "id": "M167",
+    "title": "不要難過啦～雖然這樣講沒有用",
+    "score": 0.9358,
+    "semantic": 0.9358,
+    "graph": 0.0,
+    "usage": "朋友考砸或失敗難過時，半開玩笑地安慰他",
+    "path": "",
+    "explanation": "",
+    "explanation_source": ""
+   }
+  ],
+  "graphrag": [
+   {
+    "id": "M149",
+    "title": "讚啦！我每一題都會！",
+    "graph": 1.0,
+    "usage": "其實不會寫、只能亂寫一通時，用反話自嘲",
+    "path": "考試表現不佳"
+   },
+   {
+    "id": "M053",
+    "title": "Oh! My God! 你遜斃了！",
+    "graph": 0.82,
+    "usage": "朋友做了很遜或丟臉的事、表現失常時，誇張地調侃他",
+    "path": "吐槽"
+   },
+   {
+    "id": "M126",
+    "title": "讀書道理我都懂，我就是寫不出來",
+    "graph": 0.82,
+    "usage": "知道該怎麼做卻怎麼樣都做不好時，自嘲自己能力不足",
+    "path": "自嘲"
+   }
+  ]
+ }
+]

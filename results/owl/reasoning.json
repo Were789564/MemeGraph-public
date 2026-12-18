@@ -1,0 +1,344 @@
+{
+ "asserted_triples": 1997,
+ "inferred_triples": 1223,
+ "consistent": true,
+ "errors": [],
+ "negative_test": {
+  "injected": "S001 a Situation, Intent",
+  "detected": true,
+  "messages": [
+   "Disjoint classes https://example.org/memegraph#Situation and https://example.org/memegraph#Intent have a common individual https://example.org/memegraph#S001"
+  ]
+ },
+ "rules": {
+  "ComfortUsage": "ComfortUsage ≡ ∃hasIntent.{安慰}",
+  "SelfMockeryUsage": "SelfMockeryUsage ≡ ∃hasIntent.{自嘲}",
+  "RoastUsage": "RoastUsage ≡ ∃hasIntent.{吐槽}",
+  "SetbackSituation": "SetbackSituation ≡ {遭遇挫折} ⊔ ∃broader.{遭遇挫折}",
+  "ComfortMeme": "ComfortMeme ≡ ∃hasUsage.ComfortUsage",
+  "SelfMockeryMeme": "SelfMockeryMeme ≡ ∃hasUsage.SelfMockeryUsage",
+  "SetbackMeme": "SetbackMeme ≡ ∃fitsSituation.SetbackSituation"
+ },
+ "inferred_by_kind": {
+  "relevantSituation": 212,
+  "fitsSituation": 191,
+  "type Usage": 124,
+  "usageOf": 124,
+  "servesIntent": 119,
+  "type Concept": 92,
+  "inBroaderSituation": 89,
+  "type SelfDirectedUsage": 57,
+  "type OtherDirectedUsage": 49,
+  "narrower": 45,
+  "type SetbackMeme": 23,
+  "type SelfMockeryUsage": 22,
+  "type SelfMockeryMeme": 21,
+  "type RoastUsage": 16,
+  "type SetbackSituation": 14,
+  "broader": 12,
+  "type ComfortUsage": 7,
+  "type ComfortMeme": 6
+ },
+ "examples": {
+  "type Concept": [
+   "E001（無奈） —a→ Concept",
+   "E003（難過） —a→ Concept",
+   "E005（錯愕） —a→ Concept",
+   "E006（同情） —a→ Concept"
+  ],
+  "fitsSituation": [
+   "M005（是在哈囉？） —fitsSituation→ S023（遇到離譜言行）",
+   "M006（你在大聲什麼啦） —fitsSituation→ S021（起爭執）",
+   "M006（你在大聲什麼啦） —fitsSituation→ S022（被大聲指責）",
+   "M006（你在大聲什麼啦） —fitsSituation→ S050（被批評）"
+  ],
+  "servesIntent": [
+   "M005（是在哈囉？） —servesIntent→ I011（吐槽）",
+   "M006（你在大聲什麼啦） —servesIntent→ I013（回嗆）",
+   "M007（老弟，你是負責搞笑的是嗎） —servesIntent→ I011（吐槽）",
+   "M010（情況從糟糕變成難以理解） —servesIntent→ I011（吐槽）"
+  ],
+  "type SetbackMeme": [
+   "M012（我不敢相信你這樣對待我） —a→ SetbackMeme",
+   "M023（跌爛了，全部清倉） —a→ SetbackMeme",
+   "M029（我怎麼會 emo 呢） —a→ SetbackMeme",
+   "M053（Oh! My God! 你遜斃了！） —a→ SetbackMeme"
+  ],
+  "type SelfMockeryMeme": [
+   "M022（剃一半沒電了，今天先這樣） —a→ SelfMockeryMeme",
+   "M029（我怎麼會 emo 呢） —a→ SelfMockeryMeme",
+   "M032（今天上學與明天上學） —a→ SelfMockeryMeme",
+   "M065（請問她是喜歡我嗎） —a→ SelfMockeryMeme"
+  ],
+  "type ComfortMeme": [
+   "M103（你辛苦了（拍肩貓）） —a→ ComfortMeme",
+   "M163（不要生氣了，我陪你） —a→ ComfortMeme",
+   "M164（不哭不哭，越哭越咩噗） —a→ ComfortMeme",
+   "M165（下雨天上班辛苦了） —a→ ComfortMeme"
+  ],
+  "type SetbackSituation": [
+   "S001（遭遇挫折） —a→ SetbackSituation",
+   "S002（表現不佳） —a→ SetbackSituation",
+   "S003（學業表現不佳） —a→ SetbackSituation",
+   "S004（考試表現不佳） —a→ SetbackSituation"
+  ],
+  "narrower": [
+   "S001（遭遇挫折） —narrower→ S002（表現不佳）",
+   "S001（遭遇挫折） —narrower→ S003（學業表現不佳）",
+   "S001（遭遇挫折） —narrower→ S004（考試表現不佳）",
+   "S001（遭遇挫折） —narrower→ S005（工作表現不佳）"
+  ],
+  "broader": [
+   "S003（學業表現不佳） —broader→ S001（遭遇挫折）",
+   "S004（考試表現不佳） —broader→ S001（遭遇挫折）",
+   "S004（考試表現不佳） —broader→ S002（表現不佳）",
+   "S005（工作表現不佳） —broader→ S001（遭遇挫折）"
+  ],
+  "type OtherDirectedUsage": [
+   "U005_1 —a→ OtherDirectedUsage",
+   "U006_1 —a→ OtherDirectedUsage",
+   "U007_1 —a→ OtherDirectedUsage",
+   "U012_1 —a→ OtherDirectedUsage"
+  ],
+  "type RoastUsage": [
+   "U005_1 —a→ RoastUsage",
+   "U007_1 —a→ RoastUsage",
+   "U010_1 —a→ RoastUsage",
+   "U023_1 —a→ RoastUsage"
+  ],
+  "type Usage": [
+   "U005_1 —a→ Usage",
+   "U006_1 —a→ Usage",
+   "U007_1 —a→ Usage",
+   "U010_1 —a→ Usage"
+  ],
+  "relevantSituation": [
+   "U005_1 —relevantSituation→ S023（遇到離譜言行）",
+   "U006_1 —relevantSituation→ S021（起爭執）",
+   "U006_1 —relevantSituation→ S022（被大聲指責）",
+   "U006_1 —relevantSituation→ S050（被批評）"
+  ],
+  "usageOf": [
+   "U005_1 —usageOf→ M005（是在哈囉？）",
+   "U006_1 —usageOf→ M006（你在大聲什麼啦）",
+   "U007_1 —usageOf→ M007（老弟，你是負責搞笑的是嗎）",
+   "U010_1 —usageOf→ M010（情況從糟糕變成難以理解）"
+  ],
+  "inBroaderSituation": [
+   "U006_1 —inBroaderSituation→ S021（起爭執）",
+   "U006_1 —inBroaderSituation→ S050（被批評）",
+   "U012_1 —inBroaderSituation→ S001（遭遇挫折）",
+   "U012_1 —inBroaderSituation→ S036（感情與曖昧）"
+  ],
+  "type SelfDirectedUsage": [
+   "U019_1 —a→ SelfDirectedUsage",
+   "U022_1 —a→ SelfDirectedUsage",
+   "U028_1 —a→ SelfDirectedUsage",
+   "U029_1 —a→ SelfDirectedUsage"
+  ],
+  "type SelfMockeryUsage": [
+   "U022_1 —a→ SelfMockeryUsage",
+   "U029_1 —a→ SelfMockeryUsage",
+   "U032_1 —a→ SelfMockeryUsage",
+   "U065_1 —a→ SelfMockeryUsage"
+  ],
+  "type ComfortUsage": [
+   "U103_1 —a→ ComfortUsage",
+   "U103_2 —a→ ComfortUsage",
+   "U163_1 —a→ ComfortUsage",
+   "U164_1 —a→ ComfortUsage"
+  ]
+ },
+ "usages": 124,
+ "situation_closure": {
+  "fitsSituation": 191,
+  "relevantSituation": 212,
+  "inBroaderSituation": 89
+ },
+ "key_inferred_facts": [
+  {
+   "meme": "M012",
+   "title": "我不敢相信你這樣對待我",
+   "usage": "U012_1",
+   "chain": [
+    "和對方鬧不愉快",
+    "感情不順",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M029",
+   "title": "我怎麼會 emo 呢",
+   "usage": "U029_1",
+   "chain": [
+    "剛分手",
+    "感情不順",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M110",
+   "title": "我又幹嘛了嗎",
+   "usage": "U110_1",
+   "chain": [
+    "和對方鬧不愉快",
+    "感情不順",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M112",
+   "title": "我大意了，沒有閃",
+   "usage": "U112_1",
+   "chain": [
+    "犯錯",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M120",
+   "title": "不要不回我",
+   "usage": "U120_1",
+   "chain": [
+    "和對方鬧不愉快",
+    "感情不順",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M123",
+   "title": "讀了書，成績還是一樣爛",
+   "usage": "U123_1",
+   "chain": [
+    "考試表現不佳",
+    "學業表現不佳",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M123",
+   "title": "讀了書，成績還是一樣爛",
+   "usage": "U123_2",
+   "chain": [
+    "考試表現不佳",
+    "學業表現不佳",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M124",
+   "title": "沒事，我很好",
+   "usage": "U124_1",
+   "chain": [
+    "剛分手",
+    "感情不順",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M125",
+   "title": "我不是故意的（倉鼠）",
+   "usage": "U125_1",
+   "chain": [
+    "犯錯",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M125",
+   "title": "我不是故意的（倉鼠）",
+   "usage": "U125_2",
+   "chain": [
+    "遊戲表現不佳",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M126",
+   "title": "讀書道理我都懂，我就是寫不出來",
+   "usage": "U126_1",
+   "chain": [
+    "學業表現不佳",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M131",
+   "title": "上課被老師指定回答",
+   "usage": "U131_1",
+   "chain": [
+    "被突然提問答不出來",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M131",
+   "title": "上課被老師指定回答",
+   "usage": "U131_2",
+   "chain": [
+    "被突然提問答不出來",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M149",
+   "title": "讚啦！我每一題都會！",
+   "usage": "U149_2",
+   "chain": [
+    "考試表現不佳",
+    "學業表現不佳",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M158",
+   "title": "因為我很可愛所以必須原諒我",
+   "usage": "U158_1",
+   "chain": [
+    "犯錯",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M159",
+   "title": "寶貝對不起",
+   "usage": "U159_1",
+   "chain": [
+    "犯錯",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  },
+  {
+   "meme": "M171",
+   "title": "人家知道錯了",
+   "usage": "U171_1",
+   "chain": [
+    "犯錯",
+    "表現不佳",
+    "遭遇挫折"
+   ]
+  }
+ ],
+ "retrieval_check": {
+  "max_hops": 2,
+  "retrieval_pairs": 65,
+  "entailed": 65,
+  "missing": [],
+  "owl_pairs": 89,
+  "owl_only": 24,
+  "owl_only_reasons": {
+   "root not expanded": 24
+  }
+ }
+}

@@ -1,0 +1,487 @@
+{
+  "k": 5,
+  "rated_pairs": 423,
+  "total_pairs": 423,
+  "method_names": {
+    "B0": "純文字搜尋（傳統 RAG）",
+    "B1": "先讓 LLM 理解查詢",
+    "B2": "標籤掛在梗圖上",
+    "B3": "標籤掛在用法上",
+    "M": "再往上找相近情境（完整 GraphRAG）",
+    "EMO": "只比情緒",
+    "NODECAY": "往上找但不打折",
+    "NOLLM": "完整方法但不用 LLM"
+  },
+  "overall": {
+    "B0": {
+      "n": 40,
+      "good_per_query": 1.85,
+      "usable_per_query": 2.35,
+      "bad_share": 0.53,
+      "top1_good_share": 0.575,
+      "mean_first_good": 2.55,
+      "no_good_share": 0.225
+    },
+    "B1": {
+      "n": 40,
+      "good_per_query": 2.0,
+      "usable_per_query": 2.45,
+      "bad_share": 0.51,
+      "top1_good_share": 0.55,
+      "mean_first_good": 2.525,
+      "no_good_share": 0.175
+    },
+    "B2": {
+      "n": 40,
+      "good_per_query": 2.55,
+      "usable_per_query": 2.925,
+      "bad_share": 0.415,
+      "top1_good_share": 0.65,
+      "mean_first_good": 1.7,
+      "no_good_share": 0.05
+    },
+    "B3": {
+      "n": 40,
+      "good_per_query": 2.5,
+      "usable_per_query": 2.875,
+      "bad_share": 0.425,
+      "top1_good_share": 0.65,
+      "mean_first_good": 1.75,
+      "no_good_share": 0.075
+    },
+    "M": {
+      "n": 40,
+      "good_per_query": 2.575,
+      "usable_per_query": 2.975,
+      "bad_share": 0.405,
+      "top1_good_share": 0.675,
+      "mean_first_good": 1.625,
+      "no_good_share": 0.05
+    },
+    "EMO": {
+      "n": 40,
+      "good_per_query": 2.3,
+      "usable_per_query": 2.7,
+      "bad_share": 0.46,
+      "top1_good_share": 0.625,
+      "mean_first_good": 1.975,
+      "no_good_share": 0.05
+    },
+    "NODECAY": {
+      "n": 40,
+      "good_per_query": 2.55,
+      "usable_per_query": 2.95,
+      "bad_share": 0.41,
+      "top1_good_share": 0.675,
+      "mean_first_good": 1.625,
+      "no_good_share": 0.05
+    },
+    "NOLLM": {
+      "n": 40,
+      "good_per_query": 1.975,
+      "usable_per_query": 2.475,
+      "bad_share": 0.505,
+      "top1_good_share": 0.6,
+      "mean_first_good": 2.25,
+      "no_good_share": 0.175
+    }
+  },
+  "by_category": {
+    "explicit": {
+      "B0": {
+        "n": 13,
+        "good_per_query": 1.6923076923076923,
+        "usable_per_query": 2.4615384615384617,
+        "bad_share": 0.5076923076923077,
+        "top1_good_share": 0.5384615384615384,
+        "mean_first_good": 2.6923076923076925,
+        "no_good_share": 0.23076923076923078
+      },
+      "B1": {
+        "n": 13,
+        "good_per_query": 2.0,
+        "usable_per_query": 2.6923076923076925,
+        "bad_share": 0.46153846153846156,
+        "top1_good_share": 0.5384615384615384,
+        "mean_first_good": 2.6153846153846154,
+        "no_good_share": 0.15384615384615385
+      },
+      "B2": {
+        "n": 13,
+        "good_per_query": 2.769230769230769,
+        "usable_per_query": 3.4615384615384617,
+        "bad_share": 0.3076923076923077,
+        "top1_good_share": 0.6923076923076923,
+        "mean_first_good": 1.5384615384615385,
+        "no_good_share": 0.0
+      },
+      "B3": {
+        "n": 13,
+        "good_per_query": 2.6923076923076925,
+        "usable_per_query": 3.3846153846153846,
+        "bad_share": 0.3230769230769231,
+        "top1_good_share": 0.6923076923076923,
+        "mean_first_good": 1.5384615384615385,
+        "no_good_share": 0.0
+      },
+      "M": {
+        "n": 13,
+        "good_per_query": 2.769230769230769,
+        "usable_per_query": 3.4615384615384617,
+        "bad_share": 0.3076923076923077,
+        "top1_good_share": 0.7692307692307693,
+        "mean_first_good": 1.4615384615384615,
+        "no_good_share": 0.0
+      },
+      "EMO": {
+        "n": 13,
+        "good_per_query": 2.1538461538461537,
+        "usable_per_query": 2.769230769230769,
+        "bad_share": 0.4461538461538462,
+        "top1_good_share": 0.5384615384615384,
+        "mean_first_good": 2.1538461538461537,
+        "no_good_share": 0.07692307692307693
+      },
+      "NODECAY": {
+        "n": 13,
+        "good_per_query": 2.6923076923076925,
+        "usable_per_query": 3.3846153846153846,
+        "bad_share": 0.3230769230769231,
+        "top1_good_share": 0.7692307692307693,
+        "mean_first_good": 1.4615384615384615,
+        "no_good_share": 0.0
+      },
+      "NOLLM": {
+        "n": 13,
+        "good_per_query": 2.3076923076923075,
+        "usable_per_query": 3.076923076923077,
+        "bad_share": 0.38461538461538464,
+        "top1_good_share": 0.6923076923076923,
+        "mean_first_good": 1.8461538461538463,
+        "no_good_share": 0.07692307692307693
+      }
+    },
+    "implicit": {
+      "B0": {
+        "n": 10,
+        "good_per_query": 1.1,
+        "usable_per_query": 1.3,
+        "bad_share": 0.74,
+        "top1_good_share": 0.4,
+        "mean_first_good": 3.4,
+        "no_good_share": 0.4
+      },
+      "B1": {
+        "n": 10,
+        "good_per_query": 1.2,
+        "usable_per_query": 1.3,
+        "bad_share": 0.74,
+        "top1_good_share": 0.4,
+        "mean_first_good": 3.3,
+        "no_good_share": 0.3
+      },
+      "B2": {
+        "n": 10,
+        "good_per_query": 2.3,
+        "usable_per_query": 2.4,
+        "bad_share": 0.52,
+        "top1_good_share": 0.4,
+        "mean_first_good": 2.2,
+        "no_good_share": 0.1
+      },
+      "B3": {
+        "n": 10,
+        "good_per_query": 2.3,
+        "usable_per_query": 2.4,
+        "bad_share": 0.52,
+        "top1_good_share": 0.5,
+        "mean_first_good": 1.9,
+        "no_good_share": 0.1
+      },
+      "M": {
+        "n": 10,
+        "good_per_query": 2.3,
+        "usable_per_query": 2.5,
+        "bad_share": 0.5,
+        "top1_good_share": 0.5,
+        "mean_first_good": 1.9,
+        "no_good_share": 0.1
+      },
+      "EMO": {
+        "n": 10,
+        "good_per_query": 1.9,
+        "usable_per_query": 2.1,
+        "bad_share": 0.58,
+        "top1_good_share": 0.6,
+        "mean_first_good": 2.0,
+        "no_good_share": 0.0
+      },
+      "NODECAY": {
+        "n": 10,
+        "good_per_query": 2.3,
+        "usable_per_query": 2.5,
+        "bad_share": 0.5,
+        "top1_good_share": 0.5,
+        "mean_first_good": 1.9,
+        "no_good_share": 0.1
+      },
+      "NOLLM": {
+        "n": 10,
+        "good_per_query": 1.1,
+        "usable_per_query": 1.4,
+        "bad_share": 0.72,
+        "top1_good_share": 0.4,
+        "mean_first_good": 3.2,
+        "no_good_share": 0.4
+      }
+    },
+    "pair": {
+      "B0": {
+        "n": 12,
+        "good_per_query": 2.75,
+        "usable_per_query": 3.0833333333333335,
+        "bad_share": 0.38333333333333336,
+        "top1_good_share": 0.75,
+        "mean_first_good": 1.5833333333333333,
+        "no_good_share": 0.08333333333333333
+      },
+      "B1": {
+        "n": 12,
+        "good_per_query": 2.8333333333333335,
+        "usable_per_query": 3.25,
+        "bad_share": 0.35,
+        "top1_good_share": 0.75,
+        "mean_first_good": 1.5833333333333333,
+        "no_good_share": 0.08333333333333333
+      },
+      "B2": {
+        "n": 12,
+        "good_per_query": 2.9166666666666665,
+        "usable_per_query": 3.0833333333333335,
+        "bad_share": 0.38333333333333336,
+        "top1_good_share": 0.8333333333333334,
+        "mean_first_good": 1.25,
+        "no_good_share": 0.0
+      },
+      "B3": {
+        "n": 12,
+        "good_per_query": 2.9166666666666665,
+        "usable_per_query": 3.0833333333333335,
+        "bad_share": 0.38333333333333336,
+        "top1_good_share": 0.8333333333333334,
+        "mean_first_good": 1.25,
+        "no_good_share": 0.0
+      },
+      "M": {
+        "n": 12,
+        "good_per_query": 2.9166666666666665,
+        "usable_per_query": 3.0833333333333335,
+        "bad_share": 0.38333333333333336,
+        "top1_good_share": 0.8333333333333334,
+        "mean_first_good": 1.25,
+        "no_good_share": 0.0
+      },
+      "EMO": {
+        "n": 12,
+        "good_per_query": 3.0,
+        "usable_per_query": 3.3333333333333335,
+        "bad_share": 0.3333333333333333,
+        "top1_good_share": 0.8333333333333334,
+        "mean_first_good": 1.4166666666666667,
+        "no_good_share": 0.0
+      },
+      "NODECAY": {
+        "n": 12,
+        "good_per_query": 2.9166666666666665,
+        "usable_per_query": 3.0833333333333335,
+        "bad_share": 0.38333333333333336,
+        "top1_good_share": 0.8333333333333334,
+        "mean_first_good": 1.25,
+        "no_good_share": 0.0
+      },
+      "NOLLM": {
+        "n": 12,
+        "good_per_query": 2.4166666666666665,
+        "usable_per_query": 2.6666666666666665,
+        "bad_share": 0.4666666666666667,
+        "top1_good_share": 0.6666666666666666,
+        "mean_first_good": 1.9166666666666667,
+        "no_good_share": 0.08333333333333333
+      }
+    },
+    "multihop": {
+      "B0": {
+        "n": 5,
+        "good_per_query": 1.6,
+        "usable_per_query": 2.4,
+        "bad_share": 0.52,
+        "top1_good_share": 0.6,
+        "mean_first_good": 2.8,
+        "no_good_share": 0.2
+      },
+      "B1": {
+        "n": 5,
+        "good_per_query": 1.6,
+        "usable_per_query": 2.2,
+        "bad_share": 0.56,
+        "top1_good_share": 0.4,
+        "mean_first_good": 3.0,
+        "no_good_share": 0.2
+      },
+      "B2": {
+        "n": 5,
+        "good_per_query": 1.6,
+        "usable_per_query": 2.2,
+        "bad_share": 0.56,
+        "top1_good_share": 0.6,
+        "mean_first_good": 2.2,
+        "no_good_share": 0.2
+      },
+      "B3": {
+        "n": 5,
+        "good_per_query": 1.4,
+        "usable_per_query": 2.0,
+        "bad_share": 0.6,
+        "top1_good_share": 0.4,
+        "mean_first_good": 3.2,
+        "no_good_share": 0.4
+      },
+      "M": {
+        "n": 5,
+        "good_per_query": 1.8,
+        "usable_per_query": 2.4,
+        "bad_share": 0.52,
+        "top1_good_share": 0.4,
+        "mean_first_good": 2.4,
+        "no_good_share": 0.2
+      },
+      "EMO": {
+        "n": 5,
+        "good_per_query": 1.8,
+        "usable_per_query": 2.2,
+        "bad_share": 0.56,
+        "top1_good_share": 0.4,
+        "mean_first_good": 2.8,
+        "no_good_share": 0.2
+      },
+      "NODECAY": {
+        "n": 5,
+        "good_per_query": 1.8,
+        "usable_per_query": 2.4,
+        "bad_share": 0.52,
+        "top1_good_share": 0.4,
+        "mean_first_good": 2.4,
+        "no_good_share": 0.2
+      },
+      "NOLLM": {
+        "n": 5,
+        "good_per_query": 1.8,
+        "usable_per_query": 2.6,
+        "bad_share": 0.48,
+        "top1_good_share": 0.6,
+        "mean_first_good": 2.2,
+        "no_good_share": 0.2
+      }
+    }
+  },
+  "comparisons": {
+    "M-B0": {
+      "good_diff": 0.725,
+      "ci95": [
+        0.275,
+        1.15
+      ],
+      "stable": true
+    },
+    "M-B1": {
+      "good_diff": 0.575,
+      "ci95": [
+        0.15,
+        0.975
+      ],
+      "stable": true
+    },
+    "M-B2": {
+      "good_diff": 0.025,
+      "ci95": [
+        -0.05,
+        0.1
+      ],
+      "stable": false
+    },
+    "B1-B0": {
+      "good_diff": 0.15,
+      "ci95": [
+        -0.05,
+        0.35
+      ],
+      "stable": false
+    },
+    "B2-B1": {
+      "good_diff": 0.55,
+      "ci95": [
+        0.125,
+        0.95
+      ],
+      "stable": true
+    },
+    "B3-B2": {
+      "good_diff": -0.05,
+      "ci95": [
+        -0.125,
+        0.0
+      ],
+      "stable": false
+    },
+    "M-B3": {
+      "good_diff": 0.075,
+      "ci95": [
+        -0.025,
+        0.175
+      ],
+      "stable": false
+    },
+    "M-EMO": {
+      "good_diff": 0.275,
+      "ci95": [
+        -0.025,
+        0.575
+      ],
+      "stable": false
+    },
+    "M-NODECAY": {
+      "good_diff": 0.025,
+      "ci95": [
+        0.0,
+        0.075
+      ],
+      "stable": false
+    },
+    "M-NOLLM": {
+      "good_diff": 0.6,
+      "ci95": [
+        0.275,
+        0.95
+      ],
+      "stable": true
+    }
+  },
+  "parse_accuracy": {
+    "llm": {
+      "intent": 1.0,
+      "intent_within_gold": 0.925,
+      "situation": 0.95,
+      "situation_near": 0.975,
+      "target": 0.925,
+      "n": 40
+    },
+    "no_llm": {
+      "intent": 0.675,
+      "intent_within_gold": 0.675,
+      "situation": 0.5,
+      "situation_near": 0.5,
+      "target": null,
+      "n": 40
+    }
+  }
+}

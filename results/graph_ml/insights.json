@@ -1,0 +1,331 @@
+{
+  "shuffle_test": {
+    "intent": {
+      "real": 0.5674731182795699,
+      "real_low": 0.5,
+      "real_high": 0.6048387096774194,
+      "real_seed42": 0.5887096774193549,
+      "shuffled_mean": 0.40975806451612906,
+      "shuffled_low": 0.3548387096774194,
+      "shuffled_high": 0.46774193548387094,
+      "times_random": 1.3848979859607689,
+      "share_of_shuffles_at_least_real": 0.0
+    },
+    "situation": {
+      "real": 0.3964769647696477,
+      "real_low": 0.34959349593495936,
+      "real_high": 0.44715447154471544,
+      "real_seed42": 0.3983739837398374,
+      "shuffled_mean": 0.2791056910569106,
+      "shuffled_low": 0.23577235772357724,
+      "shuffled_high": 0.3252032520325203,
+      "times_random": 1.4205262646858918,
+      "share_of_shuffles_at_least_real": 0.0
+    },
+    "topic": {
+      "real": 0.5032520325203252,
+      "real_low": 0.45528455284552843,
+      "real_high": 0.5365853658536586,
+      "real_seed42": 0.5284552845528455,
+      "shuffled_mean": 0.34609756097560973,
+      "shuffled_low": 0.2845528455284553,
+      "shuffled_high": 0.4065040650406504,
+      "times_random": 1.454075640122152,
+      "share_of_shuffles_at_least_real": 0.0
+    },
+    "runs": 100,
+    "real_seeds": 30,
+    "communities": 12,
+    "communities_range": [
+      11,
+      15
+    ],
+    "topic_groups": {
+      "situations": 56,
+      "groups": 30,
+      "single": 21
+    }
+  },
+  "holdout": {
+    "k": 10,
+    "trials": 94,
+    "hit_rate": 0.6276595744680851,
+    "near_hit_rate": 0.648936170212766,
+    "popular_baseline": 0.39361702127659576,
+    "random_baseline": 0.18221219285049073
+  },
+  "suggestions": [
+    {
+      "meme": "M120",
+      "title": "不要不回我",
+      "situation": "S007",
+      "situation_name": "犯錯",
+      "review": "unsure",
+      "review_note": "要看對方是否在冷戰，不是一般犯錯",
+      "score": 3.75,
+      "because": [
+        {
+          "meme": "M171",
+          "title": "人家知道錯了"
+        },
+        {
+          "meme": "M159",
+          "title": "寶貝對不起"
+        }
+      ],
+      "shared_role": [
+        "懊惱",
+        "道歉"
+      ]
+    },
+    {
+      "meme": "M137",
+      "title": "只要我夠努力，老闆一定會過上他想要的生活",
+      "situation": "S023",
+      "situation_name": "遇到離譜言行",
+      "review": "keep",
+      "review_note": "老闆的離譜要求正是這張圖的笑點",
+      "score": 3.467,
+      "because": [
+        {
+          "meme": "M047",
+          "title": "戲說不是胡說"
+        },
+        {
+          "meme": "M041",
+          "title": "那能一樣嗎"
+        }
+      ],
+      "shared_role": [
+        "不滿",
+        "吐槽"
+      ]
+    },
+    {
+      "meme": "M115",
+      "title": "怎麼辣麼可愛",
+      "situation": "S009",
+      "situation_name": "表現良好",
+      "review": "keep",
+      "review_note": "誇人可愛，也能用來誇對方表現好",
+      "score": 3.333,
+      "because": [
+        {
+          "meme": "M146",
+          "title": "讚啦！哪次不讚"
+        },
+        {
+          "meme": "M138",
+          "title": "這題答對很可以"
+        }
+      ],
+      "shared_role": [
+        "稱讚",
+        "開心"
+      ]
+    },
+    {
+      "meme": "M023",
+      "title": "跌爛了，全部清倉",
+      "situation": "S023",
+      "situation_name": "遇到離譜言行",
+      "review": "reject",
+      "review_note": "講的是股票大跌，不是別人的言行",
+      "score": 3.25,
+      "because": [
+        {
+          "meme": "M081",
+          "title": "不要騙自己在投資"
+        },
+        {
+          "meme": "M040",
+          "title": "你說的這個朋友是不是你"
+        }
+      ],
+      "shared_role": [
+        "吐槽"
+      ]
+    },
+    {
+      "meme": "M053",
+      "title": "Oh! My God! 你遜斃了！",
+      "situation": "S023",
+      "situation_name": "遇到離譜言行",
+      "review": "keep",
+      "review_note": "對離譜表現直接吐槽",
+      "score": 3.25,
+      "because": [
+        {
+          "meme": "M081",
+          "title": "不要騙自己在投資"
+        },
+        {
+          "meme": "M040",
+          "title": "你說的這個朋友是不是你"
+        }
+      ],
+      "shared_role": [
+        "吐槽"
+      ]
+    },
+    {
+      "meme": "M092",
+      "title": "驚不驚喜 意不意外",
+      "situation": "S023",
+      "situation_name": "遇到離譜言行",
+      "review": "keep",
+      "review_note": "對出乎意料的離譜事反諷",
+      "score": 3.25,
+      "because": [
+        {
+          "meme": "M081",
+          "title": "不要騙自己在投資"
+        },
+        {
+          "meme": "M040",
+          "title": "你說的這個朋友是不是你"
+        }
+      ],
+      "shared_role": [
+        "吐槽"
+      ]
+    },
+    {
+      "meme": "M136",
+      "title": "加油！你是最爛的！",
+      "situation": "S023",
+      "situation_name": "遇到離譜言行",
+      "review": "unsure",
+      "review_note": "語氣是反向鼓勵，未必是吐槽",
+      "score": 3.25,
+      "because": [
+        {
+          "meme": "M081",
+          "title": "不要騙自己在投資"
+        },
+        {
+          "meme": "M040",
+          "title": "你說的這個朋友是不是你"
+        }
+      ],
+      "shared_role": [
+        "吐槽"
+      ]
+    },
+    {
+      "meme": "M077",
+      "title": "我不是你老婆",
+      "situation": "S023",
+      "situation_name": "遇到離譜言行",
+      "review": "unsure",
+      "review_note": "只適合被亂叫稱呼這種特定離譜",
+      "score": 3.033,
+      "because": [
+        {
+          "meme": "M007",
+          "title": "老弟，你是負責搞笑的是嗎"
+        },
+        {
+          "meme": "M081",
+          "title": "不要騙自己在投資"
+        }
+      ],
+      "shared_role": [
+        "吐槽",
+        "無奈"
+      ]
+    },
+    {
+      "meme": "M048",
+      "title": "這種要求我這輩子都沒見過",
+      "situation": "S043",
+      "situation_name": "得知意外消息",
+      "review": "unsure",
+      "review_note": "更像「遇到離譜要求」",
+      "score": 3.0,
+      "because": [
+        {
+          "meme": "M134",
+          "title": "竟然沒有男朋友"
+        },
+        {
+          "meme": "M098",
+          "title": "嚇到吃手手"
+        }
+      ],
+      "shared_role": [
+        "表達驚訝",
+        "錯愕"
+      ]
+    },
+    {
+      "meme": "M057",
+      "title": "嗯？察覺",
+      "situation": "S043",
+      "situation_name": "得知意外消息",
+      "review": "keep",
+      "review_note": "察覺到意外的事",
+      "score": 3.0,
+      "because": [
+        {
+          "meme": "M134",
+          "title": "竟然沒有男朋友"
+        },
+        {
+          "meme": "M098",
+          "title": "嚇到吃手手"
+        }
+      ],
+      "shared_role": [
+        "表達驚訝",
+        "錯愕"
+      ]
+    },
+    {
+      "meme": "M096",
+      "title": "哩喜勒供三小",
+      "situation": "S043",
+      "situation_name": "得知意外消息",
+      "review": "keep",
+      "review_note": "聽到意外的話時回「你在說什麼」",
+      "score": 3.0,
+      "because": [
+        {
+          "meme": "M134",
+          "title": "竟然沒有男朋友"
+        },
+        {
+          "meme": "M098",
+          "title": "嚇到吃手手"
+        }
+      ],
+      "shared_role": [
+        "表達驚訝",
+        "錯愕"
+      ]
+    },
+    {
+      "meme": "M157",
+      "title": "同意啦哪次不同意",
+      "situation": "S012",
+      "situation_name": "要去上班",
+      "review": "reject",
+      "review_note": "只因為都帶無奈，內容無關",
+      "score": 3.0,
+      "because": [
+        {
+          "meme": "M161",
+          "title": "又是星期一"
+        },
+        {
+          "meme": "M132",
+          "title": "今天星期一"
+        }
+      ],
+      "shared_role": [
+        "抱怨",
+        "無奈"
+      ]
+    }
+  ]
+}

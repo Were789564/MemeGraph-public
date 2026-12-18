@@ -1,0 +1,9 @@
+[
+  {"id": "M001", "title": "啊我就爛", "image_path": "images/M001.jpg", "meaning": "以戲謔或反諷方式承認表現不佳"},
+  {"id": "M002", "title": "其他自嘲梗圖", "image_path": "images/M002.jpg"},
+  {"id": "M003", "title": "安慰考砸同學", "image_path": "images/M003.jpg"},
+  {"id": "M004", "title": "交叉組合陷阱", "image_path": "images/M004.jpg"},
+  {"id": "M005", "title": "未審核", "image_path": "images/M005.jpg"},
+  {"id": "M006", "title": "工作表現不佳", "image_path": "images/M006.jpg"},
+  {"id": "M007", "title": "根概念", "image_path": "images/M007.jpg"}
+]

@@ -1,0 +1,2321 @@
+@prefix mg: <https://example.org/memegraph#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/memegraph> a owl:Ontology ;
+    rdfs:label "MemeGraph: Taiwanese reaction-meme usage ontology"@en ;
+    rdfs:comment "Meme -> Usage (n-ary relation node) -> Situation / Intent / Emotion; concepts form a BROADER hierarchy."@en,
+        "Reuse: SKOS for the concept scheme and hierarchy, schema.org for memes as images, Wikidata for emotions; Usage follows the W3C n-ary relation pattern (Note 'Defining N-ary Relations on the Semantic Web', pattern 1)."@en .
+
+mg:ComfortMeme a owl:Class ;
+    rdfs:label "安慰梗圖"@zh ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty mg:hasUsage ;
+            owl:someValuesFrom mg:ComfortUsage ] .
+
+mg:M005 a mg:Meme ;
+    mg:hasUsage mg:U005_1 ;
+    mg:sourceUrl "https://itshsinyu.github.io/TWmeme/category.html"^^xsd:anyURI ;
+    mg:title "是在哈囉？"@zh .
+
+mg:M006 a mg:Meme ;
+    mg:hasUsage mg:U006_1 ;
+    mg:sourceUrl "https://itshsinyu.github.io/TWmeme/category.html"^^xsd:anyURI ;
+    mg:title "你在大聲什麼啦"@zh .
+
+mg:M007 a mg:Meme ;
+    mg:hasUsage mg:U007_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/6331081c-4b12-4ef8-8192-4a591cead618"^^xsd:anyURI ;
+    mg:title "老弟，你是負責搞笑的是嗎"@zh .
+
+mg:M010 a mg:Meme ;
+    mg:hasUsage mg:U010_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/001eee2d-80df-4bc9-a020-84d02fbb9ab2"^^xsd:anyURI ;
+    mg:title "情況從糟糕變成難以理解"@zh .
+
+mg:M012 a mg:Meme ;
+    mg:hasUsage mg:U012_1 ;
+    mg:sourceUrl "https://itshsinyu.github.io/TWmeme/category.html"^^xsd:anyURI ;
+    mg:title "我不敢相信你這樣對待我"@zh .
+
+mg:M016 a mg:Meme ;
+    mg:hasUsage mg:U016_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/65c3502a-24eb-4a60-9a35-e550065dcac1"^^xsd:anyURI ;
+    mg:title "本來想說點什麼，但想想算了"@zh .
+
+mg:M019 a mg:Meme ;
+    mg:hasUsage mg:U019_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/5882ada2-1452-48e0-881f-484e41dfdceb"^^xsd:anyURI ;
+    mg:title "找喜歡的人玩但對方很忙"@zh .
+
+mg:M022 a mg:Meme ;
+    mg:hasUsage mg:U022_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/9804ce51-7ce0-4700-a109-9603fa311861"^^xsd:anyURI ;
+    mg:title "剃一半沒電了，今天先這樣"@zh .
+
+mg:M023 a mg:Meme ;
+    mg:hasUsage mg:U023_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/3866b571-6092-40bd-b2fd-2c65141cf800"^^xsd:anyURI ;
+    mg:title "跌爛了，全部清倉"@zh .
+
+mg:M028 a mg:Meme ;
+    mg:hasUsage mg:U028_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/1463548c-4a2f-46ee-9b26-9acb8ff4577f"^^xsd:anyURI ;
+    mg:title "為什麼大家都在靠杯我"@zh .
+
+mg:M029 a mg:Meme ;
+    mg:hasUsage mg:U029_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/142a4325-2120-476f-9df5-f53bc95f7b5b"^^xsd:anyURI ;
+    mg:title "我怎麼會 emo 呢"@zh .
+
+mg:M032 a mg:Meme ;
+    mg:hasUsage mg:U032_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/59cc55c2-88c3-47cd-b726-efbe7d1d914a"^^xsd:anyURI ;
+    mg:title "今天上學與明天上學"@zh .
+
+mg:M040 a mg:Meme ;
+    mg:hasUsage mg:U040_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/b3fb1b1d-e96c-4ec3-af07-8038432513b3"^^xsd:anyURI ;
+    mg:title "你說的這個朋友是不是你"@zh .
+
+mg:M041 a mg:Meme ;
+    mg:hasUsage mg:U041_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/342f49c6-bb14-4a50-b311-210e82a3fc3d"^^xsd:anyURI ;
+    mg:title "那能一樣嗎"@zh .
+
+mg:M047 a mg:Meme ;
+    mg:hasUsage mg:U047_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/54c31768-2eea-4ab1-b756-8d33f0f47180"^^xsd:anyURI ;
+    mg:title "戲說不是胡說"@zh .
+
+mg:M048 a mg:Meme ;
+    mg:hasUsage mg:U048_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/7ea05862-0f50-459e-ab42-97361eb1e37e"^^xsd:anyURI ;
+    mg:title "這種要求我這輩子都沒見過"@zh .
+
+mg:M052 a mg:Meme ;
+    mg:hasUsage mg:U052_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/c6ed07ea-34e1-4387-98cb-fb7a78ecbbab"^^xsd:anyURI ;
+    mg:title "管好你自己"@zh .
+
+mg:M053 a mg:Meme ;
+    mg:hasUsage mg:U053_1 ;
+    mg:sourceUrl "https://itshsinyu.github.io/TWmeme/category.html"^^xsd:anyURI ;
+    mg:title "Oh! My God! 你遜斃了！"@zh .
+
+mg:M054 a mg:Meme ;
+    mg:hasUsage mg:U054_1 ;
+    mg:sourceUrl "https://itshsinyu.github.io/TWmeme/category.html"^^xsd:anyURI ;
+    mg:title "假的！"@zh .
+
+mg:M057 a mg:Meme ;
+    mg:hasUsage mg:U057_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/6103d8ca-2cc5-4609-8ac7-b97aaff67969"^^xsd:anyURI ;
+    mg:title "嗯？察覺"@zh .
+
+mg:M058 a mg:Meme ;
+    mg:hasUsage mg:U058_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/8874d159-3c28-4459-ba29-7f40a2dd4c14"^^xsd:anyURI ;
+    mg:title "狗狗看電腦愣住"@zh .
+
+mg:M061 a mg:Meme ;
+    mg:hasUsage mg:U061_1,
+        mg:U061_2 ;
+    mg:sourceUrl "https://tw-meme.com/meme/e340ef1f-55df-46bf-b7d0-701f87cf293e"^^xsd:anyURI ;
+    mg:title "大的要來了"@zh .
+
+mg:M062 a mg:Meme ;
+    mg:hasUsage mg:U062_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/6d4597e1-bef6-4c55-bb46-96c9c02385b1"^^xsd:anyURI ;
+    mg:title "怕"@zh .
+
+mg:M065 a mg:Meme ;
+    mg:hasUsage mg:U065_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/d6abc7bd-3b69-4a57-b139-2c59e2040e67"^^xsd:anyURI ;
+    mg:title "請問她是喜歡我嗎"@zh .
+
+mg:M070 a mg:Meme ;
+    mg:hasUsage mg:U070_1,
+        mg:U070_2 ;
+    mg:sourceUrl "https://itshsinyu.github.io/TWmeme/category.html"^^xsd:anyURI ;
+    mg:title "可是瑞凡，我回不去了"@zh .
+
+mg:M071 a mg:Meme ;
+    mg:hasUsage mg:U071_1 ;
+    mg:sourceUrl "https://itshsinyu.github.io/TWmeme/category.html"^^xsd:anyURI ;
+    mg:title "颱風就是要泛舟啊"@zh .
+
+mg:M077 a mg:Meme ;
+    mg:hasUsage mg:U077_1,
+        mg:U077_2 ;
+    mg:sourceUrl "https://tw-meme.com/meme/ccd74e08-150d-431c-a6b9-eff221e09773"^^xsd:anyURI ;
+    mg:title "我不是你老婆"@zh .
+
+mg:M078 a mg:Meme ;
+    mg:hasUsage mg:U078_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/57656905-799a-43b3-9f59-b999ee3ea69b"^^xsd:anyURI ;
+    mg:title "把錢還我，老夫不玩了"@zh .
+
+mg:M081 a mg:Meme ;
+    mg:hasUsage mg:U081_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/44b4f7f8-5e99-4753-882a-8dc3a2224941"^^xsd:anyURI ;
+    mg:title "不要騙自己在投資"@zh .
+
+mg:M084 a mg:Meme ;
+    mg:hasUsage mg:U084_1 ;
+    mg:sourceUrl "https://itshsinyu.github.io/TWmeme/category.html"^^xsd:anyURI ;
+    mg:title "我好興奮呀"@zh .
+
+mg:M089 a mg:Meme ;
+    mg:hasUsage mg:U089_1 ;
+    mg:sourceUrl "https://tw-meme.com/meme/b5f9a41b-c9cb-4d60-b9f9-4fb7a8cc2a82"^^xsd:anyURI ;
+    mg:title "教真功夫？不敢啊"@zh .
+
+mg:M092 a mg:Meme ;
+    mg:hasUsage mg:U092_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/378840"^^xsd:anyURI ;
+    mg:title "驚不驚喜 意不意外"@zh .
+
+mg:M093 a mg:Meme ;
+    mg:hasUsage mg:U093_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/472190"^^xsd:anyURI ;
+    mg:title "不要瞎掰好嗎"@zh .
+
+mg:M094 a mg:Meme ;
+    mg:hasUsage mg:U094_1,
+        mg:U094_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/480742"^^xsd:anyURI ;
+    mg:title "傻眼貓咪、是在哈囉"@zh .
+
+mg:M095 a mg:Meme ;
+    mg:hasUsage mg:U095_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/381052"^^xsd:anyURI ;
+    mg:title "明天又要上班了"@zh .
+
+mg:M096 a mg:Meme ;
+    mg:hasUsage mg:U096_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/146892"^^xsd:anyURI ;
+    mg:title "哩喜勒供三小"@zh .
+
+mg:M097 a mg:Meme ;
+    mg:hasUsage mg:U097_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/315132"^^xsd:anyURI ;
+    mg:title "老天鵝阿 那是肉嗎"@zh .
+
+mg:M098 a mg:Meme ;
+    mg:hasUsage mg:U098_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/479923"^^xsd:anyURI ;
+    mg:title "嚇到吃手手"@zh .
+
+mg:M099 a mg:Meme ;
+    mg:hasUsage mg:U099_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/424228"^^xsd:anyURI ;
+    mg:title "來啊！互相傷害ㄚ！"@zh .
+
+mg:M100 a mg:Meme ;
+    mg:hasUsage mg:U100_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/545368"^^xsd:anyURI ;
+    mg:title "加再多特效也不會嫁給你"@zh .
+
+mg:M101 a mg:Meme ;
+    mg:hasUsage mg:U101_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/419222"^^xsd:anyURI ;
+    mg:title "小朋友才做選擇，我全都要"@zh .
+
+mg:M102 a mg:Meme ;
+    mg:hasUsage mg:U102_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/251809"^^xsd:anyURI ;
+    mg:title "這個我不要（武狀元蘇乞兒）"@zh .
+
+mg:M103 a mg:Meme ;
+    mg:hasUsage mg:U103_1,
+        mg:U103_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/386289"^^xsd:anyURI ;
+    mg:title "你辛苦了（拍肩貓）"@zh .
+
+mg:M105 a mg:Meme ;
+    mg:hasUsage mg:U105_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/349601"^^xsd:anyURI ;
+    mg:title "真香"@zh .
+
+mg:M106 a mg:Meme ;
+    mg:hasUsage mg:U106_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/458527"^^xsd:anyURI ;
+    mg:title "心好累"@zh .
+
+mg:M107 a mg:Meme ;
+    mg:hasUsage mg:U107_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/421378"^^xsd:anyURI ;
+    mg:title "恭喜！！！"@zh .
+
+mg:M108 a mg:Meme ;
+    mg:hasUsage mg:U108_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/359030"^^xsd:anyURI ;
+    mg:title "今天很嗆是吧"@zh .
+
+mg:M109 a mg:Meme ;
+    mg:hasUsage mg:U109_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/403878"^^xsd:anyURI ;
+    mg:title "吉度不爽"@zh .
+
+mg:M110 a mg:Meme ;
+    mg:hasUsage mg:U110_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/249363"^^xsd:anyURI ;
+    mg:title "我又幹嘛了嗎"@zh .
+
+mg:M111 a mg:Meme ;
+    mg:hasUsage mg:U111_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/335403"^^xsd:anyURI ;
+    mg:title "要抱抱"@zh .
+
+mg:M112 a mg:Meme ;
+    mg:hasUsage mg:U112_1,
+        mg:U112_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/385371"^^xsd:anyURI ;
+    mg:title "我大意了，沒有閃"@zh .
+
+mg:M113 a mg:Meme ;
+    mg:hasUsage mg:U113_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/405939"^^xsd:anyURI ;
+    mg:title "讚讚"@zh .
+
+mg:M114 a mg:Meme ;
+    mg:hasUsage mg:U114_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/466663"^^xsd:anyURI ;
+    mg:title "報告到此結束"@zh .
+
+mg:M115 a mg:Meme ;
+    mg:hasUsage mg:U115_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/265631"^^xsd:anyURI ;
+    mg:title "怎麼辣麼可愛"@zh .
+
+mg:M116 a mg:Meme ;
+    mg:hasUsage mg:U116_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/437696"^^xsd:anyURI ;
+    mg:title "拜託先不要"@zh .
+
+mg:M117 a mg:Meme ;
+    mg:hasUsage mg:U117_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/476160"^^xsd:anyURI ;
+    mg:title "不想工作也不想念研究所"@zh .
+
+mg:M118 a mg:Meme ;
+    mg:hasUsage mg:U118_1,
+        mg:U118_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/380727"^^xsd:anyURI ;
+    mg:title "老闆，不要再玩我了"@zh .
+
+mg:M119 a mg:Meme ;
+    mg:hasUsage mg:U119_1,
+        mg:U119_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/399410"^^xsd:anyURI ;
+    mg:title "沒有那種世俗的欲望"@zh .
+
+mg:M120 a mg:Meme ;
+    mg:hasUsage mg:U120_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/339366"^^xsd:anyURI ;
+    mg:title "不要不回我"@zh .
+
+mg:M121 a mg:Meme ;
+    mg:hasUsage mg:U121_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/397179"^^xsd:anyURI ;
+    mg:title "今天到底要不要吃消夜"@zh .
+
+mg:M122 a mg:Meme ;
+    mg:hasUsage mg:U122_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/381021"^^xsd:anyURI ;
+    mg:title "發出沒錢的聲音"@zh .
+
+mg:M123 a mg:Meme ;
+    mg:hasUsage mg:U123_1,
+        mg:U123_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/455139"^^xsd:anyURI ;
+    mg:title "讀了書，成績還是一樣爛"@zh .
+
+mg:M124 a mg:Meme ;
+    mg:hasUsage mg:U124_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/353617"^^xsd:anyURI ;
+    mg:title "沒事，我很好"@zh .
+
+mg:M125 a mg:Meme ;
+    mg:hasUsage mg:U125_1,
+        mg:U125_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/432070"^^xsd:anyURI ;
+    mg:title "我不是故意的（倉鼠）"@zh .
+
+mg:M126 a mg:Meme ;
+    mg:hasUsage mg:U126_1,
+        mg:U126_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/459033"^^xsd:anyURI ;
+    mg:title "讀書道理我都懂，我就是寫不出來"@zh .
+
+mg:M127 a mg:Meme ;
+    mg:hasUsage mg:U127_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/376925"^^xsd:anyURI ;
+    mg:title "抱歉了錢錢"@zh .
+
+mg:M129 a mg:Meme ;
+    mg:hasUsage mg:U129_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/478803"^^xsd:anyURI ;
+    mg:title "拜託請給我錢"@zh .
+
+mg:M130 a mg:Meme ;
+    mg:hasUsage mg:U130_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/362192"^^xsd:anyURI ;
+    mg:title "不要嚇我"@zh .
+
+mg:M131 a mg:Meme ;
+    mg:hasUsage mg:U131_1,
+        mg:U131_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/406279"^^xsd:anyURI ;
+    mg:title "上課被老師指定回答"@zh .
+
+mg:M132 a mg:Meme ;
+    mg:hasUsage mg:U132_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/403237"^^xsd:anyURI ;
+    mg:title "今天星期一"@zh .
+
+mg:M133 a mg:Meme ;
+    mg:hasUsage mg:U133_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/442547"^^xsd:anyURI ;
+    mg:title "你再靠北一次試試看"@zh .
+
+mg:M134 a mg:Meme ;
+    mg:hasUsage mg:U134_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/473869"^^xsd:anyURI ;
+    mg:title "竟然沒有男朋友"@zh .
+
+mg:M135 a mg:Meme ;
+    mg:hasUsage mg:U135_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/444000"^^xsd:anyURI ;
+    mg:title "不想努力了"@zh .
+
+mg:M136 a mg:Meme ;
+    mg:hasUsage mg:U136_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/271186"^^xsd:anyURI ;
+    mg:title "加油！你是最爛的！"@zh .
+
+mg:M137 a mg:Meme ;
+    mg:hasUsage mg:U137_1,
+        mg:U137_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/388785"^^xsd:anyURI ;
+    mg:title "只要我夠努力，老闆一定會過上他想要的生活"@zh .
+
+mg:M138 a mg:Meme ;
+    mg:hasUsage mg:U138_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/299464"^^xsd:anyURI ;
+    mg:title "這題答對很可以"@zh .
+
+mg:M139 a mg:Meme ;
+    mg:hasUsage mg:U139_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/367275"^^xsd:anyURI ;
+    mg:title "我覺得很可以"@zh .
+
+mg:M141 a mg:Meme ;
+    mg:hasUsage mg:U141_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/378473"^^xsd:anyURI ;
+    mg:title "加油可以的"@zh .
+
+mg:M142 a mg:Meme ;
+    mg:hasUsage mg:U142_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/299475"^^xsd:anyURI ;
+    mg:title "表現很棒，繼續加油"@zh .
+
+mg:M143 a mg:Meme ;
+    mg:hasUsage mg:U143_1,
+        mg:U143_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/396249"^^xsd:anyURI ;
+    mg:title "你可以的，別放棄"@zh .
+
+mg:M144 a mg:Meme ;
+    mg:hasUsage mg:U144_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/373342"^^xsd:anyURI ;
+    mg:title "晚安，你會更好"@zh .
+
+mg:M145 a mg:Meme ;
+    mg:hasUsage mg:U145_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/354160"^^xsd:anyURI ;
+    mg:title "兄弟們衝啊"@zh .
+
+mg:M146 a mg:Meme ;
+    mg:hasUsage mg:U146_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/369052"^^xsd:anyURI ;
+    mg:title "讚啦！哪次不讚"@zh .
+
+mg:M149 a mg:Meme ;
+    mg:hasUsage mg:U149_1,
+        mg:U149_2 ;
+    mg:sourceUrl "https://memes.tw/wtf/443974"^^xsd:anyURI ;
+    mg:title "讚啦！我每一題都會！"@zh .
+
+mg:M150 a mg:Meme ;
+    mg:hasUsage mg:U150_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/494133"^^xsd:anyURI ;
+    mg:title "你就可以繼續辛苦了"@zh .
+
+mg:M151 a mg:Meme ;
+    mg:hasUsage mg:U151_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/364871"^^xsd:anyURI ;
+    mg:title "謝謝（抬頭貓）"@zh .
+
+mg:M152 a mg:Meme ;
+    mg:hasUsage mg:U152_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/301167"^^xsd:anyURI ;
+    mg:title "太感謝你啦"@zh .
+
+mg:M153 a mg:Meme ;
+    mg:hasUsage mg:U153_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/378470"^^xsd:anyURI ;
+    mg:title "謝謝（趴著的小狗）"@zh .
+
+mg:M154 a mg:Meme ;
+    mg:hasUsage mg:U154_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/506577"^^xsd:anyURI ;
+    mg:title "謝謝大佬"@zh .
+
+mg:M156 a mg:Meme ;
+    mg:hasUsage mg:U156_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/400471"^^xsd:anyURI ;
+    mg:title "我當下真的是害怕極了"@zh .
+
+mg:M157 a mg:Meme ;
+    mg:hasUsage mg:U157_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/372315"^^xsd:anyURI ;
+    mg:title "同意啦哪次不同意"@zh .
+
+mg:M158 a mg:Meme ;
+    mg:hasUsage mg:U158_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/509033"^^xsd:anyURI ;
+    mg:title "因為我很可愛所以必須原諒我"@zh .
+
+mg:M159 a mg:Meme ;
+    mg:hasUsage mg:U159_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/367387"^^xsd:anyURI ;
+    mg:title "寶貝對不起"@zh .
+
+mg:M160 a mg:Meme ;
+    mg:hasUsage mg:U160_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/397937"^^xsd:anyURI ;
+    mg:title "不想上班！！"@zh .
+
+mg:M161 a mg:Meme ;
+    mg:hasUsage mg:U161_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/458942"^^xsd:anyURI ;
+    mg:title "又是星期一"@zh .
+
+mg:M162 a mg:Meme ;
+    mg:hasUsage mg:U162_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/370663"^^xsd:anyURI ;
+    mg:title "課金啦！哪次不課金"@zh .
+
+mg:M163 a mg:Meme ;
+    mg:hasUsage mg:U163_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/435040"^^xsd:anyURI ;
+    mg:title "不要生氣了，我陪你"@zh .
+
+mg:M164 a mg:Meme ;
+    mg:hasUsage mg:U164_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/449823"^^xsd:anyURI ;
+    mg:title "不哭不哭，越哭越咩噗"@zh .
+
+mg:M165 a mg:Meme ;
+    mg:hasUsage mg:U165_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/490681"^^xsd:anyURI ;
+    mg:title "下雨天上班辛苦了"@zh .
+
+mg:M166 a mg:Meme ;
+    mg:hasUsage mg:U166_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/450945"^^xsd:anyURI ;
+    mg:title "老婆辛苦了，秀秀"@zh .
+
+mg:M167 a mg:Meme ;
+    mg:hasUsage mg:U167_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/468142"^^xsd:anyURI ;
+    mg:title "不要難過啦～雖然這樣講沒有用"@zh .
+
+mg:M168 a mg:Meme ;
+    mg:hasUsage mg:U168_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/488101"^^xsd:anyURI ;
+    mg:title "確實確實"@zh .
+
+mg:M169 a mg:Meme ;
+    mg:hasUsage mg:U169_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/430821"^^xsd:anyURI ;
+    mg:title "我懂了"@zh .
+
+mg:M171 a mg:Meme ;
+    mg:hasUsage mg:U171_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/504778"^^xsd:anyURI ;
+    mg:title "人家知道錯了"@zh .
+
+mg:M173 a mg:Meme ;
+    mg:hasUsage mg:U173_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/481506"^^xsd:anyURI ;
+    mg:title "哪泥！明天要上班"@zh .
+
+mg:M174 a mg:Meme ;
+    mg:hasUsage mg:U174_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/442716"^^xsd:anyURI ;
+    mg:title "每次週五一到五點"@zh .
+
+mg:M175 a mg:Meme ;
+    mg:hasUsage mg:U175_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/508651"^^xsd:anyURI ;
+    mg:title "啪，沒了"@zh .
+
+mg:M176 a mg:Meme ;
+    mg:hasUsage mg:U176_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/369461"^^xsd:anyURI ;
+    mg:title "快保底了怎麼還沒出"@zh .
+
+mg:M177 a mg:Meme ;
+    mg:hasUsage mg:U177_1 ;
+    mg:sourceUrl "https://memes.tw/wtf/433850"^^xsd:anyURI ;
+    mg:title "被恐怖遊戲嚇到"@zh .
+
+mg:RoastUsage a owl:Class ;
+    rdfs:label "吐槽用法"@zh ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:hasValue mg:I011 ;
+            owl:onProperty mg:hasIntent ] .
+
+mg:S005 a mg:Situation ;
+    rdfs:label "工作表現不佳"@zh ;
+    skos:altLabel "報告被退件"@zh,
+        "工作出錯"@zh ;
+    skos:definition "工作成果或表現未達要求"@zh ;
+    skos:prefLabel "工作表現不佳"@zh ;
+    mg:broader mg:S002 .
+
+mg:SelfMockeryMeme a owl:Class ;
+    rdfs:label "自嘲梗圖"@zh ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty mg:hasUsage ;
+            owl:someValuesFrom mg:SelfMockeryUsage ] .
+
+mg:SetbackMeme a owl:Class ;
+    rdfs:label "挫折類梗圖"@zh ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty mg:fitsSituation ;
+            owl:someValuesFrom mg:SetbackSituation ] .
+
+mg:description a owl:DatatypeProperty ;
+    rdfs:domain mg:Usage ;
+    rdfs:range rdf:langString .
+
+mg:expressesEmotion a owl:ObjectProperty ;
+    rdfs:label "情緒"@zh ;
+    rdfs:domain mg:Usage ;
+    rdfs:range mg:Emotion .
+
+mg:inBroaderSituation a owl:ObjectProperty ;
+    rdfs:label "上位情境"@zh ;
+    rdfs:subPropertyOf mg:relevantSituation ;
+    owl:propertyChainAxiom ( mg:inSituation mg:broader ) .
+
+mg:narrower a owl:ObjectProperty ;
+    rdfs:label "下位概念"@zh ;
+    owl:inverseOf mg:broader .
+
+mg:servesIntent a owl:ObjectProperty ;
+    rdfs:label "可達成意圖"@zh ;
+    rdfs:domain mg:Meme ;
+    rdfs:range mg:Intent ;
+    owl:propertyChainAxiom ( mg:hasUsage mg:hasIntent ) .
+
+mg:sourceUrl a owl:DatatypeProperty ;
+    rdfs:domain mg:Meme ;
+    rdfs:range xsd:anyURI ;
+    rdfs:subPropertyOf schema:url .
+
+mg:title a owl:DatatypeProperty ;
+    rdfs:domain mg:Meme ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf schema:name .
+
+mg:tone a owl:DatatypeProperty ;
+    rdfs:domain mg:Usage ;
+    rdfs:range rdf:langString .
+
+mg:usageOf a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "屬於梗圖"@zh ;
+    owl:inverseOf mg:hasUsage .
+
+mg:ComfortUsage a owl:Class ;
+    rdfs:label "安慰用法"@zh ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:hasValue mg:I002 ;
+            owl:onProperty mg:hasIntent ] .
+
+mg:E020 a mg:Emotion ;
+    rdfs:label "期待"@zh ;
+    skos:altLabel "興奮期待"@zh ;
+    skos:definition "對即將發生的事感到期待"@zh ;
+    skos:prefLabel "期待"@zh .
+
+mg:E021 a mg:Emotion ;
+    rdfs:label "尷尬"@zh ;
+    skos:altLabel "冒汗"@zh ;
+    skos:definition "尷尬、不知所措"@zh ;
+    skos:prefLabel "尷尬"@zh .
+
+mg:E022 a mg:Emotion ;
+    rdfs:label "羨慕"@zh ;
+    skos:altLabel "心酸"@zh ;
+    skos:definition "羨慕別人、心裡發酸"@zh ;
+    skos:prefLabel "羨慕"@zh .
+
+mg:I006 a mg:Intent ;
+    rdfs:label "辯解"@zh ;
+    skos:altLabel "我不是故意的"@zh ;
+    skos:definition "解釋自己犯錯情有可原"@zh ;
+    skos:prefLabel "辯解"@zh .
+
+mg:I014 a mg:Intent ;
+    rdfs:label "炫耀"@zh ;
+    skos:definition "展示自己的成就或好運"@zh ;
+    skos:prefLabel "炫耀"@zh .
+
+mg:I018 a mg:Intent ;
+    rdfs:label "祝賀"@zh ;
+    skos:altLabel "恭喜"@zh ;
+    skos:definition "向對方道賀"@zh ;
+    skos:prefLabel "祝賀"@zh .
+
+mg:I023 a mg:Intent ;
+    rdfs:label "請求"@zh ;
+    skos:altLabel "拜託"@zh,
+        "求"@zh,
+        "討"@zh ;
+    skos:definition "請對方給予幫助或東西"@zh ;
+    skos:prefLabel "請求"@zh .
+
+mg:OtherDirectedUsage a owl:Class ;
+    rdfs:label "針對他人的用法"@zh ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:hasValue "other" ;
+            owl:onProperty mg:target ] .
+
+mg:S006 a mg:Situation ;
+    rdfs:label "遊戲表現不佳"@zh ;
+    skos:altLabel "遊戲中失誤"@zh,
+        "遊戲中被擊敗"@zh ;
+    skos:definition "玩遊戲時失誤、輸掉或被擊敗"@zh ;
+    skos:prefLabel "遊戲表現不佳"@zh ;
+    mg:broader mg:S002 .
+
+mg:S010 a mg:Situation ;
+    rdfs:label "考試表現良好"@zh ;
+    skos:altLabel "考試順利"@zh,
+        "題目都會"@zh ;
+    skos:definition "考試作答順利或成績理想"@zh ;
+    skos:prefLabel "考試表現良好"@zh ;
+    mg:broader mg:S009 .
+
+mg:S014 a mg:Situation ;
+    rdfs:label "被要求加班"@zh ;
+    skos:altLabel "問要不要加班"@zh ;
+    skos:definition "被主管或同事要求、詢問是否加班"@zh ;
+    skos:prefLabel "被要求加班"@zh ;
+    mg:broader mg:S013,
+        mg:S027 .
+
+mg:S022 a mg:Situation ;
+    rdfs:label "被大聲指責"@zh ;
+    skos:altLabel "被兇"@zh,
+        "被罵"@zh ;
+    skos:definition "對方情緒激動地大聲指責自己"@zh ;
+    skos:prefLabel "被大聲指責"@zh ;
+    mg:broader mg:S021,
+        mg:S050 .
+
+mg:S028 a mg:Situation ;
+    rdfs:label "要去上學"@zh ;
+    skos:altLabel "上學"@zh,
+        "星期一要上學"@zh ;
+    skos:definition "必須去上學、上課"@zh ;
+    skos:prefLabel "要去上學"@zh .
+
+mg:S029 a mg:Situation ;
+    rdfs:label "要放假了"@zh ;
+    skos:altLabel "快下班"@zh,
+        "放假"@zh,
+        "週五下班"@zh ;
+    skos:definition "即將下班、放假或週末"@zh ;
+    skos:prefLabel "要放假了"@zh .
+
+mg:S033 a mg:Situation ;
+    rdfs:label "手頭沒錢"@zh ;
+    skos:altLabel "沒錢"@zh,
+        "缺錢"@zh,
+        "預算不夠"@zh ;
+    skos:definition "手上沒有錢或預算不夠"@zh ;
+    skos:prefLabel "手頭沒錢"@zh ;
+    mg:broader mg:S030 .
+
+mg:S034 a mg:Situation ;
+    rdfs:label "投資虧損"@zh ;
+    skos:altLabel "股市大跌"@zh,
+        "賠錢"@zh,
+        "跌爛了"@zh ;
+    skos:definition "股票等投資下跌或賠錢"@zh ;
+    skos:prefLabel "投資虧損"@zh ;
+    mg:broader mg:S001,
+        mg:S030 .
+
+mg:S035 a mg:Situation ;
+    rdfs:label "說完想說的話"@zh ;
+    skos:altLabel "報告完畢"@zh,
+        "講完了"@zh ;
+    skos:definition "剛分享或說明完一段內容"@zh ;
+    skos:prefLabel "說完想說的話"@zh .
+
+mg:S040 a mg:Situation ;
+    rdfs:label "朋友脫單"@zh ;
+    skos:altLabel "朋友交到男女朋友"@zh,
+        "朋友交往"@zh ;
+    skos:definition "朋友開始交往"@zh ;
+    skos:prefLabel "朋友脫單"@zh ;
+    mg:broader mg:S036 .
+
+mg:S046 a mg:Situation ;
+    rdfs:label "壞事即將來臨"@zh ;
+    skos:altLabel "大難臨頭"@zh,
+        "截止日"@zh,
+        "颱風要來"@zh ;
+    skos:definition "麻煩或壞事即將來臨"@zh ;
+    skos:prefLabel "壞事即將來臨"@zh ;
+    mg:broader mg:S044 .
+
+mg:S049 a mg:Situation ;
+    rdfs:label "頂撞長輩"@zh ;
+    skos:altLabel "嗆媽媽"@zh,
+        "頂嘴"@zh ;
+    skos:definition "對父母或長輩頂嘴"@zh ;
+    skos:prefLabel "頂撞長輩"@zh ;
+    mg:broader mg:S021 .
+
+mg:S052 a mg:Situation ;
+    rdfs:label "看到想吃的食物"@zh ;
+    skos:altLabel "好久沒吃肉"@zh,
+        "看到美食"@zh,
+        "肚子餓"@zh ;
+    skos:definition "餓了或嘴饞時看到食物"@zh ;
+    skos:prefLabel "看到想吃的食物"@zh .
+
+mg:S053 a mg:Situation ;
+    rdfs:label "看到可愛的東西"@zh ;
+    skos:altLabel "可愛"@zh,
+        "萌"@zh ;
+    skos:definition "看到可愛的人、動物或照片"@zh ;
+    skos:prefLabel "看到可愛的東西"@zh .
+
+mg:SelfDirectedUsage a owl:Class ;
+    rdfs:label "針對自己的用法"@zh ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:hasValue "self" ;
+            owl:onProperty mg:target ] .
+
+mg:SelfMockeryUsage a owl:Class ;
+    rdfs:label "自嘲用法"@zh ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:hasValue mg:I001 ;
+            owl:onProperty mg:hasIntent ] .
+
+mg:SetbackSituation a owl:Class ;
+    rdfs:label "挫折類情境"@zh ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( [ a owl:Class ;
+                        owl:oneOf ( mg:S001 ) ] [ a owl:Restriction ;
+                        owl:hasValue mg:S001 ;
+                        owl:onProperty mg:broader ] ) ] .
+
+mg:U005_1 mg:description "看到對方做出莫名其妙的事時，用反問吐槽。"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U006_1 mg:description "對方情緒激動或大聲指責自己時，反過來嗆對方"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I013 ;
+    mg:inSituation mg:S022 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U007_1 mg:description "聽到別人說出離譜的話時，反問他是不是在搞笑。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "反諷"@zh .
+
+mg:U010_1 mg:description "事情原本就不順，後續發展又變得莫名其妙時，吐槽整件事。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "event" ;
+    mg:tone "乾嘲"@zh .
+
+mg:U012_1 mg:description "對方的待人方式出乎意料且讓自己受傷時，向對方表達委屈。"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S039 ;
+    mg:target "other" ;
+    mg:tone "委屈"@zh .
+
+mg:U016_1 mg:description "看到想評論的事但想了想決定不開口時，表示自己打算保留意見。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I020 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U019_1 mg:description "想找喜歡的人一起玩、碰上對方正忙時，用低頭小貓表達自己的失落。"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S036 ;
+    mg:target "self" ;
+    mg:tone "撒嬌"@zh .
+
+mg:U022_1 mg:description "事情做一半、自己已經沒力氣繼續時，自嘲今天先做到這裡。"@zh ;
+    mg:expressesEmotion mg:E015 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S016 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U023_1 mg:description "看到盤面大跌時，用末日式口吻吐槽跌勢。"@zh ;
+    mg:expressesEmotion mg:E019 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S034 ;
+    mg:target "event" ;
+    mg:tone "誇張"@zh .
+
+mg:U028_1 mg:description "滑手機看到好幾個人批評自己時，拿來訴苦。"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S050 ;
+    mg:target "self" ;
+    mg:tone "自嘲"@zh .
+
+mg:U029_1 mg:description "分手後拿聽 DJ 版分手歌來自嘲。"@zh ;
+    mg:expressesEmotion mg:E017 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S038 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U032_1 mg:description "面對今天就要上學時，自嘲自己只要能晚一天就開心。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S028 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U040_1 mg:description "有人以朋友的名義講難以啟齒的事時，調侃他其實在說自己。"@zh ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "調侃"@zh .
+
+mg:U041_1 mg:description "對方對相似的事採兩套標準時，用這張卡吐槽。"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "反諷"@zh .
+
+mg:U047_1 mg:description "看到改編把原本的內容改得離譜時，拿來吐槽改編方式。"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "event" ;
+    mg:tone "嚴正"@zh .
+
+mg:U048_1 mg:description "收到離譜請求時，用誇張反應表達傻眼。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "誇張"@zh .
+
+mg:U052_1 mg:description "對方干涉自己的事或指手畫腳時，用這張圖回嗆。"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I013 ;
+    mg:inSituation mg:S048 ;
+    mg:target "other" ;
+    mg:tone "強硬"@zh .
+
+mg:U053_1 mg:description "朋友做了很遜或丟臉的事、表現失常時，誇張地調侃他"@zh ;
+    mg:expressesEmotion mg:E018 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S002 ;
+    mg:target "other" ;
+    mg:tone "誇張"@zh .
+
+mg:U054_1 mg:description "看到自己不信的消息時，戲謔地表示不相信。"@zh ;
+    mg:hasIntent mg:I024 ;
+    mg:inSituation mg:S047 ;
+    mg:target "event" ;
+    mg:tone "戲謔"@zh .
+
+mg:U057_1 mg:description "對方話裡出現不尋常的細節時，用這張圖示意自己有察覺。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S047 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U058_1 mg:description "在電腦上看到出乎意料的內容時，用睜眼的狗表示傻眼。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S043 ;
+    mg:target "event" ;
+    mg:tone "戲謔"@zh .
+
+mg:U061_1 mg:description "期待已久的大消息、大活動或發表快要揭曉時，興奮地預告「大的要來了」"@zh ;
+    mg:expressesEmotion mg:E020 ;
+    mg:hasIntent mg:I022 ;
+    mg:inSituation mg:S045 ;
+    mg:target "event" ;
+    mg:tone "誇張"@zh .
+
+mg:U061_2 mg:description "察覺颱風、考試、截止日等壞事或麻煩即將來臨時，緊張地預告「大的要來了」"@zh ;
+    mg:expressesEmotion mg:E019 ;
+    mg:hasIntent mg:I021 ;
+    mg:inSituation mg:S046 ;
+    mg:target "event" ;
+    mg:tone "誇張"@zh .
+
+mg:U062_1 mg:description "看到讓人害怕的場面時，拿這張圖說自己怕。"@zh ;
+    mg:expressesEmotion mg:E019 ;
+    mg:hasIntent mg:I021 ;
+    mg:inSituation mg:S057 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U065_1 mg:description "對方只做出友善互動，自己就忍不住猜對方有意思時，自嘲想太多。"@zh ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S036 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U070_1 mg:description "被要求回到以前的狀態（如復合）時，戲劇化地拒絕"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S025 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U070_2 mg:description "自嘲自己已經變了、回不到從前（如放完假回不去上班狀態）"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S025 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U071_1 mg:description "聽到有人颱風天仍打算下水遊玩時，引用訪問畫面調侃這個主意。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "反諷"@zh .
+
+mg:U077_1 mg:description "有人未經同意以「老婆」稱呼自己時，用這張圖幽默地回絕。"@zh ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S041 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U077_2 mg:description "看到別人把明星、角色或某人幻想成自己老婆時，替當事人吐槽「我不是你老婆」"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S041 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U078_1 mg:description "花了錢卻玩得很不順時，戲謔地表示想退錢退出。"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S032 ;
+    mg:target "event" ;
+    mg:tone "誇張"@zh .
+
+mg:U081_1 mg:description "看到人把明顯靠運氣的下注叫作投資時，用這張圖提醒對方。"@zh ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "直白"@zh .
+
+mg:U084_1 mg:description "有令自己興奮的偶像消息時，誇張表達開心。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I022 ;
+    mg:inSituation mg:S045 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U089_1 mg:description "被人問到秘訣或拜託教自己的絕招時，開玩笑表示要留一手、不肯教"@zh ;
+    mg:expressesEmotion mg:E011 ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S027 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U092_1 mg:description "揭曉朋友沒料到的發展時，故意反問他驚不驚喜。"@zh ;
+    mg:expressesEmotion mg:E011 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S043 ;
+    mg:target "event" ;
+    mg:tone "調侃"@zh .
+
+mg:U093_1 mg:description "聽到對方給出離譜說法時，質疑他在瞎掰。"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I024 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "直白"@zh .
+
+mg:U094_1 mg:description "看到別人說出或做出很離譜的事時，表示傻眼"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U094_2 mg:description "對方說了莫名其妙、聽不懂的話時回應"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S023 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U095_1 mg:description "想到隔天就要回去上班時，抱怨休息時間一下子就過了。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S012 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U096_1 mg:description "聽到對方說出聽不懂或莫名其妙的話時，用台語傻眼反問"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S055 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U097_1 mg:description "餓了很久、嘴饞或很久沒吃好料時，終於看到肉或美食，誇張表達自己超想吃"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I017 ;
+    mg:inSituation mg:S052 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U098_1 mg:description "收到突如其來的消息時，誇張地表示被嚇到。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S043 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U099_1 mg:description "被朋友調侃時放話要互虧回去。"@zh ;
+    mg:hasIntent mg:I013 ;
+    mg:inSituation mg:S048 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U100_1 mg:description "對方把不想接受的提議包裝得很浮誇時，用它開玩笑地拒絕。"@zh ;
+    mg:expressesEmotion mg:E017 ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S020 ;
+    mg:target "event" ;
+    mg:tone "戲謔"@zh .
+
+mg:U101_1 mg:description "面對兩個都想要的選項（如點餐）時，表示全都要"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I017 ;
+    mg:inSituation mg:S019 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U102_1 mg:description "被推銷或被塞不想要的東西、工作時拒絕"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S020 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U103_1 mg:description "朋友工作或讀書很累時，拍拍他表示慰勞"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I002 ;
+    mg:inSituation mg:S017 ;
+    mg:target "other" ;
+    mg:tone "溫和"@zh .
+
+mg:U103_2 mg:description "朋友被罵或遇到挫折時，給他一點安慰"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I002 ;
+    mg:inSituation mg:S001 ;
+    mg:target "other" ;
+    mg:tone "溫和"@zh .
+
+mg:U105_1 mg:description "被另一半或別人逼著吃不好吃的東西（例如女朋友煮的飯），只能哭著說「真香」，反諷自己被迫稱讚"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S020 ;
+    mg:target "self" ;
+    mg:tone "反諷"@zh .
+
+mg:U106_1 mg:description "遇到很麻煩的人或事時，表達心累"@zh ;
+    mg:expressesEmotion mg:E015 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S016 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U107_1 mg:description "朋友脫單時，表面上比讚道賀，其實心裡羨慕又心酸"@zh ;
+    mg:expressesEmotion mg:E022 ;
+    mg:hasIntent mg:I018 ;
+    mg:inSituation mg:S040 ;
+    mg:target "other" ;
+    mg:tone "反諷"@zh .
+
+mg:U108_1 mg:description "跟媽媽或長輩頂嘴之後，預感自己要被修理，自嘲地引用媽媽的經典回嗆「今天很嗆是吧」"@zh ;
+    mg:expressesEmotion mg:E019 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S049 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U109_1 mg:description "碰到讓自己惱火的事時，發這張圖抱怨。"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S051 ;
+    mg:target "event" ;
+    mg:tone "誇張"@zh .
+
+mg:U110_1 mg:description "被親近的人突然發脾氣又不知道原因時，自嘲一頭霧水。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S039 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U111_1 mg:description "想要對方抱一下時，用貓咪替自己開口。"@zh ;
+    mg:hasIntent mg:I017 ;
+    mg:target "self" ;
+    mg:tone "撒嬌"@zh .
+
+mg:U112_1 mg:description "因為自己疏忽而吃虧時，故作輕鬆地自嘲"@zh ;
+    mg:expressesEmotion mg:E014 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S007 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U112_2 mg:description "沒及時脫身，被主管或別人趁機塞了額外工作"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S013 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U113_1 mg:description "對方事情做得好時，用它給個讚。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I019 ;
+    mg:inSituation mg:S009 ;
+    mg:target "other" ;
+    mg:tone "可愛"@zh .
+
+mg:U114_1 mg:description "傳完一段近況或說明後，用它宣布自己講完了。"@zh ;
+    mg:expressesEmotion mg:E017 ;
+    mg:hasIntent mg:I020 ;
+    mg:inSituation mg:S035 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U115_1 mg:description "看到朋友傳來可愛的照片時，用它表示被萌到。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I019 ;
+    mg:inSituation mg:S053 ;
+    mg:target "event" ;
+    mg:tone "俏皮"@zh .
+
+mg:U116_1 mg:description "對方提出不想立刻接受的提議時，請對方先停一下。"@zh ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S020 ;
+    mg:target "event" ;
+    mg:tone "懇求"@zh .
+
+mg:U117_1 mg:description "快畢業了，不想工作也不想念研究所，只想耍廢，開玩笑說乾脆找人包養"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S018 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U118_1 mg:description "被老闆一直加工作或改需求時，委屈地抱怨"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S013 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U118_2 mg:description "發現工作內容和當初說好的不一樣時，抱怨被騙"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S015 ;
+    mg:target "event" ;
+    mg:tone "戲謔"@zh .
+
+mg:U119_1 mg:description "被同事或主管問要不要加班時，用超然的態度婉拒"@zh ;
+    mg:expressesEmotion mg:E017 ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S014 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U119_2 mg:description "被邀約參加不想去的活動或購物時婉拒"@zh ;
+    mg:expressesEmotion mg:E017 ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S020 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U120_1 mg:description "和對方鬧不愉快後等不到回應，用它示弱道歉。"@zh ;
+    mg:expressesEmotion mg:E014 ;
+    mg:hasIntent mg:I005 ;
+    mg:inSituation mg:S039 ;
+    mg:target "self" ;
+    mg:tone "懇求"@zh .
+
+mg:U121_1 mg:description "睡前猶豫要不要吃消夜時，自嘲自己為小事想很久。"@zh ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S019 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U122_1 mg:description "朋友揪要花錢的活動，預算不夠時幽默婉拒。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I007 ;
+    mg:inSituation mg:S027 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U123_1 mg:description "努力準備考試，成績還是很差時拿自己開玩笑"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S004 ;
+    mg:target "self" ;
+    mg:tone "反諷"@zh .
+
+mg:U123_2 mg:description "朋友抱怨讀了書還是考不好時，用這張圖調侃他"@zh ;
+    mg:expressesEmotion mg:E018 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S004 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U124_1 mg:description "遭遇挫折時，用這張圖自嘲自己硬撐。"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S038 ;
+    mg:target "self" ;
+    mg:tone "反諷"@zh .
+
+mg:U125_1 mg:description "不小心弄壞東西或做錯事時，慌張地表示不是故意的"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I006 ;
+    mg:inSituation mg:S007 ;
+    mg:target "self" ;
+    mg:tone "可愛"@zh .
+
+mg:U125_2 mg:description "玩遊戲失誤害到隊友時，向隊友道歉"@zh ;
+    mg:expressesEmotion mg:E014 ;
+    mg:hasIntent mg:I005 ;
+    mg:inSituation mg:S006 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U126_1 mg:description "準備考試或寫作業時，明明看懂了卻寫不出答案，向別人訴苦"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S003 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U126_2 mg:description "知道該怎麼做卻怎麼樣都做不好時，自嘲自己能力不足"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S002 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U127_1 mg:description "想買東西犒賞自己又有點心疼錢時，拿它自嘲。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S031 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U129_1 mg:description "手頭緊時，用站立小貓半開玩笑地向熟人開口要錢。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I023 ;
+    mg:inSituation mg:S033 ;
+    mg:target "self" ;
+    mg:tone "懇求"@zh .
+
+mg:U130_1 mg:description "手機或其他設備突然異常、擔心是不是要壞了時，誇張地表示被嚇到。"@zh ;
+    mg:expressesEmotion mg:E019 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S056 ;
+    mg:target "event" ;
+    mg:tone "誇張"@zh .
+
+mg:U131_1 mg:description "上課被老師突然點名回答，腦袋一片空白時自嘲"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S008 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U131_2 mg:description "開會或聊天時被突然問到答不出來的問題，表示自己愣住了"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S008 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U132_1 mg:description "休假結束、想到要上班時，用它抱怨週一來得太快。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S012 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U133_1 mg:description "對方一直靠北、抱怨或挑釁時，用誇張的假威脅叫他適可而止"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I013 ;
+    mg:inSituation mg:S048 ;
+    mg:target "other" ;
+    mg:tone "誇張"@zh .
+
+mg:U134_1 mg:description "聊到原以為有伴的人其實單身時，用它表達意外。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I015 ;
+    mg:inSituation mg:S043 ;
+    mg:target "other" ;
+    mg:tone "誇張"@zh .
+
+mg:U135_1 mg:description "努力一段時間後覺得撐不下去時，拿它抱怨自己沒力了。"@zh ;
+    mg:expressesEmotion mg:E015 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S018 ;
+    mg:target "self" ;
+    mg:tone "無力"@zh .
+
+mg:U136_1 mg:description "朋友要去面對考試、比賽等挑戰時，用反諷的方式互虧式加油"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S058 ;
+    mg:target "other" ;
+    mg:tone "反諷"@zh .
+
+mg:U137_1 mg:description "加班或拚命工作卻沒有回報時，自嘲自己是在幫老闆圓夢"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S015 ;
+    mg:target "self" ;
+    mg:tone "反諷"@zh .
+
+mg:U137_2 mg:description "吐槽職場上只有老闆受益的不公平"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I011 ;
+    mg:inSituation mg:S015 ;
+    mg:target "other" ;
+    mg:tone "反諷"@zh .
+
+mg:U138_1 mg:description "對方回答得對或解開難題時，用它表示肯定。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I019 ;
+    mg:inSituation mg:S009 ;
+    mg:target "other" ;
+    mg:tone "調侃"@zh .
+
+mg:U139_1 mg:description "聽到自己也覺得不錯的點子時，表示贊成。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I025 ;
+    mg:inSituation mg:S054 ;
+    mg:target "event" ;
+    mg:tone "戲謔"@zh .
+
+mg:U141_1 mg:description "朋友正面對挑戰、需要信心時，用它鼓勵對方。"@zh ;
+    mg:hasIntent mg:I003 ;
+    mg:inSituation mg:S058 ;
+    mg:target "other" ;
+    mg:tone "肯定"@zh .
+
+mg:U142_1 mg:description "朋友有好表現時，肯定他的成果並鼓勵他繼續。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I003 ;
+    mg:inSituation mg:S009 ;
+    mg:target "other" ;
+    mg:tone "肯定"@zh .
+
+mg:U143_1 mg:description "朋友想放棄讀書、工作或減肥時，鼓勵他撐下去"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I003 ;
+    mg:inSituation mg:S018 ;
+    mg:target "other" ;
+    mg:tone "可愛"@zh .
+
+mg:U143_2 mg:description "朋友猶豫要不要去做某件事時，推他一把"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I003 ;
+    mg:inSituation mg:S019 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U144_1 mg:description "晚上和心情低落的朋友聊完時，送上晚安和一句鼓勵。"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I003 ;
+    mg:inSituation mg:S001 ;
+    mg:target "other" ;
+    mg:tone "溫和"@zh .
+
+mg:U145_1 mg:description "限量好康快沒了時，揪朋友趕快行動。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I003 ;
+    mg:inSituation mg:S045 ;
+    mg:target "other" ;
+    mg:tone "誇張"@zh .
+
+mg:U146_1 mg:description "朋友分享好成果時，用它誇張地稱讚。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I019 ;
+    mg:inSituation mg:S009 ;
+    mg:target "other" ;
+    mg:tone "誇張"@zh .
+
+mg:U149_1 mg:description "考試題目剛好都會寫時，誇張地表達得意"@zh ;
+    mg:expressesEmotion mg:E011 ;
+    mg:hasIntent mg:I014 ;
+    mg:inSituation mg:S010 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U149_2 mg:description "其實不會寫、只能亂寫一通時，用反話自嘲"@zh ;
+    mg:expressesEmotion mg:E003 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S004 ;
+    mg:target "self" ;
+    mg:tone "反諷"@zh .
+
+mg:U150_1 mg:description "忙完一週卻發現下週還得繼續忙時，拿來抱怨沒得休息。"@zh ;
+    mg:expressesEmotion mg:E015 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S017 ;
+    mg:target "self" ;
+    mg:tone "反諷"@zh .
+
+mg:U151_1 mg:description "別人幫了自己時，用這張圖向對方道謝。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I004 ;
+    mg:inSituation mg:S024 ;
+    mg:target "other" ;
+    mg:tone "可愛"@zh .
+
+mg:U152_1 mg:description "別人幫了自己一個忙時，誇張地道謝"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I004 ;
+    mg:inSituation mg:S024 ;
+    mg:target "other" ;
+    mg:tone "誇張"@zh .
+
+mg:U153_1 mg:description "收到幫忙後，用趴著的小狗柔和地說謝謝。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I004 ;
+    mg:inSituation mg:S024 ;
+    mg:target "other" ;
+    mg:tone "溫和"@zh .
+
+mg:U154_1 mg:description "被很有經驗的人解決難題時，用它開玩笑地謝謝大佬。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I004 ;
+    mg:inSituation mg:S024 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U156_1 mg:description "聊到剛才被突發狀況嚇到時，誇張地描述自己的反應。"@zh ;
+    mg:expressesEmotion mg:E019 ;
+    mg:hasIntent mg:I021 ;
+    mg:inSituation mg:S057 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U157_1 mg:description "工作上碰到無理要求卻很難拒絕時，用表面答應的口氣向人抱怨。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S020 ;
+    mg:target "event" ;
+    mg:tone "反諷"@zh .
+
+mg:U158_1 mg:description "搞砸小事時，半開玩笑向對方求原諒。"@zh ;
+    mg:expressesEmotion mg:E014 ;
+    mg:hasIntent mg:I005 ;
+    mg:inSituation mg:S007 ;
+    mg:target "self" ;
+    mg:tone "撒嬌"@zh .
+
+mg:U159_1 mg:description "不小心惹親近的人不高興時，用它示弱道歉。"@zh ;
+    mg:expressesEmotion mg:E014 ;
+    mg:hasIntent mg:I005 ;
+    mg:inSituation mg:S007 ;
+    mg:target "self" ;
+    mg:tone "撒嬌"@zh .
+
+mg:U160_1 mg:description "早上或假期結束前要去上班時，抱怨不想上班"@zh ;
+    mg:expressesEmotion mg:E015 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S012 ;
+    mg:target "self" ;
+    mg:tone "撒嬌"@zh .
+
+mg:U161_1 mg:description "週一得回去上班時，用它表達無奈。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S012 ;
+    mg:target "self" ;
+    mg:tone "低落"@zh .
+
+mg:U162_1 mg:description "遊戲又推出想買的東西、自己又忍不住課金時拿來自嘲。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S031 ;
+    mg:target "self" ;
+    mg:tone "反諷"@zh .
+
+mg:U163_1 mg:description "朋友遇到氣人的事時，用它安撫並表示願意陪他。"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I002 ;
+    mg:inSituation mg:S051 ;
+    mg:target "other" ;
+    mg:tone "溫和"@zh .
+
+mg:U164_1 mg:description "朋友在哭或難過時，半開玩笑地哄他別哭了，哭了會變醜"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I002 ;
+    mg:inSituation mg:S001 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U165_1 mg:description "對方雨天還得上班時，傳圖說辛苦了。"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I002 ;
+    mg:inSituation mg:S012 ;
+    mg:target "other" ;
+    mg:tone "溫和"@zh .
+
+mg:U166_1 mg:description "伴侶忙了一整天時，用它安撫並表示心疼。"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I002 ;
+    mg:inSituation mg:S017 ;
+    mg:target "other" ;
+    mg:tone "親暱"@zh .
+
+mg:U167_1 mg:description "朋友考砸或失敗難過時，半開玩笑地安慰他"@zh ;
+    mg:expressesEmotion mg:E006 ;
+    mg:hasIntent mg:I002 ;
+    mg:inSituation mg:S001 ;
+    mg:target "other" ;
+    mg:tone "戲謔"@zh .
+
+mg:U168_1 mg:description "看到對方把事情講得很準時，用它簡短附和。"@zh ;
+    mg:expressesEmotion mg:E017 ;
+    mg:hasIntent mg:I025 ;
+    mg:inSituation mg:S054 ;
+    mg:target "event" ;
+    mg:tone "戲謔"@zh .
+
+mg:U169_1 mg:description "聽完一段難懂的解釋，嘴上說懂了其實沒懂，冒汗自嘲"@zh ;
+    mg:expressesEmotion mg:E021 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S055 ;
+    mg:target "self" ;
+    mg:tone "反諷"@zh .
+
+mg:U171_1 mg:description "不小心惹對方不高興後，用直立小貓向他道歉。"@zh ;
+    mg:expressesEmotion mg:E014 ;
+    mg:hasIntent mg:I005 ;
+    mg:inSituation mg:S007 ;
+    mg:target "self" ;
+    mg:tone "撒嬌"@zh .
+
+mg:U173_1 mg:description "假日末尾突然想起隔天要上班時，誇張地抱怨。"@zh ;
+    mg:expressesEmotion mg:E005 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S012 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U174_1 mg:description "週五到下班時間時，拿它分享想立刻奔向週末的心情。"@zh ;
+    mg:expressesEmotion mg:E012 ;
+    mg:hasIntent mg:I022 ;
+    mg:inSituation mg:S029 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:U175_1 mg:description "遊戲存檔或其他沒備份的資料突然消失時，用它訴苦。"@zh ;
+    mg:expressesEmotion mg:E001 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S056 ;
+    mg:target "self" ;
+    mg:tone "乾嘲"@zh .
+
+mg:U176_1 mg:description "遊戲抽卡快到保底還沒中時，抱怨自己的運氣。"@zh ;
+    mg:expressesEmotion mg:E007 ;
+    mg:hasIntent mg:I008 ;
+    mg:inSituation mg:S032 ;
+    mg:target "self" ;
+    mg:tone "誇張"@zh .
+
+mg:U177_1 mg:description "玩到恐怖內容被嚇一跳時，用它自嘲自己的驚慌反應。"@zh ;
+    mg:expressesEmotion mg:E019 ;
+    mg:hasIntent mg:I001 ;
+    mg:inSituation mg:S057 ;
+    mg:target "self" ;
+    mg:tone "戲謔"@zh .
+
+mg:fitsSituation a owl:ObjectProperty ;
+    rdfs:label "適用情境"@zh ;
+    rdfs:domain mg:Meme ;
+    rdfs:range mg:Situation ;
+    owl:propertyChainAxiom ( mg:hasUsage mg:relevantSituation ) .
+
+mg:inSituation a owl:ObjectProperty ;
+    rdfs:label "情境"@zh ;
+    rdfs:domain mg:Usage ;
+    rdfs:range mg:Situation ;
+    rdfs:subPropertyOf mg:relevantSituation .
+
+mg:E018 a mg:Emotion ;
+    rdfs:label "幸災樂禍"@zh ;
+    skos:definition "看到別人倒楣而覺得好笑"@zh ;
+    skos:exactMatch wd:Q1163717 ;
+    skos:prefLabel "幸災樂禍"@zh .
+
+mg:I020 a mg:Intent ;
+    rdfs:label "結束話題"@zh ;
+    skos:altLabel "不說了"@zh,
+        "欲言又止"@zh,
+        "算了"@zh,
+        "說完了"@zh ;
+    skos:definition "表示話說完了或不想再說下去"@zh ;
+    skos:prefLabel "結束話題"@zh .
+
+mg:I024 a mg:Intent ;
+    rdfs:label "質疑"@zh ;
+    skos:altLabel "不相信"@zh,
+        "瞎掰"@zh,
+        "質疑真實性"@zh ;
+    skos:definition "表達懷疑、不相信對方的說法"@zh ;
+    skos:prefLabel "質疑"@zh .
+
+mg:I025 a mg:Intent ;
+    rdfs:label "贊同"@zh ;
+    skos:altLabel "同意"@zh,
+        "確實"@zh,
+        "附和"@zh ;
+    skos:definition "表示同意、認可"@zh ;
+    skos:prefLabel "贊同"@zh .
+
+mg:S003 a mg:Situation ;
+    rdfs:label "學業表現不佳"@zh ;
+    skos:altLabel "考試或作業寫不出來"@zh,
+        "課業卡關"@zh ;
+    skos:definition "讀書、作業或考試等課業表現未達預期"@zh ;
+    skos:prefLabel "學業表現不佳"@zh ;
+    mg:broader mg:S002 .
+
+mg:S008 a mg:Situation ;
+    rdfs:label "被突然提問答不出來"@zh ;
+    skos:altLabel "上課被點名回答"@zh,
+        "被抽問"@zh ;
+    skos:definition "在課堂、會議或對話中突然被問到而答不出來"@zh ;
+    skos:prefLabel "被突然提問答不出來"@zh ;
+    mg:broader mg:S002 .
+
+mg:S021 a mg:Situation ;
+    rdfs:label "起爭執"@zh ;
+    skos:altLabel "吵架"@zh,
+        "和人起爭執"@zh ;
+    skos:definition "和別人爭論或吵架"@zh ;
+    skos:prefLabel "起爭執"@zh .
+
+mg:S025 a mg:Situation ;
+    rdfs:label "無法回到從前"@zh ;
+    skos:altLabel "回不去了"@zh,
+        "被要求復合"@zh ;
+    skos:definition "事情已經改變，無法回到過去的關係或狀態"@zh ;
+    skos:prefLabel "無法回到從前"@zh ;
+    mg:broader mg:S001 .
+
+mg:S031 a mg:Situation ;
+    rdfs:label "忍不住花錢"@zh ;
+    skos:altLabel "剁手"@zh,
+        "犒賞自己"@zh,
+        "課金"@zh ;
+    skos:definition "想買或又買了東西，花了不該花的錢"@zh ;
+    skos:prefLabel "忍不住花錢"@zh ;
+    mg:broader mg:S030 .
+
+mg:S032 a mg:Situation ;
+    rdfs:label "花錢卻不值得"@zh ;
+    skos:altLabel "付費體驗差"@zh,
+        "抽卡沒中"@zh,
+        "退錢"@zh ;
+    skos:definition "付了錢卻沒得到預期的結果"@zh ;
+    skos:prefLabel "花錢卻不值得"@zh ;
+    mg:broader mg:S030 .
+
+mg:S037 a mg:Situation ;
+    rdfs:label "感情不順"@zh ;
+    skos:altLabel "感情受挫"@zh ;
+    skos:definition "戀愛或伴侶關係出現問題"@zh ;
+    skos:prefLabel "感情不順"@zh ;
+    mg:broader mg:S001,
+        mg:S036 .
+
+mg:S038 a mg:Situation ;
+    rdfs:label "剛分手"@zh ;
+    skos:altLabel "失戀"@zh,
+        "被分手"@zh ;
+    skos:definition "剛結束一段感情"@zh ;
+    skos:prefLabel "剛分手"@zh ;
+    mg:broader mg:S037 .
+
+mg:S041 a mg:Situation ;
+    rdfs:label "被亂認老婆"@zh ;
+    skos:altLabel "幻想某人是老婆"@zh,
+        "有人叫我老婆"@zh ;
+    skos:definition "被人擅自稱為老婆，或看到別人把某人幻想成老婆"@zh ;
+    skos:prefLabel "被亂認老婆"@zh ;
+    mg:broader mg:S036 .
+
+mg:S044 a mg:Situation ;
+    rdfs:label "大事即將發生"@zh ;
+    skos:altLabel "即將發生"@zh ;
+    skos:definition "受關注的事件或重大事情快要發生"@zh ;
+    skos:prefLabel "大事即將發生"@zh .
+
+mg:S047 a mg:Situation ;
+    rdfs:label "聽到可疑的說法"@zh ;
+    skos:altLabel "不太對勁"@zh,
+        "可疑消息"@zh,
+        "可疑細節"@zh ;
+    skos:definition "聽到或看到令人懷疑真實性的說法或細節"@zh ;
+    skos:prefLabel "聽到可疑的說法"@zh .
+
+mg:S050 a mg:Situation ;
+    rdfs:label "被批評"@zh ;
+    skos:altLabel "被唸"@zh,
+        "被靠杯"@zh,
+        "遭多人批評"@zh ;
+    skos:definition "自己的言行受到批評或指責"@zh ;
+    skos:prefLabel "被批評"@zh .
+
+mg:S051 a mg:Situation ;
+    rdfs:label "遇到惹人生氣的事"@zh ;
+    skos:altLabel "不爽"@zh,
+        "生氣"@zh ;
+    skos:definition "遇到令人生氣的事（自己或對方在生氣）"@zh ;
+    skos:prefLabel "遇到惹人生氣的事"@zh .
+
+mg:S054 a mg:Situation ;
+    rdfs:label "聽到認同的想法"@zh ;
+    skos:altLabel "好點子"@zh,
+        "認同"@zh,
+        "說得對"@zh ;
+    skos:definition "聽到自己認同的說法或提議"@zh ;
+    skos:prefLabel "聽到認同的想法"@zh .
+
+mg:S055 a mg:Situation ;
+    rdfs:label "聽不懂對方在說什麼"@zh ;
+    skos:altLabel "聽不懂"@zh,
+        "莫名其妙的話"@zh,
+        "難懂的解釋"@zh ;
+    skos:definition "聽到難懂或莫名其妙的話"@zh ;
+    skos:prefLabel "聽不懂對方在說什麼"@zh .
+
+mg:S056 a mg:Situation ;
+    rdfs:label "3C 出狀況"@zh ;
+    skos:altLabel "手機壞掉"@zh,
+        "當機"@zh,
+        "資料不見"@zh,
+        "黑屏"@zh ;
+    skos:definition "手機、電腦等設備異常或資料遺失"@zh ;
+    skos:prefLabel "3C 出狀況"@zh ;
+    mg:broader mg:S001 .
+
+mg:S058 a mg:Situation ;
+    rdfs:label "面對挑戰"@zh ;
+    skos:altLabel "要比賽"@zh,
+        "要考試"@zh,
+        "需要努力"@zh ;
+    skos:definition "即將面對需要努力的挑戰"@zh ;
+    skos:prefLabel "面對挑戰"@zh .
+
+mg:target a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "self | other | event (whom the meme comments on)"@en ;
+    rdfs:domain mg:Usage ;
+    rdfs:range xsd:string .
+
+mg:E011 a mg:Emotion ;
+    rdfs:label "得意"@zh ;
+    skos:definition "對自己的表現感到自豪"@zh ;
+    skos:prefLabel "得意"@zh .
+
+mg:I017 a mg:Intent ;
+    rdfs:label "表明想要"@zh ;
+    skos:altLabel "全都要"@zh,
+        "回答二選一"@zh,
+        "表達想要"@zh ;
+    skos:definition "明確表示自己想要某些東西"@zh ;
+    skos:prefLabel "表明想要"@zh .
+
+mg:I021 a mg:Intent ;
+    rdfs:label "表達害怕"@zh ;
+    skos:altLabel "怕"@zh ;
+    skos:definition "表達自己害怕、緊張或擔心"@zh ;
+    skos:prefLabel "表達害怕"@zh .
+
+mg:I022 a mg:Intent ;
+    rdfs:label "表達興奮"@zh ;
+    skos:altLabel "好期待"@zh ;
+    skos:definition "表達自己興奮、期待"@zh ;
+    skos:prefLabel "表達興奮"@zh .
+
+mg:S004 a mg:Situation ;
+    rdfs:label "考試表現不佳"@zh ;
+    skos:altLabel "考砸"@zh,
+        "考試不會寫"@zh,
+        "考試成績不理想"@zh ;
+    skos:definition "考試作答或成績未達預期"@zh ;
+    skos:prefLabel "考試表現不佳"@zh ;
+    mg:broader mg:S003 .
+
+mg:S011 a mg:Situation ;
+    rdfs:label "工作壓力"@zh ;
+    skos:altLabel "工作負擔"@zh ;
+    skos:definition "工作帶來的負擔、不滿或不想面對的感受"@zh ;
+    skos:prefLabel "工作壓力"@zh .
+
+mg:S013 a mg:Situation ;
+    rdfs:label "工作量過大"@zh ;
+    skos:altLabel "被加派工作"@zh,
+        "被塞額外工作"@zh,
+        "被老闆刁難"@zh ;
+    skos:definition "被要求做超出負荷或額外的工作"@zh ;
+    skos:prefLabel "工作量過大"@zh ;
+    mg:broader mg:S011 .
+
+mg:S015 a mg:Situation ;
+    rdfs:label "職場不公"@zh ;
+    skos:altLabel "工作與預期不符"@zh,
+        "職場剝削"@zh,
+        "辛苦工作卻沒有回報"@zh ;
+    skos:definition "付出與回報不對等，或工作條件與承諾不符"@zh ;
+    skos:prefLabel "職場不公"@zh ;
+    mg:broader mg:S011 .
+
+mg:S016 a mg:Situation ;
+    rdfs:label "身心疲憊"@zh ;
+    skos:altLabel "處理麻煩的人或事"@zh,
+        "過勞"@zh ;
+    skos:definition "因壓力或麻煩的事而身心俱疲"@zh ;
+    skos:prefLabel "身心疲憊"@zh .
+
+mg:S017 a mg:Situation ;
+    rdfs:label "辛苦忙碌"@zh ;
+    skos:altLabel "對方辛苦忙碌"@zh,
+        "很忙"@zh ;
+    skos:definition "正在或剛經歷辛苦、忙碌的工作或讀書"@zh ;
+    skos:prefLabel "辛苦忙碌"@zh ;
+    mg:broader mg:S016 .
+
+mg:S018 a mg:Situation ;
+    rdfs:label "想放棄"@zh ;
+    skos:altLabel "對未來迷惘"@zh,
+        "想耍廢"@zh,
+        "撐不下去"@zh ;
+    skos:definition "想要放棄正在努力的事"@zh ;
+    skos:prefLabel "想放棄"@zh .
+
+mg:S019 a mg:Situation ;
+    rdfs:label "面臨選擇"@zh ;
+    skos:altLabel "猶豫不決"@zh,
+        "被問二選一"@zh,
+        "難以做選擇"@zh ;
+    skos:definition "需要在選項之間做決定，或猶豫要不要做某事"@zh ;
+    skos:prefLabel "面臨選擇"@zh .
+
+mg:S039 a mg:Situation ;
+    rdfs:label "和對方鬧不愉快"@zh ;
+    skos:altLabel "冷戰"@zh,
+        "和另一半吵架"@zh,
+        "對方生氣"@zh,
+        "被不當對待"@zh ;
+    skos:definition "與伴侶或親近的人發生不愉快、對方生氣或不回應"@zh ;
+    skos:prefLabel "和對方鬧不愉快"@zh ;
+    mg:broader mg:S037 .
+
+mg:S045 a mg:Situation ;
+    rdfs:label "好事即將到來"@zh ;
+    skos:altLabel "機會"@zh,
+        "限時好康"@zh ;
+    skos:definition "期待的事、活動或好機會快要到來"@zh ;
+    skos:prefLabel "好事即將到來"@zh ;
+    mg:broader mg:S044 .
+
+mg:S048 a mg:Situation ;
+    rdfs:label "被挑釁或調侃"@zh ;
+    skos:altLabel "被指手畫腳"@zh,
+        "被挑釁"@zh,
+        "被管閒事"@zh,
+        "被調侃"@zh ;
+    skos:definition "被人揶揄、挑釁，或被干涉自己的事"@zh ;
+    skos:prefLabel "被挑釁或調侃"@zh .
+
+mg:S057 a mg:Situation ;
+    rdfs:label "遇到可怕的事"@zh ;
+    skos:altLabel "恐怖"@zh,
+        "被嚇到"@zh ;
+    skos:definition "遇到令人害怕的場面或事情"@zh ;
+    skos:prefLabel "遇到可怕的事"@zh .
+
+mg:broader a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "上位概念"@zh ;
+    rdfs:domain mg:Concept ;
+    rdfs:range mg:Concept ;
+    rdfs:subPropertyOf skos:broaderTransitive .
+
+mg:relevantSituation a owl:ObjectProperty ;
+    rdfs:label "適用情境（含上位）"@zh ;
+    rdfs:domain mg:Usage ;
+    rdfs:range mg:Situation .
+
+mg:I004 a mg:Intent ;
+    rdfs:label "感謝"@zh ;
+    skos:altLabel "道謝"@zh ;
+    skos:definition "表達對別人的感謝"@zh ;
+    skos:prefLabel "感謝"@zh .
+
+mg:I013 a mg:Intent ;
+    rdfs:label "回嗆"@zh ;
+    skos:altLabel "反嗆"@zh ;
+    skos:definition "對別人的指責或態度反擊回去"@zh ;
+    skos:prefLabel "回嗆"@zh .
+
+mg:I019 a mg:Intent ;
+    rdfs:label "稱讚"@zh ;
+    skos:altLabel "肯定"@zh,
+        "誇獎"@zh,
+        "讚"@zh ;
+    skos:definition "肯定、誇獎對方或某事"@zh ;
+    skos:prefLabel "稱讚"@zh .
+
+mg:S024 a mg:Situation ;
+    rdfs:label "得到幫助或好處"@zh ;
+    skos:altLabel "得到別人幫忙"@zh,
+        "收到禮物"@zh,
+        "被請客"@zh ;
+    skos:definition "別人幫忙或給予好處"@zh ;
+    skos:prefLabel "得到幫助或好處"@zh .
+
+mg:S027 a mg:Situation ;
+    rdfs:label "被要求或邀約"@zh ;
+    skos:altLabel "被拜託"@zh,
+        "被請求"@zh ;
+    skos:definition "別人對自己提出要求、邀約或推銷"@zh ;
+    skos:prefLabel "被要求或邀約"@zh .
+
+mg:S030 a mg:Situation ;
+    rdfs:label "金錢問題"@zh ;
+    skos:altLabel "花錢"@zh,
+        "錢"@zh ;
+    skos:definition "與金錢、消費、投資相關的處境"@zh ;
+    skos:prefLabel "金錢問題"@zh .
+
+mg:S043 a mg:Situation ;
+    rdfs:label "得知意外消息"@zh ;
+    skos:altLabel "出乎意料"@zh,
+        "看到意外內容"@zh,
+        "突然收到消息"@zh ;
+    skos:definition "突然得知或看到出乎意料的消息或結果"@zh ;
+    skos:prefLabel "得知意外消息"@zh .
+
+mg:hasIntent a owl:ObjectProperty ;
+    rdfs:label "意圖"@zh ;
+    rdfs:domain mg:Usage ;
+    rdfs:range mg:Intent .
+
+mg:E015 a mg:Emotion ;
+    rdfs:label "疲憊"@zh ;
+    skos:altLabel "厭世"@zh,
+        "累"@zh ;
+    skos:closeMatch wd:Q9690 ;
+    skos:definition "身心疲倦、不想面對"@zh ;
+    skos:prefLabel "疲憊"@zh .
+
+mg:I005 a mg:Intent ;
+    rdfs:label "道歉"@zh ;
+    skos:altLabel "對不起"@zh ;
+    skos:definition "承認自己有錯並表示歉意"@zh ;
+    skos:prefLabel "道歉"@zh .
+
+mg:S007 a mg:Situation ;
+    rdfs:label "犯錯"@zh ;
+    skos:altLabel "不小心犯錯"@zh,
+        "疏忽犯錯"@zh,
+        "闖禍"@zh ;
+    skos:definition "因疏忽或意外做錯事、弄壞東西"@zh ;
+    skos:prefLabel "犯錯"@zh ;
+    mg:broader mg:S002 .
+
+mg:S009 a mg:Situation ;
+    rdfs:label "表現良好"@zh ;
+    skos:altLabel "表現很好"@zh ;
+    skos:definition "表現達到或超過預期"@zh ;
+    skos:prefLabel "表現良好"@zh .
+
+mg:S036 a mg:Situation ;
+    rdfs:label "感情與曖昧"@zh ;
+    skos:altLabel "喜歡的人"@zh,
+        "戀愛"@zh ;
+    skos:definition "與戀愛、曖昧對象或伴侶相關的處境"@zh ;
+    skos:prefLabel "感情與曖昧"@zh .
+
+mg:hasUsage a owl:ObjectProperty ;
+    rdfs:label "有用法"@zh ;
+    rdfs:domain mg:Meme ;
+    rdfs:range mg:Usage .
+
+mg:Concept a owl:Class ;
+    rdfs:label "概念"@zh ;
+    rdfs:subClassOf skos:Concept .
+
+mg:E014 a mg:Emotion ;
+    rdfs:label "懊惱"@zh ;
+    skos:altLabel "心虛"@zh ;
+    skos:definition "對自己的失誤感到後悔或不安"@zh ;
+    skos:exactMatch wd:Q4729246 ;
+    skos:prefLabel "懊惱"@zh .
+
+mg:E017 a mg:Emotion ;
+    rdfs:label "淡定"@zh ;
+    skos:closeMatch wd:Q47924 ;
+    skos:definition "表現得平靜、不為所動"@zh ;
+    skos:prefLabel "淡定"@zh .
+
+mg:I003 a mg:Intent ;
+    rdfs:label "鼓勵"@zh ;
+    skos:altLabel "慫恿"@zh,
+        "打氣"@zh ;
+    skos:definition "支持對方繼續努力，或推對方去做猶豫的事"@zh ;
+    skos:prefLabel "鼓勵"@zh .
+
+mg:S012 a mg:Situation ;
+    rdfs:label "要去上班"@zh ;
+    skos:altLabel "上班日"@zh,
+        "假期結束要上班"@zh,
+        "收假"@zh,
+        "星期一"@zh ;
+    skos:definition "即將或必須去上班"@zh ;
+    skos:prefLabel "要去上班"@zh ;
+    mg:broader mg:S011 .
+
+mg:S020 a mg:Situation ;
+    rdfs:label "收到不想要的提議"@zh ;
+    skos:altLabel "不想參加的邀約"@zh,
+        "被分派不想要的東西"@zh,
+        "被推銷"@zh,
+        "被迫接受"@zh,
+        "被逼吃"@zh ;
+    skos:definition "收到不想接受的邀約、推銷或分派"@zh ;
+    skos:prefLabel "收到不想要的提議"@zh ;
+    mg:broader mg:S027 .
+
+mg:E019 a mg:Emotion ;
+    rdfs:label "害怕"@zh ;
+    skos:altLabel "恐慌"@zh,
+        "擔心"@zh,
+        "緊張"@zh ;
+    skos:definition "害怕、緊張或擔心"@zh ;
+    skos:prefLabel "害怕"@zh .
+
+mg:S002 a mg:Situation ;
+    rdfs:label "表現不佳"@zh ;
+    skos:altLabel "知道方法卻做不到"@zh,
+        "表現不好"@zh ;
+    skos:definition "自己或他人的表現未達合理預期"@zh ;
+    skos:prefLabel "表現不佳"@zh ;
+    mg:broader mg:S001 .
+
+mg:I002 a mg:Intent ;
+    rdfs:label "安慰"@zh ;
+    skos:altLabel "拍拍"@zh,
+        "秀秀"@zh ;
+    skos:definition "讓遭遇不順或辛苦的人感覺好一點"@zh ;
+    skos:prefLabel "安慰"@zh .
+
+mg:I007 a mg:Intent ;
+    rdfs:label "拒絕"@zh ;
+    skos:altLabel "不要"@zh,
+        "婉拒"@zh ;
+    skos:definition "拒絕別人的提議、要求或邀約"@zh ;
+    skos:prefLabel "拒絕"@zh .
+
+mg:I015 a mg:Intent ;
+    rdfs:label "表達驚訝"@zh ;
+    skos:altLabel "愣住"@zh,
+        "表達困惑"@zh,
+        "表達錯愕"@zh ;
+    skos:definition "表示自己被嚇到、愣住或無法理解對方"@zh ;
+    skos:prefLabel "表達驚訝"@zh .
+
+mg:Usage a owl:Class ;
+    rdfs:label "用法"@zh ;
+    rdfs:comment "N-ary relation node: one way a meme is used (situation + intent + emotion + target)."@en .
+
+mg:E006 a mg:Emotion ;
+    rdfs:label "同情"@zh ;
+    skos:altLabel "支持"@zh ;
+    skos:definition "對別人的處境感同身受、想支持對方"@zh ;
+    skos:exactMatch wd:Q752118 ;
+    skos:prefLabel "同情"@zh .
+
+mg:E003 a mg:Emotion ;
+    rdfs:label "難過"@zh ;
+    skos:altLabel "失望"@zh,
+        "委屈"@zh,
+        "崩潰"@zh,
+        "感傷"@zh,
+        "沮喪"@zh ;
+    skos:definition "感到悲傷、失落或受委屈"@zh ;
+    skos:exactMatch wd:Q169251 ;
+    skos:prefLabel "難過"@zh .
+
+mg:S001 a mg:Situation ;
+    rdfs:label "遭遇挫折"@zh ;
+    skos:altLabel "不順利"@zh,
+        "對方遭遇挫折"@zh,
+        "挫折"@zh,
+        "遇到無法改變的壞事"@zh ;
+    skos:definition "遇到失敗、打擊或不如意的事"@zh ;
+    skos:prefLabel "遭遇挫折"@zh .
+
+mg:E007 a mg:Emotion ;
+    rdfs:label "不滿"@zh ;
+    skos:altLabel "不屑"@zh,
+        "不耐煩"@zh,
+        "嫌棄"@zh ;
+    skos:definition "對某人或某事感到不滿意或排斥"@zh ;
+    skos:prefLabel "不滿"@zh .
+
+mg:S023 a mg:Situation ;
+    rdfs:label "遇到離譜言行"@zh ;
+    skos:altLabel "亂改編"@zh,
+        "對方言行離譜"@zh,
+        "對方說了莫名其妙的話"@zh,
+        "看不下去"@zh,
+        "雙標"@zh,
+        "離譜的事"@zh ;
+    skos:definition "看到或聽到令人無言、難以理解的言行"@zh ;
+    skos:prefLabel "遇到離譜言行"@zh .
+
+mg:E005 a mg:Emotion ;
+    rdfs:label "錯愕"@zh ;
+    skos:altLabel "傻眼"@zh,
+        "無言"@zh,
+        "茫然"@zh,
+        "驚慌"@zh ;
+    skos:definition "對突發或離譜的事感到驚訝、愣住或無言"@zh ;
+    skos:prefLabel "錯愕"@zh .
+
+mg:E012 a mg:Emotion ;
+    rdfs:label "開心"@zh ;
+    skos:altLabel "感激"@zh,
+        "興奮"@zh,
+        "貪心"@zh ;
+    skos:definition "感到高興、興奮或感激"@zh ;
+    skos:exactMatch wd:Q8 ;
+    skos:prefLabel "開心"@zh .
+
+mg:E001 a mg:Emotion ;
+    rdfs:label "無奈"@zh ;
+    skos:closeMatch wd:Q1405256 ;
+    skos:definition "對難以改變的處境感到無力"@zh ;
+    skos:prefLabel "無奈"@zh .
+
+mg:Emotion a owl:Class ;
+    rdfs:label "情緒"@zh ;
+    rdfs:subClassOf mg:Concept ;
+    skos:closeMatch wd:Q9415 .
+
+mg:I011 a mg:Intent ;
+    rdfs:label "吐槽"@zh ;
+    skos:altLabel "虧別人"@zh,
+        "調侃"@zh,
+        "酸"@zh ;
+    skos:definition "指出對方或事情的荒謬之處，或拿別人開玩笑"@zh ;
+    skos:prefLabel "吐槽"@zh .
+
+mg:I008 a mg:Intent ;
+    rdfs:label "抱怨"@zh ;
+    skos:altLabel "撒嬌"@zh,
+        "發牢騷"@zh,
+        "討拍"@zh,
+        "訴苦"@zh ;
+    skos:definition "表達對處境的不滿或辛苦，可能希望得到同情"@zh ;
+    skos:prefLabel "抱怨"@zh .
+
+mg:I001 a mg:Intent ;
+    rdfs:label "自嘲"@zh ;
+    skos:altLabel "拿自己開玩笑"@zh,
+        "自我調侃"@zh ;
+    skos:definition "以自己為對象進行戲謔式評論"@zh ;
+    skos:prefLabel "自嘲"@zh .
+
+mg:Intent a owl:Class ;
+    rdfs:label "意圖"@zh ;
+    rdfs:subClassOf mg:Concept ;
+    skos:closeMatch wd:Q25481968 .
+
+mg:Situation a owl:Class ;
+    rdfs:label "情境"@zh ;
+    rdfs:subClassOf mg:Concept .
+
+mg:Meme a owl:Class ;
+    rdfs:label "梗圖"@zh ;
+    rdfs:subClassOf schema:ImageObject ;
+    skos:closeMatch wd:Q2927074,
+        wd:Q96754318 .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( mg:Situation mg:Intent mg:Emotion ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( mg:SelfDirectedUsage mg:OtherDirectedUsage ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( mg:Meme mg:Usage mg:Concept ) .
+

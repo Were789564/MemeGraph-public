@@ -1,0 +1,1502 @@
+{
+  "seed": 42,
+  "community_count": 12,
+  "communities": [
+    {
+      "id": 1,
+      "node_count": 46,
+      "member_ids": [
+        "E005",
+        "E007",
+        "I011",
+        "I015",
+        "I024",
+        "M005",
+        "M010",
+        "M040",
+        "M041",
+        "M047",
+        "M048",
+        "M054",
+        "M057",
+        "M058",
+        "M071",
+        "M081",
+        "M093",
+        "M094",
+        "M096",
+        "M098",
+        "M131",
+        "M134",
+        "S008",
+        "S023",
+        "S043",
+        "S047",
+        "S055",
+        "U005_1",
+        "U010_1",
+        "U040_1",
+        "U041_1",
+        "U047_1",
+        "U048_1",
+        "U054_1",
+        "U057_1",
+        "U058_1",
+        "U071_1",
+        "U081_1",
+        "U093_1",
+        "U094_1",
+        "U094_2",
+        "U096_1",
+        "U098_1",
+        "U131_1",
+        "U131_2",
+        "U134_1"
+      ],
+      "concepts": [
+        {
+          "id": "E005",
+          "type": "Emotion",
+          "name": "錯愕",
+          "usage_count": 16
+        },
+        {
+          "id": "E007",
+          "type": "Emotion",
+          "name": "不滿",
+          "usage_count": 12
+        },
+        {
+          "id": "I011",
+          "type": "Intent",
+          "name": "吐槽",
+          "usage_count": 16
+        },
+        {
+          "id": "I015",
+          "type": "Intent",
+          "name": "表達驚訝",
+          "usage_count": 9
+        },
+        {
+          "id": "I024",
+          "type": "Intent",
+          "name": "質疑",
+          "usage_count": 2
+        },
+        {
+          "id": "S008",
+          "type": "Situation",
+          "name": "被突然提問答不出來",
+          "usage_count": 2
+        },
+        {
+          "id": "S023",
+          "type": "Situation",
+          "name": "遇到離譜言行",
+          "usage_count": 13
+        },
+        {
+          "id": "S043",
+          "type": "Situation",
+          "name": "得知意外消息",
+          "usage_count": 4
+        },
+        {
+          "id": "S047",
+          "type": "Situation",
+          "name": "聽到可疑的說法",
+          "usage_count": 2
+        },
+        {
+          "id": "S055",
+          "type": "Situation",
+          "name": "聽不懂對方在說什麼",
+          "usage_count": 2
+        }
+      ],
+      "meme_count": 17,
+      "meme_ids": [
+        "M005",
+        "M010",
+        "M040",
+        "M041",
+        "M047",
+        "M048",
+        "M054",
+        "M057",
+        "M058",
+        "M071",
+        "M081",
+        "M093",
+        "M094",
+        "M096",
+        "M098",
+        "M131",
+        "M134"
+      ],
+      "top_situations": [
+        {
+          "id": "S023",
+          "type": "Situation",
+          "name": "遇到離譜言行",
+          "usage_count": 13
+        },
+        {
+          "id": "S043",
+          "type": "Situation",
+          "name": "得知意外消息",
+          "usage_count": 4
+        },
+        {
+          "id": "S008",
+          "type": "Situation",
+          "name": "被突然提問答不出來",
+          "usage_count": 2
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I011",
+          "type": "Intent",
+          "name": "吐槽",
+          "usage_count": 16
+        },
+        {
+          "id": "I015",
+          "type": "Intent",
+          "name": "表達驚訝",
+          "usage_count": 9
+        },
+        {
+          "id": "I024",
+          "type": "Intent",
+          "name": "質疑",
+          "usage_count": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "node_count": 43,
+      "member_ids": [
+        "E003",
+        "E015",
+        "I008",
+        "M012",
+        "M019",
+        "M022",
+        "M028",
+        "M070",
+        "M095",
+        "M106",
+        "M109",
+        "M118",
+        "M126",
+        "M132",
+        "M135",
+        "M150",
+        "M160",
+        "M161",
+        "M173",
+        "S012",
+        "S016",
+        "S025",
+        "S050",
+        "S051",
+        "U012_1",
+        "U019_1",
+        "U022_1",
+        "U028_1",
+        "U070_1",
+        "U070_2",
+        "U095_1",
+        "U106_1",
+        "U109_1",
+        "U118_1",
+        "U118_2",
+        "U126_1",
+        "U126_2",
+        "U132_1",
+        "U135_1",
+        "U150_1",
+        "U160_1",
+        "U161_1",
+        "U173_1"
+      ],
+      "concepts": [
+        {
+          "id": "E003",
+          "type": "Emotion",
+          "name": "難過",
+          "usage_count": 11
+        },
+        {
+          "id": "E015",
+          "type": "Emotion",
+          "name": "疲憊",
+          "usage_count": 5
+        },
+        {
+          "id": "I008",
+          "type": "Intent",
+          "name": "抱怨",
+          "usage_count": 19
+        },
+        {
+          "id": "S012",
+          "type": "Situation",
+          "name": "要去上班",
+          "usage_count": 6
+        },
+        {
+          "id": "S016",
+          "type": "Situation",
+          "name": "身心疲憊",
+          "usage_count": 2
+        },
+        {
+          "id": "S025",
+          "type": "Situation",
+          "name": "無法回到從前",
+          "usage_count": 2
+        },
+        {
+          "id": "S050",
+          "type": "Situation",
+          "name": "被批評",
+          "usage_count": 1
+        },
+        {
+          "id": "S051",
+          "type": "Situation",
+          "name": "遇到惹人生氣的事",
+          "usage_count": 2
+        }
+      ],
+      "meme_count": 16,
+      "meme_ids": [
+        "M012",
+        "M019",
+        "M022",
+        "M028",
+        "M070",
+        "M095",
+        "M106",
+        "M109",
+        "M118",
+        "M126",
+        "M132",
+        "M135",
+        "M150",
+        "M160",
+        "M161",
+        "M173"
+      ],
+      "top_situations": [
+        {
+          "id": "S012",
+          "type": "Situation",
+          "name": "要去上班",
+          "usage_count": 6
+        },
+        {
+          "id": "S016",
+          "type": "Situation",
+          "name": "身心疲憊",
+          "usage_count": 2
+        },
+        {
+          "id": "S025",
+          "type": "Situation",
+          "name": "無法回到從前",
+          "usage_count": 2
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I008",
+          "type": "Intent",
+          "name": "抱怨",
+          "usage_count": 19
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "node_count": 35,
+      "member_ids": [
+        "E012",
+        "E020",
+        "I004",
+        "I017",
+        "I022",
+        "M084",
+        "M097",
+        "M101",
+        "M111",
+        "M136",
+        "M145",
+        "M151",
+        "M152",
+        "M153",
+        "M154",
+        "M174",
+        "S024",
+        "S029",
+        "S044",
+        "S045",
+        "S046",
+        "S052",
+        "S058",
+        "U061_1",
+        "U084_1",
+        "U097_1",
+        "U101_1",
+        "U111_1",
+        "U136_1",
+        "U145_1",
+        "U151_1",
+        "U152_1",
+        "U153_1",
+        "U154_1",
+        "U174_1"
+      ],
+      "concepts": [
+        {
+          "id": "E012",
+          "type": "Emotion",
+          "name": "開心",
+          "usage_count": 16
+        },
+        {
+          "id": "E020",
+          "type": "Emotion",
+          "name": "期待",
+          "usage_count": 1
+        },
+        {
+          "id": "I004",
+          "type": "Intent",
+          "name": "感謝",
+          "usage_count": 4
+        },
+        {
+          "id": "I017",
+          "type": "Intent",
+          "name": "表明想要",
+          "usage_count": 3
+        },
+        {
+          "id": "I022",
+          "type": "Intent",
+          "name": "表達興奮",
+          "usage_count": 3
+        },
+        {
+          "id": "S024",
+          "type": "Situation",
+          "name": "得到幫助或好處",
+          "usage_count": 4
+        },
+        {
+          "id": "S029",
+          "type": "Situation",
+          "name": "要放假了",
+          "usage_count": 1
+        },
+        {
+          "id": "S044",
+          "type": "Situation",
+          "name": "大事即將發生",
+          "usage_count": 0
+        },
+        {
+          "id": "S045",
+          "type": "Situation",
+          "name": "好事即將到來",
+          "usage_count": 3
+        },
+        {
+          "id": "S046",
+          "type": "Situation",
+          "name": "壞事即將來臨",
+          "usage_count": 1
+        },
+        {
+          "id": "S052",
+          "type": "Situation",
+          "name": "看到想吃的食物",
+          "usage_count": 1
+        },
+        {
+          "id": "S058",
+          "type": "Situation",
+          "name": "面對挑戰",
+          "usage_count": 2
+        }
+      ],
+      "meme_count": 11,
+      "meme_ids": [
+        "M084",
+        "M097",
+        "M101",
+        "M111",
+        "M136",
+        "M145",
+        "M151",
+        "M152",
+        "M153",
+        "M154",
+        "M174"
+      ],
+      "top_situations": [
+        {
+          "id": "S024",
+          "type": "Situation",
+          "name": "得到幫助或好處",
+          "usage_count": 4
+        },
+        {
+          "id": "S045",
+          "type": "Situation",
+          "name": "好事即將到來",
+          "usage_count": 3
+        },
+        {
+          "id": "S058",
+          "type": "Situation",
+          "name": "面對挑戰",
+          "usage_count": 2
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I004",
+          "type": "Intent",
+          "name": "感謝",
+          "usage_count": 4
+        },
+        {
+          "id": "I017",
+          "type": "Intent",
+          "name": "表明想要",
+          "usage_count": 3
+        },
+        {
+          "id": "I022",
+          "type": "Intent",
+          "name": "表達興奮",
+          "usage_count": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "node_count": 31,
+      "member_ids": [
+        "E001",
+        "E021",
+        "I001",
+        "M007",
+        "M032",
+        "M105",
+        "M112",
+        "M117",
+        "M121",
+        "M127",
+        "M137",
+        "M162",
+        "M169",
+        "S011",
+        "S013",
+        "S015",
+        "S018",
+        "S028",
+        "S031",
+        "U007_1",
+        "U032_1",
+        "U105_1",
+        "U112_1",
+        "U112_2",
+        "U117_1",
+        "U121_1",
+        "U127_1",
+        "U137_1",
+        "U137_2",
+        "U162_1",
+        "U169_1"
+      ],
+      "concepts": [
+        {
+          "id": "E001",
+          "type": "Emotion",
+          "name": "無奈",
+          "usage_count": 17
+        },
+        {
+          "id": "E021",
+          "type": "Emotion",
+          "name": "尷尬",
+          "usage_count": 1
+        },
+        {
+          "id": "I001",
+          "type": "Intent",
+          "name": "自嘲",
+          "usage_count": 22
+        },
+        {
+          "id": "S011",
+          "type": "Situation",
+          "name": "工作壓力",
+          "usage_count": 0
+        },
+        {
+          "id": "S013",
+          "type": "Situation",
+          "name": "工作量過大",
+          "usage_count": 2
+        },
+        {
+          "id": "S015",
+          "type": "Situation",
+          "name": "職場不公",
+          "usage_count": 3
+        },
+        {
+          "id": "S018",
+          "type": "Situation",
+          "name": "想放棄",
+          "usage_count": 3
+        },
+        {
+          "id": "S028",
+          "type": "Situation",
+          "name": "要去上學",
+          "usage_count": 1
+        },
+        {
+          "id": "S031",
+          "type": "Situation",
+          "name": "忍不住花錢",
+          "usage_count": 2
+        }
+      ],
+      "meme_count": 10,
+      "meme_ids": [
+        "M007",
+        "M032",
+        "M105",
+        "M112",
+        "M117",
+        "M121",
+        "M127",
+        "M137",
+        "M162",
+        "M169"
+      ],
+      "top_situations": [
+        {
+          "id": "S015",
+          "type": "Situation",
+          "name": "職場不公",
+          "usage_count": 3
+        },
+        {
+          "id": "S018",
+          "type": "Situation",
+          "name": "想放棄",
+          "usage_count": 3
+        },
+        {
+          "id": "S013",
+          "type": "Situation",
+          "name": "工作量過大",
+          "usage_count": 2
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I001",
+          "type": "Intent",
+          "name": "自嘲",
+          "usage_count": 22
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "node_count": 29,
+      "member_ids": [
+        "E019",
+        "I021",
+        "I023",
+        "M023",
+        "M061",
+        "M062",
+        "M078",
+        "M129",
+        "M130",
+        "M156",
+        "M175",
+        "M176",
+        "M177",
+        "S030",
+        "S032",
+        "S033",
+        "S034",
+        "S056",
+        "S057",
+        "U023_1",
+        "U061_2",
+        "U062_1",
+        "U078_1",
+        "U129_1",
+        "U130_1",
+        "U156_1",
+        "U175_1",
+        "U176_1",
+        "U177_1"
+      ],
+      "concepts": [
+        {
+          "id": "E019",
+          "type": "Emotion",
+          "name": "害怕",
+          "usage_count": 7
+        },
+        {
+          "id": "I021",
+          "type": "Intent",
+          "name": "表達害怕",
+          "usage_count": 3
+        },
+        {
+          "id": "I023",
+          "type": "Intent",
+          "name": "請求",
+          "usage_count": 1
+        },
+        {
+          "id": "S030",
+          "type": "Situation",
+          "name": "金錢問題",
+          "usage_count": 0
+        },
+        {
+          "id": "S032",
+          "type": "Situation",
+          "name": "花錢卻不值得",
+          "usage_count": 2
+        },
+        {
+          "id": "S033",
+          "type": "Situation",
+          "name": "手頭沒錢",
+          "usage_count": 1
+        },
+        {
+          "id": "S034",
+          "type": "Situation",
+          "name": "投資虧損",
+          "usage_count": 1
+        },
+        {
+          "id": "S056",
+          "type": "Situation",
+          "name": "3C 出狀況",
+          "usage_count": 2
+        },
+        {
+          "id": "S057",
+          "type": "Situation",
+          "name": "遇到可怕的事",
+          "usage_count": 3
+        }
+      ],
+      "meme_count": 10,
+      "meme_ids": [
+        "M023",
+        "M061",
+        "M062",
+        "M078",
+        "M129",
+        "M130",
+        "M156",
+        "M175",
+        "M176",
+        "M177"
+      ],
+      "top_situations": [
+        {
+          "id": "S057",
+          "type": "Situation",
+          "name": "遇到可怕的事",
+          "usage_count": 3
+        },
+        {
+          "id": "S032",
+          "type": "Situation",
+          "name": "花錢卻不值得",
+          "usage_count": 2
+        },
+        {
+          "id": "S056",
+          "type": "Situation",
+          "name": "3C 出狀況",
+          "usage_count": 2
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I021",
+          "type": "Intent",
+          "name": "表達害怕",
+          "usage_count": 3
+        },
+        {
+          "id": "I023",
+          "type": "Intent",
+          "name": "請求",
+          "usage_count": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "node_count": 26,
+      "member_ids": [
+        "E006",
+        "I002",
+        "I003",
+        "M103",
+        "M141",
+        "M143",
+        "M144",
+        "M163",
+        "M164",
+        "M165",
+        "M166",
+        "M167",
+        "S001",
+        "S017",
+        "S019",
+        "U103_1",
+        "U103_2",
+        "U141_1",
+        "U143_1",
+        "U143_2",
+        "U144_1",
+        "U163_1",
+        "U164_1",
+        "U165_1",
+        "U166_1",
+        "U167_1"
+      ],
+      "concepts": [
+        {
+          "id": "E006",
+          "type": "Emotion",
+          "name": "同情",
+          "usage_count": 10
+        },
+        {
+          "id": "I002",
+          "type": "Intent",
+          "name": "安慰",
+          "usage_count": 7
+        },
+        {
+          "id": "I003",
+          "type": "Intent",
+          "name": "鼓勵",
+          "usage_count": 6
+        },
+        {
+          "id": "S001",
+          "type": "Situation",
+          "name": "遭遇挫折",
+          "usage_count": 4
+        },
+        {
+          "id": "S017",
+          "type": "Situation",
+          "name": "辛苦忙碌",
+          "usage_count": 3
+        },
+        {
+          "id": "S019",
+          "type": "Situation",
+          "name": "面臨選擇",
+          "usage_count": 3
+        }
+      ],
+      "meme_count": 9,
+      "meme_ids": [
+        "M103",
+        "M141",
+        "M143",
+        "M144",
+        "M163",
+        "M164",
+        "M165",
+        "M166",
+        "M167"
+      ],
+      "top_situations": [
+        {
+          "id": "S001",
+          "type": "Situation",
+          "name": "遭遇挫折",
+          "usage_count": 4
+        },
+        {
+          "id": "S017",
+          "type": "Situation",
+          "name": "辛苦忙碌",
+          "usage_count": 3
+        },
+        {
+          "id": "S019",
+          "type": "Situation",
+          "name": "面臨選擇",
+          "usage_count": 3
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I002",
+          "type": "Intent",
+          "name": "安慰",
+          "usage_count": 7
+        },
+        {
+          "id": "I003",
+          "type": "Intent",
+          "name": "鼓勵",
+          "usage_count": 6
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "node_count": 26,
+      "member_ids": [
+        "E014",
+        "E018",
+        "I005",
+        "I006",
+        "M053",
+        "M120",
+        "M123",
+        "M125",
+        "M158",
+        "M159",
+        "M171",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "U053_1",
+        "U120_1",
+        "U123_1",
+        "U123_2",
+        "U125_1",
+        "U125_2",
+        "U158_1",
+        "U159_1",
+        "U171_1"
+      ],
+      "concepts": [
+        {
+          "id": "E014",
+          "type": "Emotion",
+          "name": "懊惱",
+          "usage_count": 6
+        },
+        {
+          "id": "E018",
+          "type": "Emotion",
+          "name": "幸災樂禍",
+          "usage_count": 2
+        },
+        {
+          "id": "I005",
+          "type": "Intent",
+          "name": "道歉",
+          "usage_count": 5
+        },
+        {
+          "id": "I006",
+          "type": "Intent",
+          "name": "辯解",
+          "usage_count": 1
+        },
+        {
+          "id": "S002",
+          "type": "Situation",
+          "name": "表現不佳",
+          "usage_count": 2
+        },
+        {
+          "id": "S003",
+          "type": "Situation",
+          "name": "學業表現不佳",
+          "usage_count": 1
+        },
+        {
+          "id": "S004",
+          "type": "Situation",
+          "name": "考試表現不佳",
+          "usage_count": 3
+        },
+        {
+          "id": "S005",
+          "type": "Situation",
+          "name": "工作表現不佳",
+          "usage_count": 0
+        },
+        {
+          "id": "S006",
+          "type": "Situation",
+          "name": "遊戲表現不佳",
+          "usage_count": 1
+        },
+        {
+          "id": "S007",
+          "type": "Situation",
+          "name": "犯錯",
+          "usage_count": 5
+        }
+      ],
+      "meme_count": 7,
+      "meme_ids": [
+        "M053",
+        "M120",
+        "M123",
+        "M125",
+        "M158",
+        "M159",
+        "M171"
+      ],
+      "top_situations": [
+        {
+          "id": "S007",
+          "type": "Situation",
+          "name": "犯錯",
+          "usage_count": 5
+        },
+        {
+          "id": "S004",
+          "type": "Situation",
+          "name": "考試表現不佳",
+          "usage_count": 3
+        },
+        {
+          "id": "S002",
+          "type": "Situation",
+          "name": "表現不佳",
+          "usage_count": 2
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I005",
+          "type": "Intent",
+          "name": "道歉",
+          "usage_count": 5
+        },
+        {
+          "id": "I006",
+          "type": "Intent",
+          "name": "辯解",
+          "usage_count": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "node_count": 26,
+      "member_ids": [
+        "E017",
+        "I007",
+        "I020",
+        "M016",
+        "M089",
+        "M100",
+        "M102",
+        "M114",
+        "M116",
+        "M119",
+        "M122",
+        "M157",
+        "S014",
+        "S020",
+        "S027",
+        "S035",
+        "U016_1",
+        "U089_1",
+        "U100_1",
+        "U102_1",
+        "U114_1",
+        "U116_1",
+        "U119_1",
+        "U119_2",
+        "U122_1",
+        "U157_1"
+      ],
+      "concepts": [
+        {
+          "id": "E017",
+          "type": "Emotion",
+          "name": "淡定",
+          "usage_count": 6
+        },
+        {
+          "id": "I007",
+          "type": "Intent",
+          "name": "拒絕",
+          "usage_count": 9
+        },
+        {
+          "id": "I020",
+          "type": "Intent",
+          "name": "結束話題",
+          "usage_count": 2
+        },
+        {
+          "id": "S014",
+          "type": "Situation",
+          "name": "被要求加班",
+          "usage_count": 1
+        },
+        {
+          "id": "S020",
+          "type": "Situation",
+          "name": "收到不想要的提議",
+          "usage_count": 6
+        },
+        {
+          "id": "S027",
+          "type": "Situation",
+          "name": "被要求或邀約",
+          "usage_count": 2
+        },
+        {
+          "id": "S035",
+          "type": "Situation",
+          "name": "說完想說的話",
+          "usage_count": 1
+        }
+      ],
+      "meme_count": 9,
+      "meme_ids": [
+        "M016",
+        "M089",
+        "M100",
+        "M102",
+        "M114",
+        "M116",
+        "M119",
+        "M122",
+        "M157"
+      ],
+      "top_situations": [
+        {
+          "id": "S020",
+          "type": "Situation",
+          "name": "收到不想要的提議",
+          "usage_count": 6
+        },
+        {
+          "id": "S027",
+          "type": "Situation",
+          "name": "被要求或邀約",
+          "usage_count": 2
+        },
+        {
+          "id": "S014",
+          "type": "Situation",
+          "name": "被要求加班",
+          "usage_count": 1
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I007",
+          "type": "Intent",
+          "name": "拒絕",
+          "usage_count": 9
+        },
+        {
+          "id": "I020",
+          "type": "Intent",
+          "name": "結束話題",
+          "usage_count": 2
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "node_count": 21,
+      "member_ids": [
+        "E011",
+        "I014",
+        "I019",
+        "M092",
+        "M113",
+        "M115",
+        "M138",
+        "M142",
+        "M146",
+        "M149",
+        "S009",
+        "S010",
+        "S053",
+        "U092_1",
+        "U113_1",
+        "U115_1",
+        "U138_1",
+        "U142_1",
+        "U146_1",
+        "U149_1",
+        "U149_2"
+      ],
+      "concepts": [
+        {
+          "id": "E011",
+          "type": "Emotion",
+          "name": "得意",
+          "usage_count": 3
+        },
+        {
+          "id": "I014",
+          "type": "Intent",
+          "name": "炫耀",
+          "usage_count": 1
+        },
+        {
+          "id": "I019",
+          "type": "Intent",
+          "name": "稱讚",
+          "usage_count": 4
+        },
+        {
+          "id": "S009",
+          "type": "Situation",
+          "name": "表現良好",
+          "usage_count": 4
+        },
+        {
+          "id": "S010",
+          "type": "Situation",
+          "name": "考試表現良好",
+          "usage_count": 1
+        },
+        {
+          "id": "S053",
+          "type": "Situation",
+          "name": "看到可愛的東西",
+          "usage_count": 1
+        }
+      ],
+      "meme_count": 7,
+      "meme_ids": [
+        "M092",
+        "M113",
+        "M115",
+        "M138",
+        "M142",
+        "M146",
+        "M149"
+      ],
+      "top_situations": [
+        {
+          "id": "S009",
+          "type": "Situation",
+          "name": "表現良好",
+          "usage_count": 4
+        },
+        {
+          "id": "S010",
+          "type": "Situation",
+          "name": "考試表現良好",
+          "usage_count": 1
+        },
+        {
+          "id": "S053",
+          "type": "Situation",
+          "name": "看到可愛的東西",
+          "usage_count": 1
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I019",
+          "type": "Intent",
+          "name": "稱讚",
+          "usage_count": 4
+        },
+        {
+          "id": "I014",
+          "type": "Intent",
+          "name": "炫耀",
+          "usage_count": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "node_count": 21,
+      "member_ids": [
+        "E022",
+        "I018",
+        "M029",
+        "M065",
+        "M077",
+        "M107",
+        "M110",
+        "M124",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "U029_1",
+        "U065_1",
+        "U077_1",
+        "U077_2",
+        "U107_1",
+        "U110_1",
+        "U124_1"
+      ],
+      "concepts": [
+        {
+          "id": "E022",
+          "type": "Emotion",
+          "name": "羨慕",
+          "usage_count": 1
+        },
+        {
+          "id": "I018",
+          "type": "Intent",
+          "name": "祝賀",
+          "usage_count": 1
+        },
+        {
+          "id": "S036",
+          "type": "Situation",
+          "name": "感情與曖昧",
+          "usage_count": 2
+        },
+        {
+          "id": "S037",
+          "type": "Situation",
+          "name": "感情不順",
+          "usage_count": 0
+        },
+        {
+          "id": "S038",
+          "type": "Situation",
+          "name": "剛分手",
+          "usage_count": 2
+        },
+        {
+          "id": "S039",
+          "type": "Situation",
+          "name": "和對方鬧不愉快",
+          "usage_count": 3
+        },
+        {
+          "id": "S040",
+          "type": "Situation",
+          "name": "朋友脫單",
+          "usage_count": 1
+        },
+        {
+          "id": "S041",
+          "type": "Situation",
+          "name": "被亂認老婆",
+          "usage_count": 2
+        }
+      ],
+      "meme_count": 6,
+      "meme_ids": [
+        "M029",
+        "M065",
+        "M077",
+        "M107",
+        "M110",
+        "M124"
+      ],
+      "top_situations": [
+        {
+          "id": "S039",
+          "type": "Situation",
+          "name": "和對方鬧不愉快",
+          "usage_count": 3
+        },
+        {
+          "id": "S036",
+          "type": "Situation",
+          "name": "感情與曖昧",
+          "usage_count": 2
+        },
+        {
+          "id": "S038",
+          "type": "Situation",
+          "name": "剛分手",
+          "usage_count": 2
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I018",
+          "type": "Intent",
+          "name": "祝賀",
+          "usage_count": 1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "node_count": 15,
+      "member_ids": [
+        "I013",
+        "M006",
+        "M052",
+        "M099",
+        "M108",
+        "M133",
+        "S021",
+        "S022",
+        "S048",
+        "S049",
+        "U006_1",
+        "U052_1",
+        "U099_1",
+        "U108_1",
+        "U133_1"
+      ],
+      "concepts": [
+        {
+          "id": "I013",
+          "type": "Intent",
+          "name": "回嗆",
+          "usage_count": 4
+        },
+        {
+          "id": "S021",
+          "type": "Situation",
+          "name": "起爭執",
+          "usage_count": 0
+        },
+        {
+          "id": "S022",
+          "type": "Situation",
+          "name": "被大聲指責",
+          "usage_count": 1
+        },
+        {
+          "id": "S048",
+          "type": "Situation",
+          "name": "被挑釁或調侃",
+          "usage_count": 3
+        },
+        {
+          "id": "S049",
+          "type": "Situation",
+          "name": "頂撞長輩",
+          "usage_count": 1
+        }
+      ],
+      "meme_count": 5,
+      "meme_ids": [
+        "M006",
+        "M052",
+        "M099",
+        "M108",
+        "M133"
+      ],
+      "top_situations": [
+        {
+          "id": "S048",
+          "type": "Situation",
+          "name": "被挑釁或調侃",
+          "usage_count": 3
+        },
+        {
+          "id": "S022",
+          "type": "Situation",
+          "name": "被大聲指責",
+          "usage_count": 1
+        },
+        {
+          "id": "S049",
+          "type": "Situation",
+          "name": "頂撞長輩",
+          "usage_count": 1
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I013",
+          "type": "Intent",
+          "name": "回嗆",
+          "usage_count": 4
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "node_count": 6,
+      "member_ids": [
+        "I025",
+        "M139",
+        "M168",
+        "S054",
+        "U139_1",
+        "U168_1"
+      ],
+      "concepts": [
+        {
+          "id": "I025",
+          "type": "Intent",
+          "name": "贊同",
+          "usage_count": 2
+        },
+        {
+          "id": "S054",
+          "type": "Situation",
+          "name": "聽到認同的想法",
+          "usage_count": 2
+        }
+      ],
+      "meme_count": 2,
+      "meme_ids": [
+        "M139",
+        "M168"
+      ],
+      "top_situations": [
+        {
+          "id": "S054",
+          "type": "Situation",
+          "name": "聽到認同的想法",
+          "usage_count": 2
+        }
+      ],
+      "top_intents": [
+        {
+          "id": "I025",
+          "type": "Intent",
+          "name": "贊同",
+          "usage_count": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "meme_id": "M006",
+ "prompt_version": "map_v1",
+ "usages": [
+  {
+   "index": 1,
+   "situation_ids": [
+    "S022"
+   ],
+   "intent_ids": [
+    "I013"
+   ],
+   "emotion_ids": [
+    "E007"
+   ],
+   "unmapped": ""
+  }
+ ]
+}

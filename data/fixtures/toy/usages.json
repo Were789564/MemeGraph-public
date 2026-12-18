@@ -1,0 +1,11 @@
+[
+  {"id": "U001_1", "meme_id": "M001", "description": "拿自己的不佳表現開玩笑", "situation_ids": ["S001"], "intent_ids": ["I001"], "emotion_ids": ["E001"], "target": "self", "tone": "playful", "review_status": "approved"},
+  {"id": "U001_2", "meme_id": "M001", "description": "以反諷方式回應別人的批評", "situation_ids": ["S004"], "intent_ids": ["I002"], "emotion_ids": ["E002"], "target": "self", "tone": "ironic", "review_status": "approved"},
+  {"id": "U002_1", "meme_id": "M002", "description": "一般自嘲", "intent_ids": ["I001"], "target": "self", "review_status": "approved"},
+  {"id": "U003_1", "meme_id": "M003", "description": "安慰考試失利的朋友", "situation_ids": ["S003"], "intent_ids": ["I003"], "target": "other", "review_status": "approved"},
+  {"id": "U004_1", "meme_id": "M004", "description": "考砸時安慰別人", "situation_ids": ["S003"], "intent_ids": ["I003"], "review_status": "approved"},
+  {"id": "U004_2", "meme_id": "M004", "description": "被批評時自嘲", "situation_ids": ["S004"], "intent_ids": ["I001"], "review_status": "approved"},
+  {"id": "U005_1", "meme_id": "M005", "description": "尚未審核", "situation_ids": ["S003"], "intent_ids": ["I001"], "review_status": "pending"},
+  {"id": "U006_1", "meme_id": "M006", "description": "工作搞砸", "situation_ids": ["S005"], "intent_ids": ["I001"], "review_status": "approved"},
+  {"id": "U007_1", "meme_id": "M007", "description": "泛用負面事件", "situation_ids": ["S006"], "review_status": "approved"}
+]

@@ -1,0 +1,2876 @@
+[
+  {
+    "id": "U005_1",
+    "meme_id": "M005",
+    "description": "看到對方做出莫名其妙的事時，用反問吐槽。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕的反問與男子張開雙手的反應。",
+    "raw_labels": {
+      "situation": "遇到離譜言行",
+      "intent": "吐槽",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U006_1",
+    "meme_id": "M006",
+    "description": "對方情緒激動或大聲指責自己時，反過來嗆對方",
+    "situation_ids": [
+      "S022"
+    ],
+    "intent_ids": [
+      "I013"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "標題「你在大聲什麼啦」與不悅表情",
+    "raw_labels": {
+      "situation": "被大聲指責",
+      "intent": "回嗆",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U007_1",
+    "meme_id": "M007",
+    "description": "聽到別人說出離譜的話時，反問他是不是在搞笑。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "other",
+    "tone": "反諷",
+    "evidence": "字幕把對方稱作「負責搞笑」；魚的半瞇眼與原始標籤「無奈」呼應。",
+    "raw_labels": {
+      "situation": "遇到離譜言行",
+      "intent": "吐槽",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U010_1",
+    "meme_id": "M010",
+    "description": "事情原本就不順，後續發展又變得莫名其妙時，吐槽整件事。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "event",
+    "tone": "乾嘲",
+    "evidence": "字幕直接交代從糟糕到難以理解的變化。",
+    "raw_labels": {
+      "situation": "糟糕情況變得難以理解",
+      "intent": "吐槽",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U012_1",
+    "meme_id": "M012",
+    "description": "對方的待人方式出乎意料且讓自己受傷時，向對方表達委屈。",
+    "situation_ids": [
+      "S039"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "other",
+    "tone": "委屈",
+    "evidence": "字幕明確指向「你這樣對待我」，女子表情低落。",
+    "raw_labels": {
+      "situation": "被意外地傷害或冒犯",
+      "intent": "抱怨",
+      "emotion": "難過"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U016_1",
+    "meme_id": "M016",
+    "description": "看到想評論的事但想了想決定不開口時，表示自己打算保留意見。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I020"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "兩格的張嘴與閉嘴對照，呼應字幕與標籤「欲言又止」。",
+    "raw_labels": {
+      "situation": "看到想評論的言行",
+      "intent": "表示保留意見",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U019_1",
+    "meme_id": "M019",
+    "description": "想找喜歡的人一起玩、碰上對方正忙時，用低頭小貓表達自己的失落。",
+    "situation_ids": [
+      "S036"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "self",
+    "tone": "撒嬌",
+    "evidence": "字幕直接交代邀約落空的情境，低頭與兩桶愛心呈現失落和原本的期待。",
+    "raw_labels": {
+      "situation": "想找人玩但對方正忙",
+      "intent": "抱怨",
+      "emotion": "難過"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U022_1",
+    "meme_id": "M022",
+    "description": "事情做一半、自己已經沒力氣繼續時，自嘲今天先做到這裡。",
+    "situation_ids": [
+      "S016"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E015"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「沒電了」可比喻精力耗盡，「今天先這樣」與剃一半的造型呼應。",
+    "raw_labels": {
+      "situation": "身心疲憊",
+      "intent": "自嘲",
+      "emotion": "疲憊"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U023_1",
+    "meme_id": "M023",
+    "description": "看到盤面大跌時，用末日式口吻吐槽跌勢。",
+    "situation_ids": [
+      "S034"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E019"
+    ],
+    "target": "event",
+    "tone": "誇張",
+    "evidence": "「跌爛了」、「世界末日」、「全部清倉」及 metadata 的股票、投資標籤。",
+    "raw_labels": {
+      "situation": "股市大幅下跌",
+      "intent": "吐槽",
+      "emotion": "恐慌"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U028_1",
+    "meme_id": "M028",
+    "description": "滑手機看到好幾個人批評自己時，拿來訴苦。",
+    "situation_ids": [
+      "S050"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "self",
+    "tone": "自嘲",
+    "evidence": "「大家都在靠杯我」點明多人批評自己的處境，手機與哭臉呼應。",
+    "raw_labels": {
+      "situation": "遭多人批評",
+      "intent": "抱怨",
+      "emotion": "難過"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U029_1",
+    "meme_id": "M029",
+    "description": "分手後拿聽 DJ 版分手歌來自嘲。",
+    "situation_ids": [
+      "S038"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E017"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「我怎麼會 emo」搭配 DJ 版分手歌清單和咧嘴表情。",
+    "raw_labels": {
+      "situation": "剛分手",
+      "intent": "自嘲",
+      "emotion": "淡定"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U032_1",
+    "meme_id": "M032",
+    "description": "面對今天就要上學時，自嘲自己只要能晚一天就開心。",
+    "situation_ids": [
+      "S028"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "同一車廂兩側用景色和表情對比今天與明天。",
+    "raw_labels": {
+      "situation": "今天要去上學",
+      "intent": "自嘲",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U040_1",
+    "meme_id": "M040",
+    "description": "有人以朋友的名義講難以啟齒的事時，調侃他其實在說自己。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [],
+    "target": "other",
+    "tone": "調侃",
+    "evidence": "白袍人物直接問朋友是不是眼前的人，標籤有「無中生友」。",
+    "raw_labels": {
+      "situation": "對方以朋友名義敘述一件事",
+      "intent": "吐槽",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U041_1",
+    "meme_id": "M041",
+    "description": "對方對相似的事採兩套標準時，用這張卡吐槽。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "反諷",
+    "evidence": "卡面把「那能一樣嗎」與「開始雙標」並列。",
+    "raw_labels": {
+      "situation": "對方採用雙重標準",
+      "intent": "吐槽",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U047_1",
+    "meme_id": "M047",
+    "description": "看到改編把原本的內容改得離譜時，拿來吐槽改編方式。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "event",
+    "tone": "嚴正",
+    "evidence": "字幕把戲說與胡說、改編與亂編分別對比。",
+    "raw_labels": {
+      "situation": "作品被大幅改編",
+      "intent": "吐槽",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U048_1",
+    "meme_id": "M048",
+    "description": "收到離譜請求時，用誇張反應表達傻眼。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "other",
+    "tone": "誇張",
+    "evidence": "「這種要求」配合瞪眼與張嘴的表情。",
+    "raw_labels": {
+      "situation": "遇到離譜言行",
+      "intent": "表達驚訝",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U052_1",
+    "meme_id": "M052",
+    "description": "對方干涉自己的事或指手畫腳時，用這張圖回嗆。",
+    "situation_ids": [
+      "S048"
+    ],
+    "intent_ids": [
+      "I013"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "強硬",
+    "evidence": "命令句「管好你自己」與抱胸姿勢。",
+    "raw_labels": {
+      "situation": "對方插手自己的事",
+      "intent": "回嗆",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U053_1",
+    "meme_id": "M053",
+    "description": "朋友做了很遜或丟臉的事、表現失常時，誇張地調侃他",
+    "situation_ids": [
+      "S002"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E018"
+    ],
+    "target": "other",
+    "tone": "誇張",
+    "evidence": "字幕「Oh! My God! 你遜斃了！」與綜藝節目式誇張表情",
+    "raw_labels": {
+      "situation": "表現不佳",
+      "intent": "吐槽",
+      "emotion": "幸災樂禍"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U054_1",
+    "meme_id": "M054",
+    "description": "看到自己不信的消息時，戲謔地表示不相信。",
+    "situation_ids": [
+      "S047"
+    ],
+    "intent_ids": [
+      "I024"
+    ],
+    "emotion_ids": [],
+    "target": "event",
+    "tone": "戲謔",
+    "evidence": "主要字幕「假的！」與舉手表情。",
+    "raw_labels": {
+      "situation": "看到可疑消息",
+      "intent": "質疑真實性",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U057_1",
+    "meme_id": "M057",
+    "description": "對方話裡出現不尋常的細節時，用這張圖示意自己有察覺。",
+    "situation_ids": [
+      "S047"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "疑問語尾「ん？」和「察覺」文字，配上皺眉。",
+    "raw_labels": {
+      "situation": "察覺言行有可疑細節",
+      "intent": "表達驚訝",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U058_1",
+    "meme_id": "M058",
+    "description": "在電腦上看到出乎意料的內容時，用睜眼的狗表示傻眼。",
+    "situation_ids": [
+      "S043"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "event",
+    "tone": "戲謔",
+    "evidence": "電腦畫面前的睜大眼睛與張口，搭配驚訝標籤。",
+    "raw_labels": {
+      "situation": "在螢幕上看到意外內容",
+      "intent": "表達驚訝",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U061_1",
+    "meme_id": "M061",
+    "description": "期待已久的大消息、大活動或發表快要揭曉時，興奮地預告「大的要來了」",
+    "situation_ids": [
+      "S045"
+    ],
+    "intent_ids": [
+      "I022"
+    ],
+    "emotion_ids": [
+      "E020"
+    ],
+    "target": "event",
+    "tone": "誇張",
+    "evidence": "字幕「大的要來了 大的！」與哆啦A夢張大嘴的表情",
+    "raw_labels": {
+      "situation": "期待的事即將發生",
+      "intent": "預告大事",
+      "emotion": "期待"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U061_2",
+    "meme_id": "M061",
+    "description": "察覺颱風、考試、截止日等壞事或麻煩即將來臨時，緊張地預告「大的要來了」",
+    "situation_ids": [
+      "S046"
+    ],
+    "intent_ids": [
+      "I021"
+    ],
+    "emotion_ids": [
+      "E019"
+    ],
+    "target": "event",
+    "tone": "誇張",
+    "evidence": "哆啦A夢驚恐張嘴的畫面也可讀成害怕將臨的事",
+    "raw_labels": {
+      "situation": "壞事即將來臨",
+      "intent": "預告大事",
+      "emotion": "緊張"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U062_1",
+    "meme_id": "M062",
+    "description": "看到讓人害怕的場面時，拿這張圖說自己怕。",
+    "situation_ids": [
+      "S057"
+    ],
+    "intent_ids": [
+      "I021"
+    ],
+    "emotion_ids": [
+      "E019"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "字幕只有「怕」，閉眼和緊繃表情加強反應。",
+    "raw_labels": {
+      "situation": "遇到令人害怕的場面",
+      "intent": "表達害怕",
+      "emotion": "害怕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U065_1",
+    "meme_id": "M065",
+    "description": "對方只做出友善互動，自己就忍不住猜對方有意思時，自嘲想太多。",
+    "situation_ids": [
+      "S036"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「對到眼、微笑、回我訊息」接上「她是喜歡我嗎」，形成反差。",
+    "raw_labels": {
+      "situation": "收到可能被誤讀的友善訊號",
+      "intent": "自嘲",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U070_1",
+    "meme_id": "M070",
+    "description": "被要求回到以前的狀態（如復合）時，戲劇化地拒絕",
+    "situation_ids": [
+      "S025"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "角落字幕「可是瑞凡...」與劇名",
+    "raw_labels": {
+      "situation": "被要求恢復過去的關係或狀態",
+      "intent": "拒絕",
+      "emotion": "感傷"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U070_2",
+    "meme_id": "M070",
+    "description": "自嘲自己已經變了、回不到從前（如放完假回不去上班狀態）",
+    "situation_ids": [
+      "S025"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「我回不去了」的經典台詞",
+    "raw_labels": {
+      "situation": "無法回到過去的狀態",
+      "intent": "自嘲",
+      "emotion": "感傷"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U071_1",
+    "meme_id": "M071",
+    "description": "聽到有人颱風天仍打算下水遊玩時，引用訪問畫面調侃這個主意。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "other",
+    "tone": "反諷",
+    "evidence": "新聞標題交代颱風逼近，字幕卻反問颱風不泛舟要做什麼。",
+    "raw_labels": {
+      "situation": "遇到離譜言行",
+      "intent": "吐槽",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U077_1",
+    "meme_id": "M077",
+    "description": "有人未經同意以「老婆」稱呼自己時，用這張圖幽默地回絕。",
+    "situation_ids": [
+      "S041"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "「這位先生」的客氣口吻與「我不是你老婆」的直接否認。",
+    "raw_labels": {
+      "situation": "被擅自稱為老婆",
+      "intent": "拒絕",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U077_2",
+    "meme_id": "M077",
+    "description": "看到別人把明星、角色或某人幻想成自己老婆時，替當事人吐槽「我不是你老婆」",
+    "situation_ids": [
+      "S041"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕「這位先生 我不是你老婆」與女生擺手撇清的姿勢",
+    "raw_labels": {
+      "situation": "看到別人幻想某人是自己老婆",
+      "intent": "吐槽",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U078_1",
+    "meme_id": "M078",
+    "description": "花了錢卻玩得很不順時，戲謔地表示想退錢退出。",
+    "situation_ids": [
+      "S032"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "event",
+    "tone": "誇張",
+    "evidence": "字幕直接說要還錢、不玩了，手勢與畫上的眼淚強化抗議。",
+    "raw_labels": {
+      "situation": "付費後體驗不佳",
+      "intent": "抱怨",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U081_1",
+    "meme_id": "M081",
+    "description": "看到人把明顯靠運氣的下注叫作投資時，用這張圖提醒對方。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [],
+    "target": "other",
+    "tone": "直白",
+    "evidence": "字幕直接對比「賭」與「投資」，畫面採財經節目風格。",
+    "raw_labels": {
+      "situation": "有人把下注當成投資",
+      "intent": "吐槽",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U084_1",
+    "meme_id": "M084",
+    "description": "有令自己興奮的偶像消息時，誇張表達開心。",
+    "situation_ids": [
+      "S045"
+    ],
+    "intent_ids": [
+      "I022"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "字幕重複喊「我好興奮呀」，新聞條標出「AKB48 粉絲」。",
+    "raw_labels": {
+      "situation": "收到令人興奮的偶像消息",
+      "intent": "表達興奮",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U089_1",
+    "meme_id": "M089",
+    "description": "被人問到秘訣或拜託教自己的絕招時，開玩笑表示要留一手、不肯教",
+    "situation_ids": [
+      "S027"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [
+      "E011"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕把「教真功夫」與「不敢啊！哈哈」連在一起。",
+    "raw_labels": {
+      "situation": "被要求或邀約",
+      "intent": "拒絕",
+      "emotion": "得意"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U092_1",
+    "meme_id": "M092",
+    "description": "揭曉朋友沒料到的發展時，故意反問他驚不驚喜。",
+    "situation_ids": [
+      "S043"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E011"
+    ],
+    "target": "event",
+    "tone": "調侃",
+    "evidence": "兩句反問配上帶笑舉杯，像在得意揭曉。",
+    "raw_labels": {
+      "situation": "揭曉出人意料的結果",
+      "intent": "吐槽",
+      "emotion": "得意"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U093_1",
+    "meme_id": "M093",
+    "description": "聽到對方給出離譜說法時，質疑他在瞎掰。",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I024"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "直白",
+    "evidence": "「不要瞎掰」直接指向對方的說法，皺眉與攤手加強質疑。",
+    "raw_labels": {
+      "situation": "遇到離譜言行",
+      "intent": "質疑真實性",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U094_1",
+    "meme_id": "M094",
+    "description": "看到別人說出或做出很離譜的事時，表示傻眼",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕「傻眼貓咪、是在哈囉」與假笑表情",
+    "raw_labels": {
+      "situation": "對方言行離譜",
+      "intent": "吐槽",
+      "emotion": "傻眼"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U094_2",
+    "meme_id": "M094",
+    "description": "對方說了莫名其妙、聽不懂的話時回應",
+    "situation_ids": [
+      "S023"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "「是在哈囉」表示聽不懂對方在說什麼",
+    "raw_labels": {
+      "situation": "對方說了莫名其妙的話",
+      "intent": "表達困惑",
+      "emotion": "無言"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U095_1",
+    "meme_id": "M095",
+    "description": "想到隔天就要回去上班時，抱怨休息時間一下子就過了。",
+    "situation_ids": [
+      "S012"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "上方的「什麼？？？」和下方的上班提醒，配合貓的張嘴表情。",
+    "raw_labels": {
+      "situation": "要去上班",
+      "intent": "抱怨",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U096_1",
+    "meme_id": "M096",
+    "description": "聽到對方說出聽不懂或莫名其妙的話時，用台語傻眼反問",
+    "situation_ids": [
+      "S055"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕「哩喜勒供三小」（台語：你是在說什麼）與貓咪張嘴傻眼",
+    "raw_labels": {
+      "situation": "遇到離譜言行",
+      "intent": "表達驚訝",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U097_1",
+    "meme_id": "M097",
+    "description": "餓了很久、嘴饞或很久沒吃好料時，終於看到肉或美食，誇張表達自己超想吃",
+    "situation_ids": [
+      "S052"
+    ],
+    "intent_ids": [
+      "I017"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "字幕「老天鵝阿 那是肉嗎！」與雞偶睜大眼、舉起雙手的興奮姿勢",
+    "raw_labels": {
+      "situation": "很餓時看到想吃的食物",
+      "intent": "表明想要",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U098_1",
+    "meme_id": "M098",
+    "description": "收到突如其來的消息時，誇張地表示被嚇到。",
+    "situation_ids": [
+      "S043"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "字幕直接描述受驚，配上兩隻布偶的張嘴反應。",
+    "raw_labels": {
+      "situation": "突然收到意外消息",
+      "intent": "表達驚訝",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U099_1",
+    "meme_id": "M099",
+    "description": "被朋友調侃時放話要互虧回去。",
+    "situation_ids": [
+      "S048"
+    ],
+    "intent_ids": [
+      "I013"
+    ],
+    "emotion_ids": [],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "怒眉與「互相傷害」的誇張措辭，搭配可愛布偶。",
+    "raw_labels": {
+      "situation": "被人調侃",
+      "intent": "回嗆",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U100_1",
+    "meme_id": "M100",
+    "description": "對方把不想接受的提議包裝得很浮誇時，用它開玩笑地拒絕。",
+    "situation_ids": [
+      "S020"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [
+      "E017"
+    ],
+    "target": "event",
+    "tone": "戲謔",
+    "evidence": "「加再多特效」也改不了「不可能」，和戒盒及閃光效果呼應。",
+    "raw_labels": {
+      "situation": "收到不想要的提議",
+      "intent": "拒絕",
+      "emotion": "淡定"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U101_1",
+    "meme_id": "M101",
+    "description": "面對兩個都想要的選項（如點餐）時，表示全都要",
+    "situation_ids": [
+      "S019"
+    ],
+    "intent_ids": [
+      "I017"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "字幕與兩個按鈕都按下",
+    "raw_labels": {
+      "situation": "難以做選擇",
+      "intent": "表達想要",
+      "emotion": "貪心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U102_1",
+    "meme_id": "M102",
+    "description": "被推銷或被塞不想要的東西、工作時拒絕",
+    "situation_ids": [
+      "S020"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕「這個我不要」與嫌棄的表情",
+    "raw_labels": {
+      "situation": "被推銷或被分派不想要的東西",
+      "intent": "拒絕",
+      "emotion": "嫌棄"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U103_1",
+    "meme_id": "M103",
+    "description": "朋友工作或讀書很累時，拍拍他表示慰勞",
+    "situation_ids": [
+      "S017"
+    ],
+    "intent_ids": [
+      "I002"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "溫和",
+    "evidence": "字幕「你辛苦了」與拍肩動作；原始標籤「安慰、拍拍、打氣」",
+    "raw_labels": {
+      "situation": "對方辛苦忙碌",
+      "intent": "安慰",
+      "emotion": "同情"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U103_2",
+    "meme_id": "M103",
+    "description": "朋友被罵或遇到挫折時，給他一點安慰",
+    "situation_ids": [
+      "S001"
+    ],
+    "intent_ids": [
+      "I002"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "溫和",
+    "evidence": "低頭的貓與拍肩動作",
+    "raw_labels": {
+      "situation": "對方遭遇挫折",
+      "intent": "安慰",
+      "emotion": "同情"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U105_1",
+    "meme_id": "M105",
+    "description": "被另一半或別人逼著吃不好吃的東西（例如女朋友煮的飯），只能哭著說「真香」，反諷自己被迫稱讚",
+    "situation_ids": [
+      "S020"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "反諷",
+    "evidence": "標題「今天女朋友煮飯給你吃」配上淚流滿面的「真香」",
+    "raw_labels": {
+      "situation": "被迫稱讚不喜歡的東西",
+      "intent": "自嘲",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U105_2",
+    "meme_id": "M105",
+    "description": "原本嘴上說不要或看不上，實際試了之後卻很喜歡，自嘲自己打臉改口",
+    "situation_ids": [],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「真香」是常見的改口梗",
+    "raw_labels": {
+      "situation": "原本拒絕的事後來覺得很好",
+      "intent": "自嘲",
+      "emotion": "開心"
+    },
+    "review_status": "rejected"
+  },
+  {
+    "id": "U106_1",
+    "meme_id": "M106",
+    "description": "遇到很麻煩的人或事時，表達心累",
+    "situation_ids": [
+      "S016"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E015"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "字幕「心好累」與癱軟的貓",
+    "raw_labels": {
+      "situation": "處理麻煩的人或事",
+      "intent": "抱怨",
+      "emotion": "疲憊"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U107_1",
+    "meme_id": "M107",
+    "description": "朋友脫單時，表面上比讚道賀，其實心裡羨慕又心酸",
+    "situation_ids": [
+      "S040"
+    ],
+    "intent_ids": [
+      "I018"
+    ],
+    "emotion_ids": [
+      "E022"
+    ],
+    "target": "other",
+    "tone": "反諷",
+    "evidence": "「恭喜」和拇指是道賀，淚眼讓語氣變得複雜。",
+    "raw_labels": {
+      "situation": "朋友開始交往",
+      "intent": "祝賀",
+      "emotion": "羨慕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U108_1",
+    "meme_id": "M108",
+    "description": "跟媽媽或長輩頂嘴之後，預感自己要被修理，自嘲地引用媽媽的經典回嗆「今天很嗆是吧」",
+    "situation_ids": [
+      "S049"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E019"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "字幕「當你生氣嗆媽媽時：今天很嗆是吧」",
+    "raw_labels": {
+      "situation": "頂撞長輩",
+      "intent": "自嘲",
+      "emotion": "緊張"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U108_2",
+    "meme_id": "M108",
+    "description": "吵架時對方語氣很衝，用反問把話頂回去。",
+    "situation_ids": [
+      "S021"
+    ],
+    "intent_ids": [
+      "I013"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "反諷",
+    "evidence": "「今天很嗆是吧」直接回應對方的口氣。",
+    "raw_labels": {
+      "situation": "起爭執",
+      "intent": "回嗆",
+      "emotion": "不滿"
+    },
+    "review_status": "rejected"
+  },
+  {
+    "id": "U109_1",
+    "meme_id": "M109",
+    "description": "碰到讓自己惱火的事時，發這張圖抱怨。",
+    "situation_ids": [
+      "S051"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "event",
+    "tone": "誇張",
+    "evidence": "字幕直接寫「不爽」，配上露牙的表情。",
+    "raw_labels": {
+      "situation": "遇到惹人生氣的事",
+      "intent": "抱怨",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U110_1",
+    "meme_id": "M110",
+    "description": "被親近的人突然發脾氣又不知道原因時，自嘲一頭霧水。",
+    "situation_ids": [
+      "S039"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "上下兩句把對方生氣與自己不知所措並列，貓臉強化慌張。",
+    "raw_labels": {
+      "situation": "對方突然對自己生氣",
+      "intent": "自嘲",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U111_1",
+    "meme_id": "M111",
+    "description": "想要對方抱一下時，用貓咪替自己開口。",
+    "situation_ids": [],
+    "intent_ids": [
+      "I017"
+    ],
+    "emotion_ids": [],
+    "target": "self",
+    "tone": "撒嬌",
+    "evidence": "疊字「抱抱」與抬頭張嘴的貓。",
+    "raw_labels": {
+      "situation": "想得到親近或安撫",
+      "intent": "表明想要",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U112_1",
+    "meme_id": "M112",
+    "description": "因為自己疏忽而吃虧時，故作輕鬆地自嘲",
+    "situation_ids": [
+      "S007"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E014"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "字幕「我大意了，沒有閃」與瘀青笑臉",
+    "raw_labels": {
+      "situation": "疏忽犯錯",
+      "intent": "自嘲",
+      "emotion": "懊惱"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U112_2",
+    "meme_id": "M112",
+    "description": "沒及時脫身，被主管或別人趁機塞了額外工作",
+    "situation_ids": [
+      "S013"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "前提句：主管順手交代打掃辦公室",
+    "raw_labels": {
+      "situation": "被塞額外工作",
+      "intent": "自嘲",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U113_1",
+    "meme_id": "M113",
+    "description": "對方事情做得好時，用它給個讚。",
+    "situation_ids": [
+      "S009"
+    ],
+    "intent_ids": [
+      "I019"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "可愛",
+    "evidence": "重疊的「讚讚」給出明確肯定。",
+    "raw_labels": {
+      "situation": "表現良好",
+      "intent": "稱讚",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U114_1",
+    "meme_id": "M114",
+    "description": "傳完一段近況或說明後，用它宣布自己講完了。",
+    "situation_ids": [
+      "S035"
+    ],
+    "intent_ids": [
+      "I020"
+    ],
+    "emotion_ids": [
+      "E017"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「報告到此結束／謝謝大家」是明確的結語。",
+    "raw_labels": {
+      "situation": "剛分享完一段內容",
+      "intent": "結束發言",
+      "emotion": "淡定"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U115_1",
+    "meme_id": "M115",
+    "description": "看到朋友傳來可愛的照片時，用它表示被萌到。",
+    "situation_ids": [
+      "S053"
+    ],
+    "intent_ids": [
+      "I019"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "event",
+    "tone": "俏皮",
+    "evidence": "「怎麼辣麼可愛」直接給出評價，配上被捧臉的貓。",
+    "raw_labels": {
+      "situation": "看到可愛的東西",
+      "intent": "稱讚",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U116_1",
+    "meme_id": "M116",
+    "description": "對方提出不想立刻接受的提議時，請對方先停一下。",
+    "situation_ids": [
+      "S020"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [],
+    "target": "event",
+    "tone": "懇求",
+    "evidence": "「拜託先不要」及前爪伸出的阻擋姿勢。",
+    "raw_labels": {
+      "situation": "收到不想要的提議",
+      "intent": "拒絕",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U117_1",
+    "meme_id": "M117",
+    "description": "快畢業了，不想工作也不想念研究所，只想耍廢，開玩笑說乾脆找人包養",
+    "situation_ids": [
+      "S018"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "字幕「大學快畢業了不想工作也不想念研究所 要不要找人家包養算了」與趴在桌上的橘貓",
+    "raw_labels": {
+      "situation": "快畢業對未來迷惘",
+      "intent": "自嘲",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U118_1",
+    "meme_id": "M118",
+    "description": "被老闆一直加工作或改需求時，委屈地抱怨",
+    "situation_ids": [
+      "S013"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕「老闆不要再玩我了」",
+    "raw_labels": {
+      "situation": "被老闆刁難或加派工作",
+      "intent": "抱怨",
+      "emotion": "委屈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U118_2",
+    "meme_id": "M118",
+    "description": "發現工作內容和當初說好的不一樣時，抱怨被騙",
+    "situation_ids": [
+      "S015"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "event",
+    "tone": "戲謔",
+    "evidence": "小字「說好的工作簡單 天天領錢」",
+    "raw_labels": {
+      "situation": "工作與預期不符",
+      "intent": "抱怨",
+      "emotion": "失望"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U119_1",
+    "meme_id": "M119",
+    "description": "被同事或主管問要不要加班時，用超然的態度婉拒",
+    "situation_ids": [
+      "S014"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [
+      "E017"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "前提句與合十的和尚",
+    "raw_labels": {
+      "situation": "被要求加班",
+      "intent": "拒絕",
+      "emotion": "淡定"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U119_2",
+    "meme_id": "M119",
+    "description": "被邀約參加不想去的活動或購物時婉拒",
+    "situation_ids": [
+      "S020"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [
+      "E017"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「沒有那種世俗的欲望」可套用到各種邀約",
+    "raw_labels": {
+      "situation": "收到不想參加的邀約",
+      "intent": "拒絕",
+      "emotion": "淡定"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U120_1",
+    "meme_id": "M120",
+    "description": "和對方鬧不愉快後等不到回應，用它示弱道歉。",
+    "situation_ids": [
+      "S039"
+    ],
+    "intent_ids": [
+      "I005"
+    ],
+    "emotion_ids": [
+      "E014"
+    ],
+    "target": "self",
+    "tone": "懇求",
+    "evidence": "「不要不回我」連著「對不起」，小貓仰望加強懇求。",
+    "raw_labels": {
+      "situation": "鬧不愉快後對方沒回訊息",
+      "intent": "道歉",
+      "emotion": "懊惱"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U121_1",
+    "meme_id": "M121",
+    "description": "睡前猶豫要不要吃消夜時，自嘲自己為小事想很久。",
+    "situation_ids": [
+      "S019"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「到底要不要」和托腮姿勢強調拿不定主意。",
+    "raw_labels": {
+      "situation": "面臨選擇",
+      "intent": "自嘲",
+      "emotion": "猶豫"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U122_1",
+    "meme_id": "M122",
+    "description": "朋友揪要花錢的活動，預算不夠時幽默婉拒。",
+    "situation_ids": [
+      "S027"
+    ],
+    "intent_ids": [
+      "I007"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "兔子的「不行」和底下沒錢的說明合起來交代拒絕原因。",
+    "raw_labels": {
+      "situation": "被要求或邀約",
+      "intent": "拒絕",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U123_1",
+    "meme_id": "M123",
+    "description": "努力準備考試，成績還是很差時拿自己開玩笑",
+    "situation_ids": [
+      "S004"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "反諷",
+    "evidence": "字幕「讀了書成績還是一樣爛」與燦笑比讚的反差",
+    "raw_labels": {
+      "situation": "努力讀書後考試成績仍然很差",
+      "intent": "自嘲",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U123_2",
+    "meme_id": "M123",
+    "description": "朋友抱怨讀了書還是考不好時，用這張圖調侃他",
+    "situation_ids": [
+      "S004"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E018"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "原始標籤「快貼給讀書成績還是一樣爛的朋友吧」",
+    "raw_labels": {
+      "situation": "朋友考試成績不理想",
+      "intent": "調侃",
+      "emotion": "幸災樂禍"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U124_1",
+    "meme_id": "M124",
+    "description": "遭遇挫折時，用這張圖自嘲自己硬撐。",
+    "situation_ids": [
+      "S038"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "self",
+    "tone": "反諷",
+    "evidence": "「故作堅強」直接點出表情與「我很好」的落差。",
+    "raw_labels": {
+      "situation": "剛分手",
+      "intent": "自嘲",
+      "emotion": "難過"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U125_1",
+    "meme_id": "M125",
+    "description": "不小心弄壞東西或做錯事時，慌張地表示不是故意的",
+    "situation_ids": [
+      "S007"
+    ],
+    "intent_ids": [
+      "I006"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "self",
+    "tone": "可愛",
+    "evidence": "字幕「我不是故意的」與驚慌表情",
+    "raw_labels": {
+      "situation": "不小心犯錯",
+      "intent": "辯解",
+      "emotion": "驚慌"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U125_2",
+    "meme_id": "M125",
+    "description": "玩遊戲失誤害到隊友時，向隊友道歉",
+    "situation_ids": [
+      "S006"
+    ],
+    "intent_ids": [
+      "I005"
+    ],
+    "emotion_ids": [
+      "E014"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "原始標籤「遊戲、第五人格、我就爛」",
+    "raw_labels": {
+      "situation": "遊戲中失誤",
+      "intent": "道歉",
+      "emotion": "心虛"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U126_1",
+    "meme_id": "M126",
+    "description": "準備考試或寫作業時，明明看懂了卻寫不出答案，向別人訴苦",
+    "situation_ids": [
+      "S003"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "字幕與哭泣的貓；原始標籤提到國考",
+    "raw_labels": {
+      "situation": "考試或作業寫不出來",
+      "intent": "訴苦",
+      "emotion": "崩潰"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U126_2",
+    "meme_id": "M126",
+    "description": "知道該怎麼做卻怎麼樣都做不好時，自嘲自己能力不足",
+    "situation_ids": [
+      "S002"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「道理我都懂」句型可延伸到讀書以外",
+    "raw_labels": {
+      "situation": "知道方法卻做不到",
+      "intent": "自嘲",
+      "emotion": "沮喪"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U127_1",
+    "meme_id": "M127",
+    "description": "想買東西犒賞自己又有點心疼錢時，拿它自嘲。",
+    "situation_ids": [
+      "S031"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "把錢叫作「錢錢」並向它道歉，呈現花錢與取樂的拉扯。",
+    "raw_labels": {
+      "situation": "想花錢犒賞自己",
+      "intent": "自嘲",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U129_1",
+    "meme_id": "M129",
+    "description": "手頭緊時，用站立小貓半開玩笑地向熟人開口要錢。",
+    "situation_ids": [
+      "S033"
+    ],
+    "intent_ids": [
+      "I023"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "懇求",
+    "evidence": "字幕直接說「請給我錢」，大眼小貓增添撒嬌感。",
+    "raw_labels": {
+      "situation": "手頭沒錢",
+      "intent": "請求幫助",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U130_1",
+    "meme_id": "M130",
+    "description": "手機或其他設備突然異常、擔心是不是要壞了時，誇張地表示被嚇到。",
+    "situation_ids": [
+      "S056"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E019"
+    ],
+    "target": "event",
+    "tone": "誇張",
+    "evidence": "「黑頻了兩次」和「不要嚇我」交代受驚原因。",
+    "raw_labels": {
+      "situation": "設備突然出現異常",
+      "intent": "表達驚訝",
+      "emotion": "擔心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U131_1",
+    "meme_id": "M131",
+    "description": "上課被老師突然點名回答，腦袋一片空白時自嘲",
+    "situation_ids": [
+      "S008"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "字幕與呆滯的表情、麥克風",
+    "raw_labels": {
+      "situation": "上課被點名回答問題",
+      "intent": "自嘲",
+      "emotion": "茫然"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U131_2",
+    "meme_id": "M131",
+    "description": "開會或聊天時被突然問到答不出來的問題，表示自己愣住了",
+    "situation_ids": [
+      "S008"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "原始標籤「抽問、愣住、呃」",
+    "raw_labels": {
+      "situation": "突然被問到答不出來的問題",
+      "intent": "表達錯愕",
+      "emotion": "茫然"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U132_1",
+    "meme_id": "M132",
+    "description": "休假結束、想到要上班時，用它抱怨週一來得太快。",
+    "situation_ids": [
+      "S012"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "拉長的「蛤」和張嘴配上星期一，像是在抗議週末結束。",
+    "raw_labels": {
+      "situation": "要去上班",
+      "intent": "抱怨",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U133_1",
+    "meme_id": "M133",
+    "description": "對方一直靠北、抱怨或挑釁時，用誇張的假威脅叫他適可而止",
+    "situation_ids": [
+      "S048"
+    ],
+    "intent_ids": [
+      "I013"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "誇張",
+    "evidence": "字幕「你再靠北一次 你試試看」與貓躺在刀架上的畫面",
+    "raw_labels": {
+      "situation": "對方一直抱怨或挑釁",
+      "intent": "回嗆",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U134_1",
+    "meme_id": "M134",
+    "description": "聊到原以為有伴的人其實單身時，用它表達意外。",
+    "situation_ids": [
+      "S043"
+    ],
+    "intent_ids": [
+      "I015"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "other",
+    "tone": "誇張",
+    "evidence": "「竟然沒有男朋友」點出意外來源，配合狗的誇張表情。",
+    "raw_labels": {
+      "situation": "得知某人其實單身",
+      "intent": "表達驚訝",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U135_1",
+    "meme_id": "M135",
+    "description": "努力一段時間後覺得撐不下去時，拿它抱怨自己沒力了。",
+    "situation_ids": [
+      "S018"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E015"
+    ],
+    "target": "self",
+    "tone": "無力",
+    "evidence": "「不想努力了」與靠牆癱坐的姿勢呼應。",
+    "raw_labels": {
+      "situation": "想放棄",
+      "intent": "抱怨",
+      "emotion": "疲憊"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U136_1",
+    "meme_id": "M136",
+    "description": "朋友要去面對考試、比賽等挑戰時，用反諷的方式互虧式加油",
+    "situation_ids": [
+      "S058"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "反諷",
+    "evidence": "字幕「加油！你是最爛的！」與兩隻雞偶",
+    "raw_labels": {
+      "situation": "遇到需要努力的挑戰",
+      "intent": "吐槽",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U137_1",
+    "meme_id": "M137",
+    "description": "加班或拚命工作卻沒有回報時，自嘲自己是在幫老闆圓夢",
+    "situation_ids": [
+      "S015"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "反諷",
+    "evidence": "字幕與握拳勵志畫面的反差；原始標籤「打工人」",
+    "raw_labels": {
+      "situation": "辛苦工作卻沒有回報",
+      "intent": "自嘲",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U137_2",
+    "meme_id": "M137",
+    "description": "吐槽職場上只有老闆受益的不公平",
+    "situation_ids": [
+      "S015"
+    ],
+    "intent_ids": [
+      "I011"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "other",
+    "tone": "反諷",
+    "evidence": "字幕把受益者換成老闆",
+    "raw_labels": {
+      "situation": "職場剝削",
+      "intent": "吐槽",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U138_1",
+    "meme_id": "M138",
+    "description": "對方回答得對或解開難題時，用它表示肯定。",
+    "situation_ids": [
+      "S009"
+    ],
+    "intent_ids": [
+      "I019"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "調侃",
+    "evidence": "「答對很可以」與 OK 手勢共同表達認可。",
+    "raw_labels": {
+      "situation": "表現良好",
+      "intent": "稱讚",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U139_1",
+    "meme_id": "M139",
+    "description": "聽到自己也覺得不錯的點子時，表示贊成。",
+    "situation_ids": [
+      "S054"
+    ],
+    "intent_ids": [
+      "I025"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "event",
+    "tone": "戲謔",
+    "evidence": "「我覺得很可以」明說接受這個點子，瞇眼微笑增添玩笑感。",
+    "raw_labels": {
+      "situation": "聽到不錯的點子或提議",
+      "intent": "贊同",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U141_1",
+    "meme_id": "M141",
+    "description": "朋友正面對挑戰、需要信心時，用它鼓勵對方。",
+    "situation_ids": [
+      "S058"
+    ],
+    "intent_ids": [
+      "I003"
+    ],
+    "emotion_ids": [],
+    "target": "other",
+    "tone": "肯定",
+    "evidence": "「加油可以的」明白表達鼓勵，握拳強化支持。",
+    "raw_labels": {
+      "situation": "遇到需要努力的挑戰",
+      "intent": "鼓勵",
+      "emotion": ""
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U142_1",
+    "meme_id": "M142",
+    "description": "朋友有好表現時，肯定他的成果並鼓勵他繼續。",
+    "situation_ids": [
+      "S009"
+    ],
+    "intent_ids": [
+      "I003"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "肯定",
+    "evidence": "字幕先說「表現很棒」，再說「繼續加油」。",
+    "raw_labels": {
+      "situation": "表現良好",
+      "intent": "鼓勵",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U143_1",
+    "meme_id": "M143",
+    "description": "朋友想放棄讀書、工作或減肥時，鼓勵他撐下去",
+    "situation_ids": [
+      "S018"
+    ],
+    "intent_ids": [
+      "I003"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "可愛",
+    "evidence": "字幕「你可以的別放棄」與推一把的動作",
+    "raw_labels": {
+      "situation": "對方想放棄",
+      "intent": "鼓勵",
+      "emotion": "支持"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U143_2",
+    "meme_id": "M143",
+    "description": "朋友猶豫要不要去做某件事時，推他一把",
+    "situation_ids": [
+      "S019"
+    ],
+    "intent_ids": [
+      "I003"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "「推」的動作",
+    "raw_labels": {
+      "situation": "對方猶豫不決",
+      "intent": "慫恿",
+      "emotion": "支持"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U144_1",
+    "meme_id": "M144",
+    "description": "晚上和心情低落的朋友聊完時，送上晚安和一句鼓勵。",
+    "situation_ids": [
+      "S001"
+    ],
+    "intent_ids": [
+      "I003"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "溫和",
+    "evidence": "「晚安」和「你會更好」共同構成睡前打氣。",
+    "raw_labels": {
+      "situation": "遭遇挫折",
+      "intent": "鼓勵",
+      "emotion": "同情"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U145_1",
+    "meme_id": "M145",
+    "description": "限量好康快沒了時，揪朋友趕快行動。",
+    "situation_ids": [
+      "S045"
+    ],
+    "intent_ids": [
+      "I003"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "誇張",
+    "evidence": "「慢了就沒啦」造成時間壓力，成群奔跑凸顯一起搶。",
+    "raw_labels": {
+      "situation": "限時或限量機會出現",
+      "intent": "鼓勵",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U146_1",
+    "meme_id": "M146",
+    "description": "朋友分享好成果時，用它誇張地稱讚。",
+    "situation_ids": [
+      "S009"
+    ],
+    "intent_ids": [
+      "I019"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "誇張",
+    "evidence": "「讚啦」和發亮拇指明確給予肯定。",
+    "raw_labels": {
+      "situation": "表現良好",
+      "intent": "稱讚",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U149_1",
+    "meme_id": "M149",
+    "description": "考試題目剛好都會寫時，誇張地表達得意",
+    "situation_ids": [
+      "S010"
+    ],
+    "intent_ids": [
+      "I014"
+    ],
+    "emotion_ids": [
+      "E011"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "字幕「我每一題都會」",
+    "raw_labels": {
+      "situation": "考試順利",
+      "intent": "炫耀",
+      "emotion": "得意"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U149_2",
+    "meme_id": "M149",
+    "description": "其實不會寫、只能亂寫一通時，用反話自嘲",
+    "situation_ids": [
+      "S004"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E003"
+    ],
+    "target": "self",
+    "tone": "反諷",
+    "evidence": "猙獰的表情和字幕的反差",
+    "raw_labels": {
+      "situation": "考試不會寫",
+      "intent": "自嘲",
+      "emotion": "崩潰"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U150_1",
+    "meme_id": "M150",
+    "description": "忙完一週卻發現下週還得繼續忙時，拿來抱怨沒得休息。",
+    "situation_ids": [
+      "S017"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E015"
+    ],
+    "target": "self",
+    "tone": "反諷",
+    "evidence": "開頭像在預告苦盡甘來，結尾卻是「繼續辛苦」。",
+    "raw_labels": {
+      "situation": "辛苦忙碌",
+      "intent": "抱怨",
+      "emotion": "疲憊"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U151_1",
+    "meme_id": "M151",
+    "description": "別人幫了自己時，用這張圖向對方道謝。",
+    "situation_ids": [
+      "S024"
+    ],
+    "intent_ids": [
+      "I004"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "可愛",
+    "evidence": "畫面明寫「謝謝」，搭配抬頭小貓。",
+    "raw_labels": {
+      "situation": "得到幫助或好處",
+      "intent": "感謝",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U152_1",
+    "meme_id": "M152",
+    "description": "別人幫了自己一個忙時，誇張地道謝",
+    "situation_ids": [
+      "S024"
+    ],
+    "intent_ids": [
+      "I004"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "誇張",
+    "evidence": "字幕「太感謝你啦」",
+    "raw_labels": {
+      "situation": "得到別人幫忙",
+      "intent": "感謝",
+      "emotion": "感激"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U153_1",
+    "meme_id": "M153",
+    "description": "收到幫忙後，用趴著的小狗柔和地說謝謝。",
+    "situation_ids": [
+      "S024"
+    ],
+    "intent_ids": [
+      "I004"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "溫和",
+    "evidence": "字幕直接道謝，小狗姿勢使語氣柔和。",
+    "raw_labels": {
+      "situation": "得到幫助或好處",
+      "intent": "感謝",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U154_1",
+    "meme_id": "M154",
+    "description": "被很有經驗的人解決難題時，用它開玩笑地謝謝大佬。",
+    "situation_ids": [
+      "S024"
+    ],
+    "intent_ids": [
+      "I004"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "「謝謝大佬」配上抱腿動作，像在熱切道謝。",
+    "raw_labels": {
+      "situation": "得到幫助或好處",
+      "intent": "感謝",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U156_1",
+    "meme_id": "M156",
+    "description": "聊到剛才被突發狀況嚇到時，誇張地描述自己的反應。",
+    "situation_ids": [
+      "S057"
+    ],
+    "intent_ids": [
+      "I021"
+    ],
+    "emotion_ids": [
+      "E019"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "「當下」「害怕極了」配上模糊張嘴的臉。",
+    "raw_labels": {
+      "situation": "遇到令人害怕的場面",
+      "intent": "表達害怕",
+      "emotion": "害怕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U157_1",
+    "meme_id": "M157",
+    "description": "工作上碰到無理要求卻很難拒絕時，用表面答應的口氣向人抱怨。",
+    "situation_ids": [
+      "S020"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "event",
+    "tone": "反諷",
+    "evidence": "「無理的要求」和「同意啦」形成明確反差。",
+    "raw_labels": {
+      "situation": "收到不想要的提議",
+      "intent": "抱怨",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U158_1",
+    "meme_id": "M158",
+    "description": "搞砸小事時，半開玩笑向對方求原諒。",
+    "situation_ids": [
+      "S007"
+    ],
+    "intent_ids": [
+      "I005"
+    ],
+    "emotion_ids": [
+      "E014"
+    ],
+    "target": "self",
+    "tone": "撒嬌",
+    "evidence": "「必須原諒我」與無辜貓臉構成玩笑式求情。",
+    "raw_labels": {
+      "situation": "犯錯",
+      "intent": "道歉",
+      "emotion": "懊惱"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U159_1",
+    "meme_id": "M159",
+    "description": "不小心惹親近的人不高興時，用它示弱道歉。",
+    "situation_ids": [
+      "S007"
+    ],
+    "intent_ids": [
+      "I005"
+    ],
+    "emotion_ids": [
+      "E014"
+    ],
+    "target": "self",
+    "tone": "撒嬌",
+    "evidence": "字幕直接說「對不起」，親暱稱呼和表情符號使語氣柔和。",
+    "raw_labels": {
+      "situation": "犯錯",
+      "intent": "道歉",
+      "emotion": "懊惱"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U160_1",
+    "meme_id": "M160",
+    "description": "早上或假期結束前要去上班時，抱怨不想上班",
+    "situation_ids": [
+      "S012"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E015"
+    ],
+    "target": "self",
+    "tone": "撒嬌",
+    "evidence": "字幕「不想上班」；原始標籤「上班族、難過」",
+    "raw_labels": {
+      "situation": "要去上班",
+      "intent": "抱怨",
+      "emotion": "厭世"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U161_1",
+    "meme_id": "M161",
+    "description": "週一得回去上班時，用它表達無奈。",
+    "situation_ids": [
+      "S012"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "低落",
+    "evidence": "「又是」和垂眼表情傳達新一週重來的厭倦。",
+    "raw_labels": {
+      "situation": "要去上班",
+      "intent": "抱怨",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U162_1",
+    "meme_id": "M162",
+    "description": "遊戲又推出想買的東西、自己又忍不住課金時拿來自嘲。",
+    "situation_ids": [
+      "S031"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "反諷",
+    "evidence": "「哪次不課金」將主動花錢講成反覆戒不掉的習慣。",
+    "raw_labels": {
+      "situation": "遊戲中再次花錢",
+      "intent": "自嘲",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U163_1",
+    "meme_id": "M163",
+    "description": "朋友遇到氣人的事時，用它安撫並表示願意陪他。",
+    "situation_ids": [
+      "S051"
+    ],
+    "intent_ids": [
+      "I002"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "溫和",
+    "evidence": "字幕先安撫，再問「我陪你好嗎」，伸爪像在靠近對方。",
+    "raw_labels": {
+      "situation": "對方正在生氣",
+      "intent": "安慰",
+      "emotion": "同情"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U164_1",
+    "meme_id": "M164",
+    "description": "朋友在哭或難過時，半開玩笑地哄他別哭了，哭了會變醜",
+    "situation_ids": [
+      "S001"
+    ],
+    "intent_ids": [
+      "I002"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕「不哭不哭 越哭越咩噗（醜）」與小羊四宮格",
+    "raw_labels": {
+      "situation": "遭遇挫折",
+      "intent": "安慰",
+      "emotion": "同情"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U165_1",
+    "meme_id": "M165",
+    "description": "對方雨天還得上班時，傳圖說辛苦了。",
+    "situation_ids": [
+      "S012"
+    ],
+    "intent_ids": [
+      "I002"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "溫和",
+    "evidence": "上方交代雨天上班，下方直接慰勞；狗縮在被子裡帶出反差。",
+    "raw_labels": {
+      "situation": "要去上班",
+      "intent": "安慰",
+      "emotion": "同情"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U166_1",
+    "meme_id": "M166",
+    "description": "伴侶忙了一整天時，用它安撫並表示心疼。",
+    "situation_ids": [
+      "S017"
+    ],
+    "intent_ids": [
+      "I002"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "親暱",
+    "evidence": "「辛苦了～秀秀」加上摸頭和愛心。",
+    "raw_labels": {
+      "situation": "辛苦忙碌",
+      "intent": "安慰",
+      "emotion": "同情"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U167_1",
+    "meme_id": "M167",
+    "description": "朋友考砸或失敗難過時，半開玩笑地安慰他",
+    "situation_ids": [
+      "S001"
+    ],
+    "intent_ids": [
+      "I002"
+    ],
+    "emotion_ids": [
+      "E006"
+    ],
+    "target": "other",
+    "tone": "戲謔",
+    "evidence": "字幕「不要難過啦」與搭肩畫面",
+    "raw_labels": {
+      "situation": "對方遭遇挫折",
+      "intent": "安慰",
+      "emotion": "同情"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U168_1",
+    "meme_id": "M168",
+    "description": "看到對方把事情講得很準時，用它簡短附和。",
+    "situation_ids": [
+      "S054"
+    ],
+    "intent_ids": [
+      "I025"
+    ],
+    "emotion_ids": [
+      "E017"
+    ],
+    "target": "event",
+    "tone": "戲謔",
+    "evidence": "重複「確實」呼應標籤「雀食」，鳥圖強化雙關。",
+    "raw_labels": {
+      "situation": "聽到認同的說法",
+      "intent": "贊同",
+      "emotion": "淡定"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U169_1",
+    "meme_id": "M169",
+    "description": "聽完一段難懂的解釋，嘴上說懂了其實沒懂，冒汗自嘲",
+    "situation_ids": [
+      "S055"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E021"
+    ],
+    "target": "self",
+    "tone": "反諷",
+    "evidence": "「我懂了」和瞇眼、汗滴般的符號形成反差。",
+    "raw_labels": {
+      "situation": "聽到難懂的解釋",
+      "intent": "自嘲",
+      "emotion": "尷尬"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U171_1",
+    "meme_id": "M171",
+    "description": "不小心惹對方不高興後，用直立小貓向他道歉。",
+    "situation_ids": [
+      "S007"
+    ],
+    "intent_ids": [
+      "I005"
+    ],
+    "emotion_ids": [
+      "E014"
+    ],
+    "target": "self",
+    "tone": "撒嬌",
+    "evidence": "「知道錯了」與「你會原諒我吧」直接表明目的。",
+    "raw_labels": {
+      "situation": "犯錯",
+      "intent": "道歉",
+      "emotion": "懊惱"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U173_1",
+    "meme_id": "M173",
+    "description": "假日末尾突然想起隔天要上班時，誇張地抱怨。",
+    "situation_ids": [
+      "S012"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E005"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "「突然發現」與「哪泥」搭配狗的張嘴反應。",
+    "raw_labels": {
+      "situation": "要去上班",
+      "intent": "抱怨",
+      "emotion": "錯愕"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U174_1",
+    "meme_id": "M174",
+    "description": "週五到下班時間時，拿它分享想立刻奔向週末的心情。",
+    "situation_ids": [
+      "S029"
+    ],
+    "intent_ids": [
+      "I022"
+    ],
+    "emotion_ids": [
+      "E012"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "週五五點的文字配上奔跑姿勢，呼應 metadata「禮拜五下班」。",
+    "raw_labels": {
+      "situation": "週五下班",
+      "intent": "表達興奮",
+      "emotion": "開心"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U175_1",
+    "meme_id": "M175",
+    "description": "遊戲存檔或其他沒備份的資料突然消失時，用它訴苦。",
+    "situation_ids": [
+      "S056"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E001"
+    ],
+    "target": "self",
+    "tone": "乾嘲",
+    "evidence": "字句直接指出沒有雲端備份，攤手配上「啪，沒了」。",
+    "raw_labels": {
+      "situation": "遺失未備份的資料",
+      "intent": "抱怨",
+      "emotion": "無奈"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U176_1",
+    "meme_id": "M176",
+    "description": "遊戲抽卡快到保底還沒中時，抱怨自己的運氣。",
+    "situation_ids": [
+      "S032"
+    ],
+    "intent_ids": [
+      "I008"
+    ],
+    "emotion_ids": [
+      "E007"
+    ],
+    "target": "self",
+    "tone": "誇張",
+    "evidence": "「快抽到保底」「還沒出」及抱柱仰頭配出崩潰感。",
+    "raw_labels": {
+      "situation": "抽卡多次仍未中獎",
+      "intent": "抱怨",
+      "emotion": "不滿"
+    },
+    "review_status": "approved"
+  },
+  {
+    "id": "U177_1",
+    "meme_id": "M177",
+    "description": "玩到恐怖內容被嚇一跳時，用它自嘲自己的驚慌反應。",
+    "situation_ids": [
+      "S057"
+    ],
+    "intent_ids": [
+      "I001"
+    ],
+    "emotion_ids": [
+      "E019"
+    ],
+    "target": "self",
+    "tone": "戲謔",
+    "evidence": "「我」貼在受驚般站起的倉鼠臉上，標題直接指出恐怖遊戲。",
+    "raw_labels": {
+      "situation": "遇到令人害怕的場面",
+      "intent": "自嘲",
+      "emotion": "害怕"
+    },
+    "review_status": "approved"
+  }
+]

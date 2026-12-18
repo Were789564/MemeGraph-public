@@ -1,0 +1,19 @@
+{
+ "meme_id": "M144",
+ "prompt_version": "canon_full",
+ "usages": [
+  {
+   "index": 1,
+   "situation_ids": [
+    "S001"
+   ],
+   "intent_ids": [
+    "I003"
+   ],
+   "emotion_ids": [
+    "E006"
+   ],
+   "unmapped": ""
+  }
+ ]
+}

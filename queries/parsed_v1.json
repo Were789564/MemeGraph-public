@@ -1,0 +1,639 @@
+{
+ "T01": {
+  "situation_ids": [
+   "S005",
+   "S003"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E001",
+   "E014"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要一張可以自嘲期末報告被老師退回重寫的梗圖"
+ },
+ "T02": {
+  "situation_ids": [
+   "S023"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [
+   "E007",
+   "E005"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "朋友說很扯離譜的話時，用來吐槽他的梗圖"
+ },
+ "T03": {
+  "situation_ids": [
+   "S024"
+  ],
+  "intent_ids": [
+   "I004"
+  ],
+  "emotion_ids": [
+   "E012"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要表達感謝同事代班幫忙的梗圖"
+ },
+ "T04": {
+  "situation_ids": [
+   "S040"
+  ],
+  "intent_ids": [
+   "I018"
+  ],
+  "emotion_ids": [
+   "E012"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要用來恭喜好朋友脫單的梗圖"
+ },
+ "T05": {
+  "situation_ids": [
+   "S007"
+  ],
+  "intent_ids": [
+   "I005"
+  ],
+  "emotion_ids": [
+   "E014",
+   "E021"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要適合向朋友道歉弄壞東西、表達後悔與尷尬的梗圖"
+ },
+ "T06": {
+  "situation_ids": [
+   "S020"
+  ],
+  "intent_ids": [
+   "I007"
+  ],
+  "emotion_ids": [
+   "E001"
+  ],
+  "target": "self",
+  "tone": "婉拒",
+  "intent_status": "explicit",
+  "semantic_query": "需要一張用來婉拒不想參加的聚會邀約的梗圖，表達無奈或禮貌拒絕的語氣。"
+ },
+ "T07": {
+  "situation_ids": [
+   "S012"
+  ],
+  "intent_ids": [
+   "I008"
+  ],
+  "emotion_ids": [
+   "E001",
+   "E007"
+  ],
+  "target": "event",
+  "tone": "complaining",
+  "intent_status": "explicit",
+  "semantic_query": "表達對明天又要上班的不滿與無奈的抱怨梗圖"
+ },
+ "T08": {
+  "situation_ids": [
+   "S017"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [
+   "E006"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要用來慰勞加班到很晚、辛苦工作的朋友的溫暖梗圖"
+ },
+ "T09": {
+  "situation_ids": [
+   "S058",
+   "S044"
+  ],
+  "intent_ids": [
+   "I003"
+  ],
+  "emotion_ids": [
+   "E006",
+   "E020"
+  ],
+  "target": "other",
+  "tone": "encouraging",
+  "intent_status": "explicit",
+  "semantic_query": "需要一張能幫明天面試的朋友打氣、給予鼓勵的梗圖"
+ },
+ "T10": {
+  "situation_ids": [
+   "S043",
+   "S057"
+  ],
+  "intent_ids": [
+   "I021"
+  ],
+  "emotion_ids": [
+   "E019"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要表達聽到恐怖消息後感到非常害怕、驚慌的梗圖"
+ },
+ "T11": {
+  "situation_ids": [
+   "S004",
+   "S003"
+  ],
+  "intent_ids": [
+   "I001",
+   "I008"
+  ],
+  "emotion_ids": [
+   "E003",
+   "E001"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要表達期中考試一題都不會寫的挫折與自嘲梗圖"
+ },
+ "T12": {
+  "situation_ids": [
+   "S023",
+   "S051"
+  ],
+  "intent_ids": [
+   "I008",
+   "I011"
+  ],
+  "emotion_ids": [
+   "E007",
+   "E015"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要表達對室友半夜三點大聲講電話的不滿與抱怨的梗圖"
+ },
+ "T13": {
+  "situation_ids": [
+   "S033",
+   "S030"
+  ],
+  "intent_ids": [
+   "I001",
+   "I008"
+  ],
+  "emotion_ids": [
+   "E001",
+   "E003"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要表達月底戶頭只剩兩百塊、手頭沒錢的無奈與自嘲梗圖"
+ },
+ "T14": {
+  "situation_ids": [
+   "S013",
+   "S014"
+  ],
+  "intent_ids": [
+   "I008"
+  ],
+  "emotion_ids": [
+   "E007",
+   "E001"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要表達對老闆下班前臨時丟工作的不滿與無奈的抱怨梗圖"
+ },
+ "T15": {
+  "situation_ids": [
+   "S023"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [
+   "E007"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要吐槽朋友明明承諾準時卻又遲到的幽默梗圖"
+ },
+ "T16": {
+  "situation_ids": [
+   "S029"
+  ],
+  "intent_ids": [
+   "I022"
+  ],
+  "emotion_ids": [
+   "E020",
+   "E012"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要表達終於要放寒假的興奮與期待的梗圖"
+ },
+ "T17": {
+  "situation_ids": [
+   "S056",
+   "S001"
+  ],
+  "intent_ids": [
+   "I001",
+   "I008"
+  ],
+  "emotion_ids": [
+   "E001",
+   "E014"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要表達新手機買三天就摔壞的自嘲與無奈梗圖"
+ },
+ "T18": {
+  "situation_ids": [
+   "S008"
+  ],
+  "intent_ids": [
+   "I001",
+   "I015"
+  ],
+  "emotion_ids": [
+   "E005",
+   "E021"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要表達上課被老師突然點名、腦袋一片空白的尷尬與錯愕的梗圖"
+ },
+ "T19": {
+  "situation_ids": [
+   "S004"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E003",
+   "E014"
+  ],
+  "target": "self",
+  "tone": "自嘲",
+  "intent_status": "explicit",
+  "semantic_query": "需要一張表達考試考砸後自嘲心情的梗圖"
+ },
+ "T20": {
+  "situation_ids": [
+   "S004"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [
+   "E006"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要安慰考試考砸的朋友的梗圖"
+ },
+ "T21": {
+  "situation_ids": [
+   "S031",
+   "S032"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E014"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要自嘲自己忍不住買了一堆用不到東西、花錢不值得的梗圖"
+ },
+ "T22": {
+  "situation_ids": [
+   "S032"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [
+   "E007"
+  ],
+  "target": "other",
+  "tone": "調侃",
+  "intent_status": "explicit",
+  "semantic_query": "需要用來吐槽朋友亂花錢買沒用東西的梗圖"
+ },
+ "T23": {
+  "situation_ids": [
+   "S007"
+  ],
+  "intent_ids": [
+   "I005"
+  ],
+  "emotion_ids": [
+   "E014"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要一個適合自己做錯事被抓包、表達道歉與後悔心虛的梗圖"
+ },
+ "T24": {
+  "situation_ids": [
+   "S007"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [
+   "E007"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要吐槽朋友做錯事還一直找藉口的梗圖"
+ },
+ "T25": {
+  "situation_ids": [
+   "S011",
+   "S016"
+  ],
+  "intent_ids": [
+   "I008"
+  ],
+  "emotion_ids": [
+   "E015"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要表達工作疲憊並想抱怨發洩的梗圖"
+ },
+ "T26": {
+  "situation_ids": [
+   "S017",
+   "S016"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [
+   "E006"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要能安慰最近工作很累的朋友的溫暖體貼梗圖"
+ },
+ "T27": {
+  "situation_ids": [
+   "S006"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E001"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要一張能自嘲打遊戲一直輸的梗圖"
+ },
+ "T28": {
+  "situation_ids": [
+   "S006"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [
+   "E018"
+  ],
+  "target": "other",
+  "tone": "teasing",
+  "intent_status": "explicit",
+  "semantic_query": "需要嘲笑朋友一直輸遊戲的梗圖"
+ },
+ "T29": {
+  "situation_ids": [
+   "S038"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E003"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "被分手後想自嘲的梗圖"
+ },
+ "T30": {
+  "situation_ids": [
+   "S038"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [
+   "E006"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要安慰剛分手朋友的溫暖梗圖"
+ },
+ "T31": {
+  "situation_ids": [
+   "S005",
+   "S050"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E014",
+   "E021"
+  ],
+  "target": "self",
+  "tone": "自嘲",
+  "intent_status": "explicit",
+  "semantic_query": "需要一張關於簡報搞砸被主管批評後自嘲的梗圖"
+ },
+ "T32": {
+  "situation_ids": [
+   "S003"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E001"
+  ],
+  "target": "self",
+  "tone": "自嘲",
+  "intent_status": "explicit",
+  "semantic_query": "需要一張關於熬夜寫作業卻寫不出來的自嘲梗圖"
+ },
+ "T33": {
+  "situation_ids": [
+   "S037"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E003",
+   "E001"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要一張用來自嘲感情一直不順的梗圖"
+ },
+ "T34": {
+  "situation_ids": [
+   "S005",
+   "S022"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [
+   "E006"
+  ],
+  "target": "other",
+  "tone": "溫和安慰",
+  "intent_status": "explicit",
+  "semantic_query": "需要安慰因工作出錯被罵的同事的梗圖"
+ },
+ "T35": {
+  "situation_ids": [
+   "S002",
+   "S007"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [
+   "E014",
+   "E021"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "報告中途忘詞、台上尷尬並想自嘲的梗圖"
+ },
+ "T36": {
+  "situation_ids": [
+   "S023"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [
+   "E021",
+   "E005"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "朋友講冷笑話時想吐槽或表達尷尬的梗圖"
+ },
+ "T37": {
+  "situation_ids": [
+   "S010",
+   "S009"
+  ],
+  "intent_ids": [
+   "I019"
+  ],
+  "emotion_ids": [
+   "E012"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要用來稱讚朋友考上第一志願的梗圖"
+ },
+ "T38": {
+  "situation_ids": [
+   "S023"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [
+   "E007"
+  ],
+  "target": "other",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "吐槽群組中一直問蠢問題的人的梗圖"
+ },
+ "T39": {
+  "situation_ids": [
+   "S047"
+  ],
+  "intent_ids": [
+   "I024"
+  ],
+  "emotion_ids": [],
+  "target": "event",
+  "tone": "",
+  "intent_status": "explicit",
+  "semantic_query": "需要表達對可疑八卦的懷疑與質疑的梗圖"
+ },
+ "T40": {
+  "situation_ids": [
+   "S048"
+  ],
+  "intent_ids": [
+   "I011",
+   "I001"
+  ],
+  "emotion_ids": [
+   "E007",
+   "E021"
+  ],
+  "target": "self",
+  "tone": "",
+  "intent_status": "inferred",
+  "semantic_query": "需要一張能回應朋友拿身高開玩笑的梗圖，可用於自嘲或反嗆。"
+ }
+}

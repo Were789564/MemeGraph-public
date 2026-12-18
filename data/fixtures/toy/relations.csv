@@ -1,0 +1,7 @@
+source_id,relation,target_id,reason,origin,review_status
+S003,BROADER,S002,考試屬於學業表現,fixture,approved
+S002,BROADER,S001,學業表現不佳是表現不佳的具體情境,fixture,approved
+S005,BROADER,S001,工作表現不佳是表現不佳的具體情境,fixture,approved
+S001,BROADER,S006,根概念,fixture,approved
+S004,BROADER,S006,根概念,fixture,approved
+S004,BROADER,S001,未審核的候選邊,fixture,pending

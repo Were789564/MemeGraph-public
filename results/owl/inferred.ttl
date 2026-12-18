@@ -1,0 +1,1550 @@
+@prefix mg: <https://example.org/memegraph#> .
+
+mg:E001 a mg:Concept .
+
+mg:E003 a mg:Concept .
+
+mg:E005 a mg:Concept .
+
+mg:E006 a mg:Concept .
+
+mg:E007 a mg:Concept .
+
+mg:E011 a mg:Concept .
+
+mg:E012 a mg:Concept .
+
+mg:E014 a mg:Concept .
+
+mg:E015 a mg:Concept .
+
+mg:E017 a mg:Concept .
+
+mg:E018 a mg:Concept .
+
+mg:E019 a mg:Concept .
+
+mg:E020 a mg:Concept .
+
+mg:E021 a mg:Concept .
+
+mg:E022 a mg:Concept .
+
+mg:U005_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M005 .
+
+mg:U006_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S021,
+        mg:S050 ;
+    mg:relevantSituation mg:S021,
+        mg:S022,
+        mg:S050 ;
+    mg:usageOf mg:M006 .
+
+mg:U007_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M007 .
+
+mg:U010_1 a mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M010 .
+
+mg:U012_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S036,
+        mg:S037 ;
+    mg:relevantSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S039 ;
+    mg:usageOf mg:M012 .
+
+mg:U016_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M016 .
+
+mg:U019_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S036 ;
+    mg:usageOf mg:M019 .
+
+mg:U022_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S016 ;
+    mg:usageOf mg:M022 .
+
+mg:U023_1 a mg:RoastUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S030 ;
+    mg:relevantSituation mg:S001,
+        mg:S030,
+        mg:S034 ;
+    mg:usageOf mg:M023 .
+
+mg:U028_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S050 ;
+    mg:usageOf mg:M028 .
+
+mg:U029_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S036,
+        mg:S037 ;
+    mg:relevantSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S038 ;
+    mg:usageOf mg:M029 .
+
+mg:U032_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S028 ;
+    mg:usageOf mg:M032 .
+
+mg:U040_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M040 .
+
+mg:U041_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M041 .
+
+mg:U047_1 a mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M047 .
+
+mg:U048_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M048 .
+
+mg:U052_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S048 ;
+    mg:usageOf mg:M052 .
+
+mg:U053_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001 ;
+    mg:relevantSituation mg:S001,
+        mg:S002 ;
+    mg:usageOf mg:M053 .
+
+mg:U054_1 a mg:Usage ;
+    mg:relevantSituation mg:S047 ;
+    mg:usageOf mg:M054 .
+
+mg:U057_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S047 ;
+    mg:usageOf mg:M057 .
+
+mg:U058_1 a mg:Usage ;
+    mg:relevantSituation mg:S043 ;
+    mg:usageOf mg:M058 .
+
+mg:U061_1 a mg:Usage ;
+    mg:inBroaderSituation mg:S044 ;
+    mg:relevantSituation mg:S044,
+        mg:S045 ;
+    mg:usageOf mg:M061 .
+
+mg:U061_2 a mg:Usage ;
+    mg:inBroaderSituation mg:S044 ;
+    mg:relevantSituation mg:S044,
+        mg:S046 ;
+    mg:usageOf mg:M061 .
+
+mg:U062_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S057 ;
+    mg:usageOf mg:M062 .
+
+mg:U065_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S036 ;
+    mg:usageOf mg:M065 .
+
+mg:U070_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001 ;
+    mg:relevantSituation mg:S001,
+        mg:S025 ;
+    mg:usageOf mg:M070 .
+
+mg:U070_2 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001 ;
+    mg:relevantSituation mg:S001,
+        mg:S025 ;
+    mg:usageOf mg:M070 .
+
+mg:U071_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M071 .
+
+mg:U077_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S036 ;
+    mg:relevantSituation mg:S036,
+        mg:S041 ;
+    mg:usageOf mg:M077 .
+
+mg:U077_2 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S036 ;
+    mg:relevantSituation mg:S036,
+        mg:S041 ;
+    mg:usageOf mg:M077 .
+
+mg:U078_1 a mg:Usage ;
+    mg:inBroaderSituation mg:S030 ;
+    mg:relevantSituation mg:S030,
+        mg:S032 ;
+    mg:usageOf mg:M078 .
+
+mg:U081_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M081 .
+
+mg:U084_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S044 ;
+    mg:relevantSituation mg:S044,
+        mg:S045 ;
+    mg:usageOf mg:M084 .
+
+mg:U089_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S027 ;
+    mg:usageOf mg:M089 .
+
+mg:U092_1 a mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S043 ;
+    mg:usageOf mg:M092 .
+
+mg:U093_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M093 .
+
+mg:U094_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M094 .
+
+mg:U094_2 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S023 ;
+    mg:usageOf mg:M094 .
+
+mg:U095_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S012 ;
+    mg:usageOf mg:M095 .
+
+mg:U096_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S055 ;
+    mg:usageOf mg:M096 .
+
+mg:U097_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S052 ;
+    mg:usageOf mg:M097 .
+
+mg:U098_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S043 ;
+    mg:usageOf mg:M098 .
+
+mg:U099_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S048 ;
+    mg:usageOf mg:M099 .
+
+mg:U100_1 a mg:Usage ;
+    mg:inBroaderSituation mg:S027 ;
+    mg:relevantSituation mg:S020,
+        mg:S027 ;
+    mg:usageOf mg:M100 .
+
+mg:U101_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S019 ;
+    mg:usageOf mg:M101 .
+
+mg:U102_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S027 ;
+    mg:relevantSituation mg:S020,
+        mg:S027 ;
+    mg:usageOf mg:M102 .
+
+mg:U103_1 a mg:ComfortUsage,
+        mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S016 ;
+    mg:relevantSituation mg:S016,
+        mg:S017 ;
+    mg:usageOf mg:M103 .
+
+mg:U103_2 a mg:ComfortUsage,
+        mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S001 ;
+    mg:usageOf mg:M103 .
+
+mg:U105_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S027 ;
+    mg:relevantSituation mg:S020,
+        mg:S027 ;
+    mg:usageOf mg:M105 .
+
+mg:U106_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S016 ;
+    mg:usageOf mg:M106 .
+
+mg:U107_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S036 ;
+    mg:relevantSituation mg:S036,
+        mg:S040 ;
+    mg:usageOf mg:M107 .
+
+mg:U108_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S021 ;
+    mg:relevantSituation mg:S021,
+        mg:S049 ;
+    mg:usageOf mg:M108 .
+
+mg:U109_1 a mg:Usage ;
+    mg:relevantSituation mg:S051 ;
+    mg:usageOf mg:M109 .
+
+mg:U110_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S036,
+        mg:S037 ;
+    mg:relevantSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S039 ;
+    mg:usageOf mg:M110 .
+
+mg:U111_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:usageOf mg:M111 .
+
+mg:U112_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S007 ;
+    mg:usageOf mg:M112 .
+
+mg:U112_2 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S013 ;
+    mg:usageOf mg:M112 .
+
+mg:U113_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S009 ;
+    mg:usageOf mg:M113 .
+
+mg:U114_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S035 ;
+    mg:usageOf mg:M114 .
+
+mg:U115_1 a mg:Usage ;
+    mg:relevantSituation mg:S053 ;
+    mg:usageOf mg:M115 .
+
+mg:U116_1 a mg:Usage ;
+    mg:inBroaderSituation mg:S027 ;
+    mg:relevantSituation mg:S020,
+        mg:S027 ;
+    mg:usageOf mg:M116 .
+
+mg:U117_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S018 ;
+    mg:usageOf mg:M117 .
+
+mg:U118_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S013 ;
+    mg:usageOf mg:M118 .
+
+mg:U118_2 a mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S015 ;
+    mg:usageOf mg:M118 .
+
+mg:U119_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011,
+        mg:S013,
+        mg:S027 ;
+    mg:relevantSituation mg:S011,
+        mg:S013,
+        mg:S014,
+        mg:S027 ;
+    mg:usageOf mg:M119 .
+
+mg:U119_2 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S027 ;
+    mg:relevantSituation mg:S020,
+        mg:S027 ;
+    mg:usageOf mg:M119 .
+
+mg:U120_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S036,
+        mg:S037 ;
+    mg:relevantSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S039 ;
+    mg:usageOf mg:M120 .
+
+mg:U121_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S019 ;
+    mg:usageOf mg:M121 .
+
+mg:U122_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S027 ;
+    mg:usageOf mg:M122 .
+
+mg:U123_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002,
+        mg:S003 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S003,
+        mg:S004 ;
+    mg:usageOf mg:M123 .
+
+mg:U123_2 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002,
+        mg:S003 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S003,
+        mg:S004 ;
+    mg:usageOf mg:M123 .
+
+mg:U124_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S036,
+        mg:S037 ;
+    mg:relevantSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S038 ;
+    mg:usageOf mg:M124 .
+
+mg:U125_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S007 ;
+    mg:usageOf mg:M125 .
+
+mg:U125_2 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S006 ;
+    mg:usageOf mg:M125 .
+
+mg:U126_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S003 ;
+    mg:usageOf mg:M126 .
+
+mg:U126_2 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001 ;
+    mg:relevantSituation mg:S001,
+        mg:S002 ;
+    mg:usageOf mg:M126 .
+
+mg:U127_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S030 ;
+    mg:relevantSituation mg:S030,
+        mg:S031 ;
+    mg:usageOf mg:M127 .
+
+mg:U129_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S030 ;
+    mg:relevantSituation mg:S030,
+        mg:S033 ;
+    mg:usageOf mg:M129 .
+
+mg:U130_1 a mg:Usage ;
+    mg:inBroaderSituation mg:S001 ;
+    mg:relevantSituation mg:S001,
+        mg:S056 ;
+    mg:usageOf mg:M130 .
+
+mg:U131_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S008 ;
+    mg:usageOf mg:M131 .
+
+mg:U131_2 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S008 ;
+    mg:usageOf mg:M131 .
+
+mg:U132_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S012 ;
+    mg:usageOf mg:M132 .
+
+mg:U133_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S048 ;
+    mg:usageOf mg:M133 .
+
+mg:U134_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S043 ;
+    mg:usageOf mg:M134 .
+
+mg:U135_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S018 ;
+    mg:usageOf mg:M135 .
+
+mg:U136_1 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S058 ;
+    mg:usageOf mg:M136 .
+
+mg:U137_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S015 ;
+    mg:usageOf mg:M137 .
+
+mg:U137_2 a mg:OtherDirectedUsage,
+        mg:RoastUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S015 ;
+    mg:usageOf mg:M137 .
+
+mg:U138_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S009 ;
+    mg:usageOf mg:M138 .
+
+mg:U139_1 a mg:Usage ;
+    mg:relevantSituation mg:S054 ;
+    mg:usageOf mg:M139 .
+
+mg:U141_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S058 ;
+    mg:usageOf mg:M141 .
+
+mg:U142_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S009 ;
+    mg:usageOf mg:M142 .
+
+mg:U143_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S018 ;
+    mg:usageOf mg:M143 .
+
+mg:U143_2 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S019 ;
+    mg:usageOf mg:M143 .
+
+mg:U144_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S001 ;
+    mg:usageOf mg:M144 .
+
+mg:U145_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S044 ;
+    mg:relevantSituation mg:S044,
+        mg:S045 ;
+    mg:usageOf mg:M145 .
+
+mg:U146_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S009 ;
+    mg:usageOf mg:M146 .
+
+mg:U149_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S009 ;
+    mg:relevantSituation mg:S009,
+        mg:S010 ;
+    mg:usageOf mg:M149 .
+
+mg:U149_2 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002,
+        mg:S003 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S003,
+        mg:S004 ;
+    mg:usageOf mg:M149 .
+
+mg:U150_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S016 ;
+    mg:relevantSituation mg:S016,
+        mg:S017 ;
+    mg:usageOf mg:M150 .
+
+mg:U151_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S024 ;
+    mg:usageOf mg:M151 .
+
+mg:U152_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S024 ;
+    mg:usageOf mg:M152 .
+
+mg:U153_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S024 ;
+    mg:usageOf mg:M153 .
+
+mg:U154_1 a mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S024 ;
+    mg:usageOf mg:M154 .
+
+mg:U156_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S057 ;
+    mg:usageOf mg:M156 .
+
+mg:U157_1 a mg:Usage ;
+    mg:inBroaderSituation mg:S027 ;
+    mg:relevantSituation mg:S020,
+        mg:S027 ;
+    mg:usageOf mg:M157 .
+
+mg:U158_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S007 ;
+    mg:usageOf mg:M158 .
+
+mg:U159_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S007 ;
+    mg:usageOf mg:M159 .
+
+mg:U160_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S012 ;
+    mg:usageOf mg:M160 .
+
+mg:U161_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S012 ;
+    mg:usageOf mg:M161 .
+
+mg:U162_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S030 ;
+    mg:relevantSituation mg:S030,
+        mg:S031 ;
+    mg:usageOf mg:M162 .
+
+mg:U163_1 a mg:ComfortUsage,
+        mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S051 ;
+    mg:usageOf mg:M163 .
+
+mg:U164_1 a mg:ComfortUsage,
+        mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S001 ;
+    mg:usageOf mg:M164 .
+
+mg:U165_1 a mg:ComfortUsage,
+        mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S012 ;
+    mg:usageOf mg:M165 .
+
+mg:U166_1 a mg:ComfortUsage,
+        mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S016 ;
+    mg:relevantSituation mg:S016,
+        mg:S017 ;
+    mg:usageOf mg:M166 .
+
+mg:U167_1 a mg:ComfortUsage,
+        mg:OtherDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S001 ;
+    mg:usageOf mg:M167 .
+
+mg:U168_1 a mg:Usage ;
+    mg:relevantSituation mg:S054 ;
+    mg:usageOf mg:M168 .
+
+mg:U169_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S055 ;
+    mg:usageOf mg:M169 .
+
+mg:U171_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001,
+        mg:S002 ;
+    mg:relevantSituation mg:S001,
+        mg:S002,
+        mg:S007 ;
+    mg:usageOf mg:M171 .
+
+mg:U173_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S011 ;
+    mg:relevantSituation mg:S011,
+        mg:S012 ;
+    mg:usageOf mg:M173 .
+
+mg:U174_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S029 ;
+    mg:usageOf mg:M174 .
+
+mg:U175_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S001 ;
+    mg:relevantSituation mg:S001,
+        mg:S056 ;
+    mg:usageOf mg:M175 .
+
+mg:U176_1 a mg:SelfDirectedUsage,
+        mg:Usage ;
+    mg:inBroaderSituation mg:S030 ;
+    mg:relevantSituation mg:S030,
+        mg:S032 ;
+    mg:usageOf mg:M176 .
+
+mg:U177_1 a mg:SelfDirectedUsage,
+        mg:SelfMockeryUsage,
+        mg:Usage ;
+    mg:relevantSituation mg:S057 ;
+    mg:usageOf mg:M177 .
+
+mg:I006 a mg:Concept .
+
+mg:I014 a mg:Concept .
+
+mg:I018 a mg:Concept .
+
+mg:I023 a mg:Concept .
+
+mg:M005 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011 .
+
+mg:M006 mg:fitsSituation mg:S021,
+        mg:S022,
+        mg:S050 ;
+    mg:servesIntent mg:I013 .
+
+mg:M007 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011 .
+
+mg:M010 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011 .
+
+mg:M012 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S039 ;
+    mg:servesIntent mg:I008 .
+
+mg:M016 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I020 .
+
+mg:M019 mg:fitsSituation mg:S036 ;
+    mg:servesIntent mg:I008 .
+
+mg:M022 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S016 ;
+    mg:servesIntent mg:I001 .
+
+mg:M023 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S030,
+        mg:S034 ;
+    mg:servesIntent mg:I011 .
+
+mg:M028 mg:fitsSituation mg:S050 ;
+    mg:servesIntent mg:I008 .
+
+mg:M029 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S038 ;
+    mg:servesIntent mg:I001 .
+
+mg:M032 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S028 ;
+    mg:servesIntent mg:I001 .
+
+mg:M040 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011 .
+
+mg:M041 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011 .
+
+mg:M047 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011 .
+
+mg:M048 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I015 .
+
+mg:M052 mg:fitsSituation mg:S048 ;
+    mg:servesIntent mg:I013 .
+
+mg:M053 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002 ;
+    mg:servesIntent mg:I011 .
+
+mg:M054 mg:fitsSituation mg:S047 ;
+    mg:servesIntent mg:I024 .
+
+mg:M057 mg:fitsSituation mg:S047 ;
+    mg:servesIntent mg:I015 .
+
+mg:M058 mg:fitsSituation mg:S043 ;
+    mg:servesIntent mg:I015 .
+
+mg:M062 mg:fitsSituation mg:S057 ;
+    mg:servesIntent mg:I021 .
+
+mg:M065 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S036 ;
+    mg:servesIntent mg:I001 .
+
+mg:M071 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011 .
+
+mg:M078 mg:fitsSituation mg:S030,
+        mg:S032 ;
+    mg:servesIntent mg:I008 .
+
+mg:M081 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011 .
+
+mg:M084 mg:fitsSituation mg:S044,
+        mg:S045 ;
+    mg:servesIntent mg:I022 .
+
+mg:M089 mg:fitsSituation mg:S027 ;
+    mg:servesIntent mg:I007 .
+
+mg:M092 mg:fitsSituation mg:S043 ;
+    mg:servesIntent mg:I011 .
+
+mg:M093 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I024 .
+
+mg:M095 mg:fitsSituation mg:S011,
+        mg:S012 ;
+    mg:servesIntent mg:I008 .
+
+mg:M096 mg:fitsSituation mg:S055 ;
+    mg:servesIntent mg:I015 .
+
+mg:M097 mg:fitsSituation mg:S052 ;
+    mg:servesIntent mg:I017 .
+
+mg:M098 mg:fitsSituation mg:S043 ;
+    mg:servesIntent mg:I015 .
+
+mg:M099 mg:fitsSituation mg:S048 ;
+    mg:servesIntent mg:I013 .
+
+mg:M100 mg:fitsSituation mg:S020,
+        mg:S027 ;
+    mg:servesIntent mg:I007 .
+
+mg:M101 mg:fitsSituation mg:S019 ;
+    mg:servesIntent mg:I017 .
+
+mg:M102 mg:fitsSituation mg:S020,
+        mg:S027 ;
+    mg:servesIntent mg:I007 .
+
+mg:M105 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S020,
+        mg:S027 ;
+    mg:servesIntent mg:I001 .
+
+mg:M106 mg:fitsSituation mg:S016 ;
+    mg:servesIntent mg:I008 .
+
+mg:M107 mg:fitsSituation mg:S036,
+        mg:S040 ;
+    mg:servesIntent mg:I018 .
+
+mg:M108 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S021,
+        mg:S049 ;
+    mg:servesIntent mg:I001 .
+
+mg:M109 mg:fitsSituation mg:S051 ;
+    mg:servesIntent mg:I008 .
+
+mg:M110 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S039 ;
+    mg:servesIntent mg:I001 .
+
+mg:M111 mg:servesIntent mg:I017 .
+
+mg:M113 mg:fitsSituation mg:S009 ;
+    mg:servesIntent mg:I019 .
+
+mg:M114 mg:fitsSituation mg:S035 ;
+    mg:servesIntent mg:I020 .
+
+mg:M115 mg:fitsSituation mg:S053 ;
+    mg:servesIntent mg:I019 .
+
+mg:M116 mg:fitsSituation mg:S020,
+        mg:S027 ;
+    mg:servesIntent mg:I007 .
+
+mg:M117 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S018 ;
+    mg:servesIntent mg:I001 .
+
+mg:M120 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S039 ;
+    mg:servesIntent mg:I005 .
+
+mg:M121 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S019 ;
+    mg:servesIntent mg:I001 .
+
+mg:M122 mg:fitsSituation mg:S027 ;
+    mg:servesIntent mg:I007 .
+
+mg:M124 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S036,
+        mg:S037,
+        mg:S038 ;
+    mg:servesIntent mg:I001 .
+
+mg:M127 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S030,
+        mg:S031 ;
+    mg:servesIntent mg:I001 .
+
+mg:M129 mg:fitsSituation mg:S030,
+        mg:S033 ;
+    mg:servesIntent mg:I023 .
+
+mg:M130 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S056 ;
+    mg:servesIntent mg:I015 .
+
+mg:M132 mg:fitsSituation mg:S011,
+        mg:S012 ;
+    mg:servesIntent mg:I008 .
+
+mg:M133 mg:fitsSituation mg:S048 ;
+    mg:servesIntent mg:I013 .
+
+mg:M134 mg:fitsSituation mg:S043 ;
+    mg:servesIntent mg:I015 .
+
+mg:M135 mg:fitsSituation mg:S018 ;
+    mg:servesIntent mg:I008 .
+
+mg:M136 mg:fitsSituation mg:S058 ;
+    mg:servesIntent mg:I011 .
+
+mg:M138 mg:fitsSituation mg:S009 ;
+    mg:servesIntent mg:I019 .
+
+mg:M139 mg:fitsSituation mg:S054 ;
+    mg:servesIntent mg:I025 .
+
+mg:M141 mg:fitsSituation mg:S058 ;
+    mg:servesIntent mg:I003 .
+
+mg:M142 mg:fitsSituation mg:S009 ;
+    mg:servesIntent mg:I003 .
+
+mg:M144 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001 ;
+    mg:servesIntent mg:I003 .
+
+mg:M145 mg:fitsSituation mg:S044,
+        mg:S045 ;
+    mg:servesIntent mg:I003 .
+
+mg:M146 mg:fitsSituation mg:S009 ;
+    mg:servesIntent mg:I019 .
+
+mg:M150 mg:fitsSituation mg:S016,
+        mg:S017 ;
+    mg:servesIntent mg:I008 .
+
+mg:M151 mg:fitsSituation mg:S024 ;
+    mg:servesIntent mg:I004 .
+
+mg:M152 mg:fitsSituation mg:S024 ;
+    mg:servesIntent mg:I004 .
+
+mg:M153 mg:fitsSituation mg:S024 ;
+    mg:servesIntent mg:I004 .
+
+mg:M154 mg:fitsSituation mg:S024 ;
+    mg:servesIntent mg:I004 .
+
+mg:M156 mg:fitsSituation mg:S057 ;
+    mg:servesIntent mg:I021 .
+
+mg:M157 mg:fitsSituation mg:S020,
+        mg:S027 ;
+    mg:servesIntent mg:I008 .
+
+mg:M158 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S007 ;
+    mg:servesIntent mg:I005 .
+
+mg:M159 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S007 ;
+    mg:servesIntent mg:I005 .
+
+mg:M160 mg:fitsSituation mg:S011,
+        mg:S012 ;
+    mg:servesIntent mg:I008 .
+
+mg:M161 mg:fitsSituation mg:S011,
+        mg:S012 ;
+    mg:servesIntent mg:I008 .
+
+mg:M162 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S030,
+        mg:S031 ;
+    mg:servesIntent mg:I001 .
+
+mg:M163 a mg:ComfortMeme ;
+    mg:fitsSituation mg:S051 ;
+    mg:servesIntent mg:I002 .
+
+mg:M164 a mg:ComfortMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001 ;
+    mg:servesIntent mg:I002 .
+
+mg:M165 a mg:ComfortMeme ;
+    mg:fitsSituation mg:S011,
+        mg:S012 ;
+    mg:servesIntent mg:I002 .
+
+mg:M166 a mg:ComfortMeme ;
+    mg:fitsSituation mg:S016,
+        mg:S017 ;
+    mg:servesIntent mg:I002 .
+
+mg:M167 a mg:ComfortMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001 ;
+    mg:servesIntent mg:I002 .
+
+mg:M168 mg:fitsSituation mg:S054 ;
+    mg:servesIntent mg:I025 .
+
+mg:M169 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S055 ;
+    mg:servesIntent mg:I001 .
+
+mg:M171 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S007 ;
+    mg:servesIntent mg:I005 .
+
+mg:M173 mg:fitsSituation mg:S011,
+        mg:S012 ;
+    mg:servesIntent mg:I008 .
+
+mg:M174 mg:fitsSituation mg:S029 ;
+    mg:servesIntent mg:I022 .
+
+mg:M175 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S056 ;
+    mg:servesIntent mg:I008 .
+
+mg:M176 mg:fitsSituation mg:S030,
+        mg:S032 ;
+    mg:servesIntent mg:I008 .
+
+mg:M177 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S057 ;
+    mg:servesIntent mg:I001 .
+
+mg:I020 a mg:Concept .
+
+mg:I024 a mg:Concept .
+
+mg:I025 a mg:Concept .
+
+mg:M061 mg:fitsSituation mg:S044,
+        mg:S045,
+        mg:S046 ;
+    mg:servesIntent mg:I021,
+        mg:I022 .
+
+mg:M070 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S025 ;
+    mg:servesIntent mg:I001,
+        mg:I007 .
+
+mg:M077 mg:fitsSituation mg:S036,
+        mg:S041 ;
+    mg:servesIntent mg:I007,
+        mg:I011 .
+
+mg:M094 mg:fitsSituation mg:S023 ;
+    mg:servesIntent mg:I011,
+        mg:I015 .
+
+mg:M103 a mg:ComfortMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S016,
+        mg:S017 ;
+    mg:servesIntent mg:I002 .
+
+mg:M112 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S007,
+        mg:S011,
+        mg:S013 ;
+    mg:servesIntent mg:I001 .
+
+mg:M118 mg:fitsSituation mg:S011,
+        mg:S013,
+        mg:S015 ;
+    mg:servesIntent mg:I008 .
+
+mg:M119 mg:fitsSituation mg:S011,
+        mg:S013,
+        mg:S014,
+        mg:S020,
+        mg:S027 ;
+    mg:servesIntent mg:I007 .
+
+mg:M123 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S003,
+        mg:S004 ;
+    mg:servesIntent mg:I001,
+        mg:I011 .
+
+mg:M125 a mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S006,
+        mg:S007 ;
+    mg:servesIntent mg:I005,
+        mg:I006 .
+
+mg:M126 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S003 ;
+    mg:servesIntent mg:I001,
+        mg:I008 .
+
+mg:M131 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S008 ;
+    mg:servesIntent mg:I001,
+        mg:I015 .
+
+mg:M137 a mg:SelfMockeryMeme ;
+    mg:fitsSituation mg:S011,
+        mg:S015 ;
+    mg:servesIntent mg:I001,
+        mg:I011 .
+
+mg:M143 mg:fitsSituation mg:S018,
+        mg:S019 ;
+    mg:servesIntent mg:I003 .
+
+mg:M149 a mg:SelfMockeryMeme,
+        mg:SetbackMeme ;
+    mg:fitsSituation mg:S001,
+        mg:S002,
+        mg:S003,
+        mg:S004,
+        mg:S009,
+        mg:S010 ;
+    mg:servesIntent mg:I001,
+        mg:I014 .
+
+mg:S005 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:broader mg:S001 .
+
+mg:S028 a mg:Concept .
+
+mg:S029 a mg:Concept .
+
+mg:S035 a mg:Concept .
+
+mg:S052 a mg:Concept .
+
+mg:S053 a mg:Concept .
+
+mg:I017 a mg:Concept .
+
+mg:I021 a mg:Concept .
+
+mg:I022 a mg:Concept .
+
+mg:S010 a mg:Concept .
+
+mg:S033 a mg:Concept .
+
+mg:S040 a mg:Concept .
+
+mg:S046 a mg:Concept .
+
+mg:S049 a mg:Concept .
+
+mg:I004 a mg:Concept .
+
+mg:I013 a mg:Concept .
+
+mg:I019 a mg:Concept .
+
+mg:S006 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:broader mg:S001 .
+
+mg:S022 a mg:Concept .
+
+mg:S025 a mg:Concept,
+        mg:SetbackSituation .
+
+mg:S034 a mg:Concept,
+        mg:SetbackSituation .
+
+mg:S041 a mg:Concept .
+
+mg:S047 a mg:Concept .
+
+mg:S051 a mg:Concept .
+
+mg:S054 a mg:Concept .
+
+mg:S055 a mg:Concept .
+
+mg:S058 a mg:Concept .
+
+mg:I003 a mg:Concept .
+
+mg:I005 a mg:Concept .
+
+mg:S008 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:broader mg:S001 .
+
+mg:S014 a mg:Concept ;
+    mg:broader mg:S011 .
+
+mg:S031 a mg:Concept .
+
+mg:S032 a mg:Concept .
+
+mg:S050 a mg:Concept ;
+    mg:narrower mg:S022 .
+
+mg:S056 a mg:Concept,
+        mg:SetbackSituation .
+
+mg:I002 a mg:Concept .
+
+mg:S015 a mg:Concept .
+
+mg:S018 a mg:Concept .
+
+mg:S019 a mg:Concept .
+
+mg:S021 a mg:Concept ;
+    mg:narrower mg:S022,
+        mg:S049 .
+
+mg:S048 a mg:Concept .
+
+mg:S057 a mg:Concept .
+
+mg:S017 a mg:Concept .
+
+mg:S038 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:broader mg:S001,
+        mg:S036 .
+
+mg:S045 a mg:Concept .
+
+mg:I007 a mg:Concept .
+
+mg:S004 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:broader mg:S001,
+        mg:S002 .
+
+mg:S013 a mg:Concept ;
+    mg:narrower mg:S014 .
+
+mg:S024 a mg:Concept .
+
+mg:S043 a mg:Concept .
+
+mg:I015 a mg:Concept .
+
+mg:S039 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:broader mg:S001,
+        mg:S036 .
+
+mg:S009 a mg:Concept ;
+    mg:narrower mg:S010 .
+
+mg:S044 a mg:Concept ;
+    mg:narrower mg:S045,
+        mg:S046 .
+
+mg:S003 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:broader mg:S001 ;
+    mg:narrower mg:S004 .
+
+mg:S007 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:broader mg:S001 .
+
+mg:S012 a mg:Concept .
+
+mg:S016 a mg:Concept ;
+    mg:narrower mg:S017 .
+
+mg:S020 a mg:Concept .
+
+mg:I011 a mg:Concept .
+
+mg:S037 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:narrower mg:S038,
+        mg:S039 .
+
+mg:I008 a mg:Concept .
+
+mg:S030 a mg:Concept ;
+    mg:narrower mg:S031,
+        mg:S032,
+        mg:S033,
+        mg:S034 .
+
+mg:I001 a mg:Concept .
+
+mg:S027 a mg:Concept ;
+    mg:narrower mg:S014,
+        mg:S020 .
+
+mg:S023 a mg:Concept .
+
+mg:S036 a mg:Concept ;
+    mg:narrower mg:S037,
+        mg:S038,
+        mg:S039,
+        mg:S040,
+        mg:S041 .
+
+mg:S011 a mg:Concept ;
+    mg:narrower mg:S012,
+        mg:S013,
+        mg:S014,
+        mg:S015 .
+
+mg:S002 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:narrower mg:S003,
+        mg:S004,
+        mg:S005,
+        mg:S006,
+        mg:S007,
+        mg:S008 .
+
+mg:S001 a mg:Concept,
+        mg:SetbackSituation ;
+    mg:narrower mg:S002,
+        mg:S003,
+        mg:S004,
+        mg:S005,
+        mg:S006,
+        mg:S007,
+        mg:S008,
+        mg:S025,
+        mg:S034,
+        mg:S037,
+        mg:S038,
+        mg:S039,
+        mg:S056 .
+

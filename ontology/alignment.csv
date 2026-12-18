@@ -1,0 +1,13 @@
+local_id,match,external,label,note
+Meme,closeMatch,wd:Q2927074,internet meme,梗圖類別對應 Wikidata 的網路迷因
+Meme,closeMatch,wd:Q96754318,reaction image,本專案的梗圖都是反應圖（用來回覆聊天）
+Emotion,closeMatch,wd:Q9415,emotion,
+Intent,closeMatch,wd:Q25481968,speech act,意圖＝傳圖時想完成的言語行為（安慰、拒絕、道歉…）
+E001,closeMatch,wd:Q1405256,resignation (psychology),無奈
+E003,exactMatch,wd:Q169251,sadness,難過
+E006,exactMatch,wd:Q752118,sympathy,同情
+E012,exactMatch,wd:Q8,happiness,開心
+E014,exactMatch,wd:Q4729246,regret,懊惱
+E015,closeMatch,wd:Q9690,fatigue,疲憊（Wikidata 為醫學症狀，取其心理疲累義）
+E017,closeMatch,wd:Q47924,equanimity,淡定
+E018,exactMatch,wd:Q1163717,schadenfreude,幸災樂禍

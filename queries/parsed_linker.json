@@ -1,0 +1,502 @@
+{
+ "T01": {
+  "situation_ids": [
+   "S005"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T02": {
+  "situation_ids": [
+   "S002"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T03": {
+  "situation_ids": [
+   "S028"
+  ],
+  "intent_ids": [
+   "I018"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T04": {
+  "situation_ids": [
+   "S040"
+  ],
+  "intent_ids": [
+   "I018"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T05": {
+  "situation_ids": [
+   "S007"
+  ],
+  "intent_ids": [
+   "I005"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T06": {
+  "situation_ids": [
+   "S020"
+  ],
+  "intent_ids": [
+   "I007"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T07": {
+  "situation_ids": [
+   "S012"
+  ],
+  "intent_ids": [
+   "I008"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T08": {
+  "situation_ids": [
+   "S014"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T09": {
+  "situation_ids": [
+   "S012"
+  ],
+  "intent_ids": [
+   "I003"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T10": {
+  "situation_ids": [
+   "S057"
+  ],
+  "intent_ids": [
+   "I021"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T11": {
+  "situation_ids": [
+   "S004"
+  ],
+  "intent_ids": [],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "unknown",
+  "semantic_query": ""
+ },
+ "T12": {
+  "situation_ids": [
+   "S022"
+  ],
+  "intent_ids": [],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "unknown",
+  "semantic_query": ""
+ },
+ "T13": {
+  "situation_ids": [],
+  "intent_ids": [],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "unknown",
+  "semantic_query": ""
+ },
+ "T14": {
+  "situation_ids": [],
+  "intent_ids": [],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "unknown",
+  "semantic_query": ""
+ },
+ "T15": {
+  "situation_ids": [],
+  "intent_ids": [],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "unknown",
+  "semantic_query": ""
+ },
+ "T16": {
+  "situation_ids": [
+   "S029"
+  ],
+  "intent_ids": [],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "unknown",
+  "semantic_query": ""
+ },
+ "T17": {
+  "situation_ids": [
+   "S056"
+  ],
+  "intent_ids": [
+   "I006"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T18": {
+  "situation_ids": [
+   "S008"
+  ],
+  "intent_ids": [
+   "I006"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T19": {
+  "situation_ids": [
+   "S004"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T20": {
+  "situation_ids": [
+   "S004"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T21": {
+  "situation_ids": [
+   "S031"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T22": {
+  "situation_ids": [
+   "S032"
+  ],
+  "intent_ids": [
+   "I006"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T23": {
+  "situation_ids": [
+   "S007"
+  ],
+  "intent_ids": [
+   "I005"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T24": {
+  "situation_ids": [
+   "S007"
+  ],
+  "intent_ids": [
+   "I006"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T25": {
+  "situation_ids": [
+   "S013"
+  ],
+  "intent_ids": [
+   "I008"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T26": {
+  "situation_ids": [
+   "S011"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T27": {
+  "situation_ids": [
+   "S006"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T28": {
+  "situation_ids": [
+   "S006"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T29": {
+  "situation_ids": [
+   "S018"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T30": {
+  "situation_ids": [
+   "S038"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T31": {
+  "situation_ids": [
+   "S048"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T32": {
+  "situation_ids": [
+   "S005"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T33": {
+  "situation_ids": [
+   "S037"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T34": {
+  "situation_ids": [
+   "S011"
+  ],
+  "intent_ids": [
+   "I002"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T35": {
+  "situation_ids": [
+   "S035"
+  ],
+  "intent_ids": [
+   "I001"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T36": {
+  "situation_ids": [],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T37": {
+  "situation_ids": [
+   "S010"
+  ],
+  "intent_ids": [
+   "I019"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T38": {
+  "situation_ids": [
+   "S013"
+  ],
+  "intent_ids": [
+   "I006"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T39": {
+  "situation_ids": [
+   "S047"
+  ],
+  "intent_ids": [
+   "I024"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ },
+ "T40": {
+  "situation_ids": [
+   "S049"
+  ],
+  "intent_ids": [
+   "I011"
+  ],
+  "emotion_ids": [],
+  "target": null,
+  "tone": null,
+  "intent_status": "inferred",
+  "semantic_query": ""
+ }
+}
